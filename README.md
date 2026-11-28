@@ -14,7 +14,7 @@ npm run verify
 npm run dev
 ```
 
-提交到 `main` 后，GitHub Actions 校验晨报数据并发布 Pages。静态页面和晨报不包含身份凭据。
+UI 或代码有改动时，运行 `npm run build:pages`，把生成的 `docs` 与源码一起提交。GitHub Pages 的发布源是 `main` 分支的 `/docs`，静态页面不需要后端或身份凭据。
 
 ## 发布新一期
 
@@ -27,5 +27,5 @@ npm run publish:edition -- /absolute/path/to/edition.json --dry-run
 npm run publish:edition -- /absolute/path/to/edition.json
 ```
 
-命令同时写入日期存档与索引，按远端 HEAD 原子提交、读回确认。相同内容可重试；不覆盖更新截稿。部署由 GitHub Actions 在提交后执行。此仓库的部署流程不负责生成新闻。
+命令在同一提交中更新源数据与 Pages 发布目录的日期存档和索引，按远端 HEAD 原子提交并读回确认。相同内容可重试；不覆盖更新截稿。发布任务依赖运行环境的 GitHub CLI 登录，部署流程本身不生成新闻。
 

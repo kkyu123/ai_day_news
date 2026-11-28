@@ -6,6 +6,8 @@ const repo = "kkyu123/ai_day_news";
 const branch = "main";
 const folder = "public/editions/";
 const indexPath = folder + "index.json";
+const publishFolder = "docs/editions/";
+const publishIndex = publishFolder + "index.json";
 const args = process.argv.slice(2);
 const dryRun = args.includes("--dry-run");
 const input = args.filter(arg => arg !== "--dry-run");
@@ -33,9 +35,11 @@ const add = (path, content) => ({ path, contents: Buffer.from(JSON.stringify(con
 function publish() {
   const raw = readFileSync(input[0]);
   if (raw.length > 96 * 1024) throw new Error("晨报 JSON 超过 96 KiB");
-  const edition = editionSchema.parse(JSON.parse(raw.toString("utf8").replace(/^\uFEFF/,"")));
-  if (!Object.hasOwn(JSON.parse(raw.toString("utf8").replace(/^\uFEFF/,"")), "tradePlans")) throw new Error("新一期必须明确包含 tradePlans 数组");
+  const json = JSON.parse(raw.toString("utf8").replace(/^\uFEFF/,""));
+  const edition = editionSchema.parse(json);
+  if (!Object.hasOwn(json, "tradePlans")) throw new Error("新一期必须明确包含 tradePlans 数组");
   const path = folder + edition.date + ".json";
+  const publishPath = publishFolder + edition.date + ".json";
   if (dryRun) {
     console.log(JSON.stringify({ dryRun: true, date: edition.date, news: edition.news.length, plans: edition.tradePlans.length }));
     return;
@@ -49,6 +53,10 @@ function publish() {
     if (previous.asOf > edition.asOf) throw new Error("远端已经有截稿时间更晚的同日内容");
     if (previous.asOf === edition.asOf) {
       if (JSON.stringify(previous) !== JSON.stringify(edition)) throw new Error("同一截稿时间已有不同稿件；修订时标注新的截稿时间");
+      const deployed = editionSchema.parse(remote(publishPath, oid));
+      if (JSON.stringify(deployed) !== JSON.stringify(edition) || JSON.stringify(remote(publishIndex, oid)) !== JSON.stringify(old)) {
+        throw new Error("仓库源数据与 Pages 发布目录不一致");
+      }
       console.log(JSON.stringify({ unchanged: true, date: edition.date, commit: oid }));
       return;
     }
@@ -59,13 +67,17 @@ function publish() {
   const result = gh(["graphql"], { query, variables: { input: {
     branch: { repositoryNameWithOwner: repo, branchName: branch },
     expectedHeadOid: oid, message: { headline: "Publish AI brief " + edition.date },
-    fileChanges: { additions: [add(path, edition), add(indexPath, manifest)] },
+    fileChanges: { additions: [add(path, edition), add(indexPath, manifest), add(publishPath, edition), add(publishIndex, manifest)] },
   } } });
   const commit = result.data?.createCommitOnBranch?.commit;
   if (!commit?.oid) throw new Error("GitHub 未返回提交编号");
   const saved = editionSchema.parse(remote(path, commit.oid));
   const savedIndex = remote(indexPath, commit.oid);
-  if (JSON.stringify(saved) !== JSON.stringify(edition) || !savedIndex.dates.includes(edition.date)) throw new Error("远端读回核验不一致");
+  const deployed = editionSchema.parse(remote(publishPath, commit.oid));
+  if (JSON.stringify(saved) !== JSON.stringify(edition) || JSON.stringify(deployed) !== JSON.stringify(edition) ||
+      !savedIndex.dates.includes(edition.date) || JSON.stringify(remote(publishIndex, commit.oid)) !== JSON.stringify(savedIndex)) {
+    throw new Error("远端读回核验不一致");
+  }
   console.log(JSON.stringify({ committed: true, date: edition.date, news: saved.news.length, plans: saved.tradePlans.length, commit:commit.oid, url:commit.url }));
 }
 

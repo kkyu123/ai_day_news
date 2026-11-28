@@ -1,0 +1,386 @@
+{
+  "date": "2026-11-28",
+  "asOf": "2026-11-28T00:17:43.633Z",
+  "headline": "美股科技股反弹，AI 算力交付仍有变数",
+  "summary": "感恩节后的半日交易中，纳指反弹，但出口许可仍可能拖慢部分 AI 服务器交付。国内有算力规划和新的 GPU 采购，接下来要看招标、交付和利用率能否跟上。",
+  "note": "本期收录 8 条，覆盖截稿前约 72 小时。具体交付范围属媒体报道，已与官方出口规则分开标注。",
+  "news": [
+    {
+      "id": "nvidia-export-implementation",
+      "sourceDate": "2026-11-26",
+      "title": "英伟达被报道暂停向东南亚四国交付部分 AI 服务器",
+      "fact": "路透转述《金融时报》报道：英伟达已要求制造伙伴暂停向马来西亚、新加坡、泰国和印度尼西亚交付部分服务器。具体范围和持续时间尚未得到公司确认；美国商务部此前已公布有关先进芯片和远程算力的新出口规则。",
+      "direction": "down",
+      "sector": "芯片与算力",
+      "tickers": [
+        {
+          "symbol": "NVDA",
+          "name": "英伟达",
+          "market": "US"
+        },
+        {
+          "symbol": "DELL",
+          "name": "戴尔科技",
+          "market": "US"
+        },
+        {
+          "symbol": "SMCI",
+          "name": "超微电脑",
+          "market": "US"
+        }
+      ],
+      "why": "若暂停持续，部分订单可能延后确认收入，区域云客户的上线时间也会推迟。但延迟不等于取消，也不代表同等规模的全年收入损失。",
+      "watch": "看出口许可证发放、服务器恢复交付，以及公司是否下调出货或营收指引。",
+      "sources": [
+        {
+          "label": "路透｜转述《金融时报》",
+          "url": "https://www.investing.com/news/stock-market-news/nvidia-halts-server-shipments-to-four-southeast-asian-countries-ft-reports-5052112"
+        },
+        {
+          "label": "美国商务部｜出口规则",
+          "url": "https://www.bis.gov/press-release/bis-issues-rule-addressing-remote-access-american-super-intelligence-technology"
+        }
+      ]
+    },
+    {
+      "id": "holiday-tech-rebound",
+      "sourceDate": "2026-11-27",
+      "title": "美股半日盘科技股反弹，纳指收涨 2.3%",
+      "fact": "据美联社，美东 11 月 27 日 13:00（北京时间 11 月 28 日 02:00）缩短交易时段收盘，纳指综合指数上涨 2.3%，博通和微软也收高。",
+      "direction": "up",
+      "sector": "政策与市场",
+      "tickers": [
+        {
+          "symbol": "AVGO",
+          "name": "博通",
+          "market": "US"
+        },
+        {
+          "symbol": "MSFT",
+          "name": "微软",
+          "market": "US"
+        }
+      ],
+      "why": "反弹改善了板块的短线情绪，但半日盘缺少完整交易日的成交量和市场广度作比较，尚不足以证明 AI 投资回报改善。",
+      "watch": "看下一完整交易日的上涨家数、相对成交量和领涨股表现。若只有少数大市值股上涨，降低对板块反转的判断。",
+      "sources": [
+        {
+          "label": "美联社｜收盘报道",
+          "url": "https://apnews.com/article/stock-markets-tariffs-ai-profits-energy-c7ef10c1dbc5fa09668bd4fe0729c613"
+        },
+        {
+          "label": "纽交所｜交易时间",
+          "url": "https://www.nyse.com/trade/hours-calendars"
+        }
+      ]
+    },
+    {
+      "id": "guangdong-compute-plan",
+      "sourceDate": "2026-11-26",
+      "title": "广东算力规划提出 2028 年智算规模突破 1000 EFLOPS",
+      "fact": "11 月 26 日公开转载的省级算力发展规划提出，到 2028 年智算规模突破 1000 EFLOPS（FP16），数据中心绿电使用占比超过 80%。这是规划目标，不是已投产的算力。",
+      "direction": "up",
+      "sector": "数据中心与电力",
+      "tickers": [
+        {
+          "symbol": "688256",
+          "name": "寒武纪",
+          "market": "CN"
+        },
+        {
+          "symbol": "000977",
+          "name": "浪潮信息",
+          "market": "CN"
+        }
+      ],
+      "why": "如果规划转化为有预算的项目，国产加速芯片、服务器和高能效数据中心设备有望获得订单。列出的公司是行业观察标的，并非已披露中标方。",
+      "watch": "优先核实试点采购预算、正式招标、中标与交付；若项目延期或技术路线不匹配，预期利好需要下调。",
+      "sources": [
+        {
+          "label": "我的钢铁网｜规划全文转载",
+          "url": "https://news.mysteel.com/a/26112616/536239B10729485D.html"
+        }
+      ]
+    },
+    {
+      "id": "october-us-pce",
+      "sourceDate": "2026-11-25",
+      "title": "美国 10 月核心 PCE 环比仍为 0.3%",
+      "fact": "美国经济分析局公布：10 月 PCE 价格指数环比上涨 0.3%，9 月为 0.5%；剔除食品和能源的核心 PCE 环比仍为 0.3%，10 月同比为 3.3%。",
+      "direction": "mixed",
+      "sector": "政策与市场",
+      "tickers": [
+        {
+          "symbol": "ORCL",
+          "name": "甲骨文",
+          "market": "US"
+        },
+        {
+          "symbol": "CRWV",
+          "name": "CoreWeave",
+          "market": "US"
+        }
+      ],
+      "why": "总体通胀环比降温对估值有利，但核心指标未同步放缓。若长端利率维持高位，融资密集的算力项目和远期利润占比较高的股票仍有估值压力。",
+      "watch": "看 10 年期美债收益率、下次就业和物价数据，以及算力公司新签项目的融资成本。",
+      "sources": [
+        {
+          "label": "美国经济分析局｜10 月 PCE",
+          "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-october-2026"
+        },
+        {
+          "label": "美国经济分析局｜核心 PCE",
+          "url": "https://www.bea.gov/data/personal-consumption-expenditures-price-index-excluding-food-and-energy"
+        }
+      ]
+    },
+    {
+      "id": "weimob-gpu-procurement",
+      "sourceDate": "2026-11-26",
+      "title": "微盟签订两份 GPU 采购协议，合计约 4.305 亿元",
+      "fact": "微盟集团披露，全资子公司分别与英迈电子和上海赋欣签订 GPU 采购协议，金额约为人民币 3.44 亿元和 8650 万元。",
+      "direction": "mixed",
+      "sector": "云与模型",
+      "tickers": [
+        {
+          "symbol": "02013",
+          "name": "微盟集团",
+          "market": "HK"
+        }
+      ],
+      "why": "采购能扩展推理供给，但设备需要较高利用率才可能带来现金回报；公告证明的是资本开支，并非已锁定算力租赁收入。",
+      "watch": "追踪到货与投产节奏、第三方合同、单位算力收入和经营现金流。",
+      "sources": [
+        {
+          "label": "港交所｜微盟采购公告",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1126/2026112600536_c.pdf"
+        }
+      ]
+    },
+    {
+      "id": "meituan-ai-in-quarterly-results",
+      "sourceDate": "2026-11-27",
+      "title": "美团财报披露加大 AI 投入，小团拓展到下单和预订",
+      "fact": "美团三季报披露，季度研发开支为人民币 77.2 亿元，同比增 11.3%，公司称主要与 AI 投入增加有关。公告同时列出消费者助手和面向商户的 AI 工作台进展。",
+      "direction": "mixed",
+      "sector": "AI 应用",
+      "tickers": [
+        {
+          "symbol": "03690",
+          "name": "美团",
+          "market": "HK"
+        }
+      ],
+      "why": "AI 从推荐进入履约，有机会改善转化和商户运营效率，但现有披露不足以分离 AI 对利润的贡献。竞争强度仍可能左右基本面。",
+      "watch": "关注 AI 导流成交、商户实际使用率、核心本地商业利润率；若只有使用量增长而转化无改善，调低盈利预期。",
+      "sources": [
+        {
+          "label": "港交所｜美团三季报",
+          "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/1127/2026112700342_c.pdf"
+        }
+      ]
+    },
+    {
+      "id": "china-ai-data-rules-consultation",
+      "sourceDate": "2026-11-26",
+      "title": "国家数据局就完善 AI 数据规则公开征求意见",
+      "fact": "国家数据局公布征求意见稿，征求意见期为 11 月 26 日至 12 月 6 日，并表示下一步将通过试点推动落实。现阶段仍是征求意见，不是已生效的最终规则。",
+      "direction": "up",
+      "sector": "政策与市场",
+      "tickers": [
+        {
+          "symbol": "002230",
+          "name": "科大讯飞",
+          "market": "CN"
+        },
+        {
+          "symbol": "09888",
+          "name": "百度集团",
+          "market": "HK"
+        }
+      ],
+      "why": "若试点能厘清高质量训练数据的获取和使用权，可能改善模型研发的数据供给；但合规、授权定价与试点范围都会影响实际收益。",
+      "watch": "看最终文件、试点名单和有偿授权条款，避免把政策方向视为当季新增收入。",
+      "sources": [
+        {
+          "label": "国家数据局｜征求意见公告",
+          "url": "https://www.nda.gov.cn/sjj/hdjl/yjzq/yjzqform/list/index_pc.html?code=ff808081-a1d5596e-01a2-17aa8b5d-096b"
+        }
+      ]
+    },
+    {
+      "id": "fcc-spacex-orbital-compute",
+      "sourceDate": "2026-11-25",
+      "title": "FCC 有条件批准 SpaceX 轨道算力星座的部分申请",
+      "fact": "美国 FCC 太空局对 Starmind 申请部分批准、部分暂缓。在授权条件下，星座规模上限为 100 万个轨道计算模块；实际部署仍要达到技术与合规里程碑。",
+      "direction": "up",
+      "sector": "数据中心与电力",
+      "tickers": [
+        {
+          "symbol": "SPCX",
+          "name": "SpaceX",
+          "market": "US"
+        }
+      ],
+      "why": "监管许可提高了该项目落地的可能性，但授权规模不是已部署规模，更不是收入指引。短期对地面算力供需的影响有限。",
+      "watch": "看首次入轨、实际算力验证、每单位算力成本和付费客户；如果进度与成本偏离预期，应降低估值权重。",
+      "sources": [
+        {
+          "label": "FCC｜授权令 DA 26-1273",
+          "url": "https://eu-assets.contentstack.com/v3/assets/blt23eb5bbc4124baa6/bltf4cdf2af47159e12/6b071c5f5506bb38bca5b0ec/FCC_report_and_order_on_SpaceX_Starmind_AI_constellation_11-25-2026.pdf"
+        }
+      ]
+    }
+  ],
+  "recommendations": [
+    {
+      "horizon": "下一交易日",
+      "target": "美股 AI 芯片：NVDA / AVGO",
+      "action": "先观察完整交易时段的成交量和上涨范围，避免仅凭假日反弹追涨。",
+      "trigger": "不是单一权重股拉升，且出货与许可方面未出现新的负面披露，再评估是否分批布局。",
+      "risk": "节后反弹回吐；出口延迟或长端利率上行。"
+    },
+    {
+      "horizon": "未来 1–3 个月",
+      "target": "A 股国产算力：芯片 / 服务器",
+      "action": "把有明确招标、交付和回款进展的公司放在观察列表前面。",
+      "trigger": "出现可核实的中标公告及交付节点，并且新增订单规模对现有收入有实质影响。",
+      "risk": "项目预算落空、估值先于业绩上涨或供应链限制。"
+    },
+    {
+      "horizon": "未来 1–3 个月",
+      "target": "港股 AI 应用：美团 / 微盟",
+      "action": "分开评估 AI 带来的新增收入与新增成本，先等使用率和现金流证据。",
+      "trigger": "美团披露转化或商户使用改善；微盟披露实际交付、利用率与第三方合同。",
+      "risk": "研发或设备投入先于收入，摊销与现金流压力上升。"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-12-02",
+      "title": "Marvell 财报电话会 · 北京时间 05:30",
+      "focus": "看定制 AI 芯片、光互连需求与下一季指引。",
+      "source": {
+        "label": "Marvell IR",
+        "url": "https://investor.marvell.com/news-events/press-releases/detail/1041/marvell-technology-inc-announces-conference-call-to-review-third-quarter-of-fiscal-year-2027-financial-results"
+      }
+    },
+    {
+      "date": "2026-12-04",
+      "title": "美国 11 月就业报告 · 北京时间 21:30",
+      "focus": "留意就业与薪资数据对美债收益率和成长股估值的影响。",
+      "source": {
+        "label": "美国劳工统计局",
+        "url": "https://www.bls.gov/schedule/2026/"
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "title": "AI 数据规则征求意见截止",
+      "focus": "后续跟踪正式文件和试点实施细节。",
+      "source": {
+        "label": "国家数据局",
+        "url": "https://www.nda.gov.cn/sjj/hdjl/yjzq/yjzqform/list/index_pc.html?code=ff808081-a1d5596e-01a2-17aa8b5d-096b"
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "title": "博通财报电话会 · 北京时间 06:00",
+      "focus": "核对 AI 半导体收入与 217 亿美元指引、定制芯片交付和下季展望。",
+      "source": {
+        "label": "博通 IR",
+        "url": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announce-fourth-quarter-and-fiscal-year-2026"
+      }
+    }
+  ],
+  "tradePlans": [
+    {
+      "action": "add",
+      "state": "waiting",
+      "ticker": {
+        "symbol": "MSFT",
+        "name": "微软",
+        "market": "US"
+      },
+      "horizon": "未来 1–3 个月",
+      "rationale": "Azure 上季按固定汇率同比增长 48%；管理层对下季给出 49%–50% 的增速和约 65% 的云毛利率指引。",
+      "trigger": "若已有持仓，等下季 Azure 固定汇率增速至少 49%、微软云毛利率至少 65%，再考虑分批加仓。",
+      "invalidation": "任一指标低于上述门槛，或管理层下调后续增长预期，撤销本次加仓计划。",
+      "risk": "GPU 等资本开支、折旧和第三方产能延期仍可能拖累自由现金流与毛利率。",
+      "sources": [
+        {
+          "label": "微软｜财报与指引",
+          "url": "https://www.microsoft.com/en-us/investor/events/fy-2027/earnings-fy-2027-q1"
+        },
+        {
+          "label": "微软｜运营指标",
+          "url": "https://www.microsoft.com/en-us/investor/earnings/fy-2027-q1/metrics"
+        }
+      ]
+    },
+    {
+      "action": "reduce",
+      "state": "review",
+      "ticker": {
+        "symbol": "02013",
+        "name": "微盟集团",
+        "market": "HK"
+      },
+      "horizon": "下一交易日",
+      "rationale": "已披露两项 GPU 采购共约 4.305 亿元；采购是资金投入，不代表同等规模的租赁收入已经落实。",
+      "trigger": "已有仓位且偏重时，下个港股交易日前复核公告；若仍缺乏可核实的大额付费合同或利用率披露，先减一档。",
+      "invalidation": "公司披露有约束力的第三方算力合同，且交付、利用率或经营现金流好转时，重新评估减持理由。",
+      "risk": "超预期签约或投产可能推动股价迅速反弹；减持不等于做空。",
+      "sources": [
+        {
+          "label": "港交所｜微盟 GPU 采购公告",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1126/2026112600536_c.pdf"
+        }
+      ]
+    },
+    {
+      "action": "long",
+      "state": "waiting",
+      "ticker": {
+        "symbol": "AVGO",
+        "name": "博通",
+        "market": "US"
+      },
+      "horizon": "未来 1–3 个月",
+      "rationale": "博通对第四财季 AI 半导体收入的指引约为 217 亿美元；公司定于美东 12 月 9 日盘后披露。",
+      "trigger": "财报实际 AI 半导体收入达到 217 亿美元、下季指引未示意环比回落，且随后首个完整交易日收盘高于财报前收盘价，再考虑小仓做多。",
+      "invalidation": "未达到业绩门槛、财报利好后仍低于发布前收盘价，则跳过；进场后若收盘跌破确认日低点，退出并复核。",
+      "risk": "大客户集中、专用芯片项目延后或估值回落均可抵消业绩增长。",
+      "sources": [
+        {
+          "label": "博通｜四季度业绩指引",
+          "url": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announces-third-quarter-fiscal-year-2026-financial"
+        },
+        {
+          "label": "博通｜财报日期公告",
+          "url": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announce-fourth-quarter-and-fiscal-year-2026"
+        }
+      ]
+    },
+    {
+      "action": "short",
+      "state": "waiting",
+      "ticker": {
+        "symbol": "CRWV",
+        "name": "CoreWeave",
+        "market": "US"
+      },
+      "horizon": "未来 1–3 个月",
+      "rationale": "三季度营业利润 2.07 亿美元、净利息支出 8.46 亿美元。较大的在手订单让只凭杠杆押跌的风险很高。",
+      "trigger": "仅当公司上调四季度利息支出指引上限（目前 11.5 亿美元）或确认重大交付延期，且收盘跌破之前 20 个交易日最低收盘价，才考虑小仓做空。",
+      "invalidation": "若收盘收复跌破位即退出；若公司披露重大低成本融资或交付好于预期，停止这个做空计划。",
+      "risk": "借券费和召回、跳空及逼空可导致损失大于初始投入；先核对可借数量和费率。",
+      "sources": [
+        {
+          "label": "CoreWeave｜三季度业绩及展望",
+          "url": "https://investors.coreweave.com/news/news-details/2026/CoreWeave-Reports-Strong-Third-Quarter-2026-Results/default.aspx"
+        }
+      ]
+    }
+  ]
+}
