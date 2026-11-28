@@ -1,0 +1,14 @@
+import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
+import { editionSchema, dateSchema } from "../lib/edition.ts";
+
+const folder = new URL("../public/editions/", import.meta.url);
+const readJson = (name) => JSON.parse(readFileSync(new URL(name, folder), "utf8").replace(/^\uFEFF/,""));
+const {dates} = readJson("index.json");
+assert.ok(Array.isArray(dates) && dates.length > 0 && dates.length <= 366, "Manifest must contain 1–366 dates");
+assert.deepEqual(dates, [...new Set(dates.map((date) => dateSchema.parse(date)))].sort().reverse(), "Dates must be unique, newest first");
+for (const date of dates) {
+  const edition = editionSchema.parse(readJson(date + ".json"));
+  assert.equal(edition.date, date, "File date and edition date must agree");
+}
+console.log("Verified " + dates.length + " edition(s), latest " + dates[0]);
