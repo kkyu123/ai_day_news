@@ -1,10 +1,59 @@
 {
   "date": "2026-12-02",
-  "asOf": "2026-12-01T23:29:49.000Z",
-  "headline": "AI 推理开始分两步选芯片；Marvell 与 NetApp 财报验证硬件需求",
-  "summary": "AWS 把模型推理拆成提示处理和生成，由不同芯片分工；Cerebras 与英伟达也走同一路线。自研芯片有机会分走部分生成负载，但 AWS 同时正式上线英伟达 Rubin 实例。财报方面，Marvell 数据中心收入同比增 75%，NetApp 全闪存收入增 45%；A 股硬件采购、港股 Token 销售则要分别核验资金占用和实际回款。",
-  "note": "技术观察（未计入 10 条）：ISSCC 11 月 26 日议程预告三星 500+ 层 TLC NAND、单片 1.5 Tb；这是会议论文预告，不是量产公告，更不是 HBM 替代。量产看良率、企业级 SSD 认证和每 TB 成本。未将未经独立验证的基础理论主张列为交易催化。利好／利空标注为潜在传导，不是实际涨跌。",
+  "asOf": "2026-12-01T23:43:09.000Z",
+  "headline": "DeepSeek 开源昇腾生产推理代码，国产算力从适配走向线上验证",
+  "summary": "DeepSeek 补齐昇腾 950 的生产推理核心代码，并披露 V4.1 Flash 的真实线上数据，降低第三方在国产卡上部署的门槛。海外侧，AWS 开始试用自研 SRAM 推理加速器、同时上线英伟达 Rubin：推理份额面临分流，但还不是 GPU 需求整体转弱的证据。Marvell 数据中心收入同比增 75%，NetApp 全闪存收入增 45%。",
+  "note": "本期修订：补入 12 月 1 日 DeepSeek 昇腾开源并置首，替换增量未拆分的 CrowdStrike／AWS 合作。技术观察：ISSCC 预告三星 500+ 层 TLC NAND、单片 1.5 Tb，尚非量产或 HBM 替代。利好／利空为潜在传导，非已发生涨跌。",
   "news": [
+    {
+      "id": "deepseek-deepinfer-ascend-production-open-source",
+      "sourceDate": "2026-12-01",
+      "title": "DeepSeek 开源昇腾生产推理代码，披露真实线上数据",
+      "fact": "12 月 1 日 DeepSeek 公开昇腾 950 的生产推理核心实现。这不是 10 月首次开源 DeepInfer 的重发。V4.1 Flash 在 950DT-PC16 UBL128 线上样本，平均输入约 9.8 万 Token、输入缓存命中率 97.2%，首字时延中位数 277 毫秒、单流 137.9 Token/秒。开源版提供离线推理；完整 KV 缓存、各推理阶段拆分服务和跨副本负载均衡仍需另配。",
+      "direction": "mixed",
+      "sector": "芯片与算力",
+      "tickers": [
+        {
+          "symbol": "000034",
+          "name": "神州数码",
+          "market": "CN"
+        },
+        {
+          "symbol": "002261",
+          "name": "拓维信息",
+          "market": "CN"
+        },
+        {
+          "symbol": "NVDA",
+          "name": "英伟达",
+          "market": "US"
+        }
+      ],
+      "why": "线上实证和公开代码降低算子优化、迁移和调试成本，利好昇腾及已出产品的整机生态；若第三方放量，NVDA 的中国推理增量面临分流。官方闲时价卡时收入为昇腾 17.6 美元、SM100 为 47.5 美元；这是特定部署收入，不是成本、利润或同条件性能结论。华为和 DeepSeek 均非上市标的。",
+      "watch": "看第三方付费生产部署、昇腾 950 供货、在同模型、并发、缓存命中率和延迟目标下的每百万 Token 全成本，再看整机厂新增合同、交付与回款。没有 NVDA 订单流失证据前，不把开源当作做空信号。",
+      "sources": [
+        {
+          "label": "DeepSeek 官方仓库：12 月 1 日提交",
+          "url": "https://github.com/deepseek-ai/DeepInfer/commit/700814822b63fd04b73146b7deb346380cd90351"
+        },
+        {
+          "label": "DeepSeek 官方部署问答及卡时口径",
+          "url": "https://github.com/deepseek-ai/DeepInfer/blob/main/doc/inference_deployment_qa.md"
+        },
+        {
+          "label": "IT之家转引 DeepSeek 线上数据",
+          "url": "https://www.ithome.com/1/035/314.htm"
+        },
+        {
+          "label": "神州数码官网：昇腾 950DT 产品及项目",
+          "url": "https://www.digitalchina.com/aboutus/news/details1218.html"
+        },
+        {
+          "label": "拓维信息 2026 半年报：昇腾产品",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-08-10/1225464000.PDF#page=11"
+        }
+      ]
+    },
     {
       "id": "aws-trainium3sr-rubin-availability",
       "sourceDate": "2026-12-01",
@@ -226,34 +275,6 @@
       ]
     },
     {
-      "id": "crowdstrike-aws-strategic-expansion",
-      "sourceDate": "2026-12-01",
-      "title": "CrowdStrike 与 AWS 扩大 AI 安全合作，双方都增加投入",
-      "fact": "CrowdStrike 披露双方扩大数十亿美元级合作：CrowdStrike 增加对 AWS 基础设施的投入，AWS 增加对 Falcon 平台的投入，并联合销售；未公布新增单边收入或年度安排。",
-      "direction": "up",
-      "sector": "AI 应用",
-      "tickers": [
-        {
-          "symbol": "CRWD",
-          "name": "CrowdStrike",
-          "market": "US"
-        },
-        {
-          "symbol": "AMZN",
-          "name": "亚马逊",
-          "market": "US"
-        }
-      ],
-      "why": "渠道和云上智能体安全需求可能提升 Falcon 模块渗透；同时存在新增云支出。双向承诺及历史 Marketplace 累计销售额均不是本期收入。",
-      "watch": "看客户新增、Falcon 智能体安全付费率，以及云支出后毛利与自由现金流；与常规渠道销售分开。",
-      "sources": [
-        {
-          "label": "CrowdStrike 投资者关系公告",
-          "url": "https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-expands-strategic-collaboration-aws-through-multi"
-        }
-      ]
-    },
-    {
       "id": "nvidia-fleet-intelligence-for-neoclouds",
       "sourceDate": "2026-11-30",
       "title": "英伟达将要求非美国新型云运营商使用芯片位置核验工具",
@@ -278,6 +299,13 @@
     }
   ],
   "recommendations": [
+    {
+      "horizon": "未来 1–3 个月",
+      "target": "昇腾推理生态：000034 神州数码、002261 拓维信息；NVDA",
+      "action": "神州数码已有昇腾 950DT 整机及可追踪的中移动项目；拓维信息有昇腾产品，先观察新增订单。NVDA 不因这一条开源消息转空。",
+      "trigger": "优先等独立客户披露真实上线、整机订单与验收回款，并核对相同模型和服务质量下的每百万 Token 全成本。",
+      "risk": "适配成熟不等于芯片供货放量；缓存命中率、跨节点通信、能耗、采购价格和毛利会改变经济性。"
+    },
     {
       "horizon": "下一交易日",
       "target": "推理硬件：AMZN、NVDA、CBRS",
@@ -351,6 +379,34 @@
         {
           "label": "NetApp 官方财报",
           "url": "https://s21.q4cdn.com/371534297/files/content_files/NetApp-Q2-FY27-Earnings-Release_v1.pdf"
+        }
+      ]
+    },
+    {
+      "action": "long",
+      "state": "waiting",
+      "ticker": {
+        "symbol": "000034",
+        "name": "神州数码",
+        "market": "CN"
+      },
+      "horizon": "未来 1–3 个月",
+      "rationale": "旗下神州鲲泰已有昇腾 950DT 整机。11 月 25 日公告收到中国移动超节点项目 2,048 卡中标通知，尚未签正式合同；这是先于本次开源的业务敞口，不是由开源带来的新订单。",
+      "trigger": "等正式签约及可执行订单披露，明确交付和回款条款；仅在订单确认且没有重大交付延迟提示时，考虑小仓做多。公告仍停在中标或框架阶段时观望。",
+      "invalidation": "正式订单落空、量明显低于中标份额，或后续验收／回款延期并削弱现金流，则撤销做多判断。",
+      "risk": "中标份额不等于收入；芯片供应、整机毛利和应收账款可能抵消销量增长。",
+      "sources": [
+        {
+          "label": "DeepSeek 官方仓库：12 月 1 日提交",
+          "url": "https://github.com/deepseek-ai/DeepInfer/commit/700814822b63fd04b73146b7deb346380cd90351"
+        },
+        {
+          "label": "神州数码官网：昇腾 950DT 产品及项目",
+          "url": "https://www.digitalchina.com/aboutus/news/details1218.html"
+        },
+        {
+          "label": "深交所：神州数码 11 月 25 日中标公告",
+          "url": "https://disc.static.szse.cn/disc/disk03/finalpage/2026-11-25/35316368-3b4b-4b76-9bad-b7b47578dd9d.PDF#page=1"
         }
       ]
     }
