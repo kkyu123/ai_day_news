@@ -276,9 +276,9 @@ export default function Dashboard({
       <a className="skip-link" href="#news">跳到要闻</a>
       <header className="site-header">
         <div className="header-inner">
-          <a className="brand" href="./" aria-label="AI 股价晨报首页">
+          <a className="brand" href="./" aria-label="AI 股市晨报首页">
             <span className="brand-mark"><Icon name="signal" size={24}/></span>
-            <span className="brand-type"><strong>AI 股价晨报</strong><span>SIGNAL DESK</span></span>
+            <span className="brand-type"><strong>AI 股市晨报</strong><span>SIGNAL DESK</span></span>
           </a>
           <nav aria-label="栏目"><a href="#signals">交易计划</a><a href="#news">市场要闻</a><a href="#observations">投资观察</a></nav>
           <div className="schedule-chip"><span className="status-dot"/>每日 07:00 <span className="tz">· 北京时间</span></div>
@@ -311,7 +311,7 @@ export default function Dashboard({
         <section className="hero" aria-labelledby="brief-title">
           <div className="hero-copy">
             <div className="hero-kicker"><span className="mini-rule"/> 今日主线 <span className="kicker">/ MARKET BRIEFING</span></div>
-            <h1 id="brief-title">{edition?.headline || (selected ? "所选日期暂无晨报" : "AI 股价晨报")}</h1>
+            <h1 id="brief-title">{edition?.headline || (selected ? "所选日期暂无晨报" : "AI 股市晨报")}</h1>
             <p>{edition?.summary || (unavailable && message ? "数据暂时不可用，刷新或稍后再试。" : "每期追踪美股、A 股和港股的 AI 相关大事，拆解消息如何影响股价，以及哪些信号值得继续验证。")}</p>
             <div className="hero-foot">
               <span><Icon name="clock" size={15}/>{edition ? "截稿 " + beijingClock(edition.asOf) + " · 北京时间" : "北京时间 07:00 更新"}</span>
@@ -350,7 +350,7 @@ export default function Dashboard({
           <Observations edition={edition}/>
         </div>
         <footer className="footer">
-          <span><Icon name="signal" size={16}/> SIGNAL DESK · AI 股价晨报</span>
+          <span><Icon name="signal" size={16}/> SIGNAL DESK · AI 股市晨报</span>
           <p>影响方向为基于公开信息的判断。新闻时间以原文为准，截稿及更新采用北京时间。</p>
           {data.publishedAt && <span>发布于 {dateLabel(beijingDate(data.publishedAt))} {beijingClock(data.publishedAt)}</span>}
         </footer>
