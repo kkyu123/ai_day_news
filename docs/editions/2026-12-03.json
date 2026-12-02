@@ -1,0 +1,729 @@
+{
+  "date": "2026-12-03",
+  "asOf": "2026-12-02T23:13:17.000Z",
+  "headline": "英伟达面临出口合规追问，Snowflake 产品收入增 45%，铠侠闪存扩容仍待实机验证",
+  "summary": "12 月 2 日常规收盘，纳指跌 0.45%、费城半导体指数跌 2.59%，上证涨 0.40%、恒生科技跌 1.30%。英伟达出口合规仍在问询阶段；Snowflake 上调全年产品收入指引，Salesforce 则出现收入增长与自由现金流下滑并存。硬件看 AMD／HPE 整机合作、铠侠的闪存分层；A 股留意长飞光纤与深圳华强的风险提示，而不是把股价涨停当成新订单。",
+  "note": "行情取各市场 12 月 2 日常规收盘，不含盘前盘后。财报盘后发布与当日收盘涨跌分开看。实验室原型、仿真、正式采购分别标注；后量子密码研究不等于互联网加密已被实用破解。",
+  "news": [
+    {
+      "id": "nvidia-congress-export-oversight-dec2026",
+      "sourceDate": "2026-12-02",
+      "title": "英伟达出口合规问询继续，参议院今晚听取黄仁勋证词",
+      "fact": "美东 12 月 1 日黄仁勋接受众议院委员会闭门问询，美联社报道 12 月 2 日委员会继续询问英伟达总法律顾问。美国参议院银行委员会已排定 12 月 3 日 10:00（北京时间 23:00）公开听证。此次是监督程序，不是宣布新的芯片禁售令。",
+      "direction": "down",
+      "sector": "政策与市场",
+      "tickers": [
+        {
+          "symbol": "NVDA",
+          "name": "英伟达",
+          "market": "US"
+        }
+      ],
+      "why": "出口合规和审批时间的不确定性对英伟达短线估值偏利空，但问询、议员表态与监管正式规则不是同一件事；不能据此认定营收已下调或客户订单被取消。",
+      "watch": "看公开证词、商务部或 BIS 的正式规则及生效范围，再跟公司是否量化受影响订单；把芯片板块整体走势与英伟达相对强弱分开。",
+      "sources": [
+        {
+          "label": "美国参议院银行委员会：公开听证安排",
+          "kind": "primary",
+          "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls"
+        },
+        {
+          "label": "美联社：众议院 12 月 2 日后续问询",
+          "kind": "media",
+          "url": "https://apnews.com/article/jensen-huang-nvidia-trump-lutnick-chinese-spy-8772e75cc4e79ade3701c82ce4a9f697"
+        }
+      ]
+    },
+    {
+      "id": "snowflake-fy27-q3-product-revenue",
+      "sourceDate": "2026-12-02",
+      "title": "Snowflake 产品收入增 45%，全年产品收入指引上调至 62.32 亿美元",
+      "fact": "美股盘后发布 FY2027 Q3：总营收约 17.4 亿美元，同比增 43%；产品收入约 16.8 亿美元，同比增 45%；净收入留存率 129%。下一季产品收入指引为 17.19 亿–17.24 亿美元，全年指引从 60.70 亿上调至 62.32 亿美元。",
+      "direction": "up",
+      "sector": "云与模型",
+      "tickers": [
+        {
+          "symbol": "SNOW",
+          "name": "Snowflake",
+          "market": "US"
+        }
+      ],
+      "why": "用量型数据平台增长和全年上调对 SNOW 基本面偏多，但产品收入包含传统数据工作负载，并不等于单独的 AI 收入；留存率与利润率共同验证增长质量。",
+      "watch": "看财报后首个美股常规收盘、下一季产品销售额能否达到 17.19 亿美元下限，以及 129% 留存率是否持续。",
+      "sources": [
+        {
+          "label": "Snowflake FY2027 Q3 财报演示材料",
+          "kind": "primary",
+          "url": "https://s26.q4cdn.com/463892824/files/doc_financials/2027/q3/Q3-FY2027-Investor-Presentation_vFF.pdf"
+        },
+        {
+          "label": "Snowflake 投资者关系：分季度业绩",
+          "kind": "primary",
+          "url": "https://investors.snowflake.com/financials/quarterly-results/default.aspx"
+        }
+      ]
+    },
+    {
+      "id": "kioxia-xl1-cxl-memory-tier-evidence",
+      "sourceDate": "2026-12-02",
+      "title": "铠侠详解 CXL 闪存扩容：第三代低延迟闪存仍是原型，计划明年送样",
+      "fact": "铠侠官网转载 12 月 2 日 EE Times Japan 对 XL1 的说明：尝试以 CXL 连接的低延迟闪存补充 DRAM，其中一组对照使用 FPGA 模拟 XL1，并非量产实机。铠侠 11 月 25 日公布的第三代 XL-FLASH 原型在厂商内部测试中平均读取延迟约 3 微秒、位密度较二代高约 70%；计划 2027 年 3 月向部分客户送功能评估样品。",
+      "direction": "mixed",
+      "sector": "芯片与算力",
+      "tickers": [
+        {
+          "symbol": "285A",
+          "name": "铠侠",
+          "market": "OTHER"
+        }
+      ],
+      "why": "低频数据若能从 DRAM 迁至低延迟闪存，有利于打开铠侠的 AI 存储需求，但芯片读取延迟不等于服务器端到端性能。原型与模拟测试不能用来判断 HBM 需求遭到替代。",
+      "watch": "验证送样进度、真实推理场景延迟、每 GB 成本与客户设计导入；区分 XL1 系统仿真和第三代闪存单器件原型。",
+      "sources": [
+        {
+          "label": "EE Times Japan 12 月 2 日报道（铠侠官网转载）",
+          "kind": "media",
+          "url": "https://www.kioxia.com/ja-jp/business/topics/xlflash-cxl-202612.html"
+        },
+        {
+          "label": "铠侠：第三代 XL-FLASH 原型与送样计划",
+          "kind": "primary",
+          "url": "https://www.kioxia.com/en-jp/business/news/2026/20261125-1.html"
+        },
+        {
+          "label": "铠侠控股：东京证券交易所代码 285A",
+          "kind": "primary",
+          "url": "https://www.kioxia-holdings.com/en-jp/ir/stock/outline.html"
+        }
+      ]
+    },
+    {
+      "id": "amd-hpe-helios-enterprise-rack",
+      "sourceDate": "2026-12-02",
+      "title": "AMD 与慧与扩大合作：纳入 Helios 整机柜和第六代 EPYC 服务器",
+      "fact": "AMD 与 HPE 公布扩大合作：HPE 将出货 AMD Helios 整机柜方案；双方还开发面向智能体负载的 AMD Helion 机柜，并披露 4 款搭载第六代 AMD EPYC 的 HPE ProLiant Gen13 服务器。公告未披露新增总订单金额。",
+      "direction": "up",
+      "sector": "芯片与算力",
+      "tickers": [
+        {
+          "symbol": "AMD",
+          "name": "AMD",
+          "market": "US"
+        },
+        {
+          "symbol": "HPE",
+          "name": "慧与",
+          "market": "US"
+        }
+      ],
+      "why": "整机销售渠道扩展有利于 AMD GPU／CPU 进入企业机房，也给 HPE 增加系统集成和服务机会。兼容、交付、利用率和正式订单决定兑现幅度，伙伴扩展不直接代表从英伟达转单。",
+      "watch": "看 OEM 出货节奏、具名客户签约或付费部署，区分产品发布、整机出货和收入确认。",
+      "sources": [
+        {
+          "label": "AMD／HPE 联合公告：扩大 AI 基础设施合作",
+          "kind": "primary",
+          "url": "https://newsroom.amd.com/news/amd-hpe-accelerate-ai-deployment-enterprise-modernization/"
+        }
+      ]
+    },
+    {
+      "id": "salesforce-fy27-q3-cash-vs-ai-usage",
+      "sourceDate": "2026-12-02",
+      "title": "Salesforce 营收增 13%、全年指引上调，但季度自由现金流同比降 33%",
+      "fact": "FY2027 Q3 营收约 116 亿美元，同比增 13%，其中 Informatica 贡献约 4.70 亿美元；经营现金流约 16 亿美元，同比降 29%，自由现金流约 15 亿美元，同比降 33%。公司上调全年营收指引中值，新区间为 462.5 亿–464.0 亿美元。",
+      "direction": "mixed",
+      "sector": "AI 应用",
+      "tickers": [
+        {
+          "symbol": "CRM",
+          "name": "Salesforce",
+          "market": "US"
+        }
+      ],
+      "why": "订阅、续费及 AI 产品结合支撑增长预期，但并购拉动、付费使用、现金回收需分别核查。公司披露的智能体工作量不等于同额收入，不能用使用量替代现金流判断。",
+      "watch": "看下季剔除并购后的增速、AI 高阶许可证向付费扩张的转化，以及经营现金流是否恢复。",
+      "sources": [
+        {
+          "label": "Salesforce 投资者关系：分季度业绩",
+          "kind": "primary",
+          "url": "https://investor.salesforce.com/financials/quarterly-results/default.aspx"
+        },
+        {
+          "label": "Salesforce FY2027 Q3 产品与业务披露",
+          "kind": "primary",
+          "url": "https://www.salesforce.com/news/stories/fy27-q3-highlights/"
+        }
+      ]
+    },
+    {
+      "id": "vistra-helix-bryant-ranch-data-center-power",
+      "sourceDate": "2026-12-02",
+      "title": "Vistra 等签西得州 AI 园区供电方案：一期 486 MW、首阶段购电 15 年",
+      "fact": "Vistra、Diamondback Energy 与 Helix Digital Infrastructure 宣布合作。西得州 Bryant Ranch 园区首阶段方案包括约 486 MW 模块化发电／储能、投资最高约 23 亿美元；首阶段签署 15 年购电协议，AI 客户未具名，目标 2027 年第四季度开始供电。",
+      "direction": "mixed",
+      "sector": "数据中心与电力",
+      "tickers": [
+        {
+          "symbol": "VST",
+          "name": "Vistra",
+          "market": "US"
+        },
+        {
+          "symbol": "FANG",
+          "name": "Diamondback Energy",
+          "market": "US"
+        }
+      ],
+      "why": "长期购电合同提高项目需求可见性，利于 VST 电力服务及 FANG 的气源和土地利用；合资资本开支、设施建设与接入时间仍有风险，投资上限不是 Vistra 当年收入。",
+      "watch": "看资本投入分担、按期投运、用电协议履约以及后续独立并网许可；不从客户描述猜是哪家模型公司。",
+      "sources": [
+        {
+          "label": "Vistra 投资者关系：西得州项目联合公告",
+          "kind": "primary",
+          "url": "https://investor.vistracorp.com/2026-12-02-Vistra%2C-Diamondback-Energy%2C-and-Helix-Digital-Infrastructure-Announce-Partnership-and-Multi-Technology-Power-Agreement-for-a-Data-Center-Campus-in-West-Texas"
+        },
+        {
+          "label": "DCD：一期容量、购电合同及并网条件",
+          "kind": "media",
+          "url": "https://www.datacenterdynamics.com/en/news/vistra-diamondback-and-helix-form-jv-to-develop-486mw-bridge-to-grid-power-solution-for-texas-data-center-campus/"
+        }
+      ]
+    },
+    {
+      "id": "yofc-fiber-rally-risk-disclosure",
+      "sourceDate": "2026-12-03",
+      "title": "长飞光纤涨停后再提示风险：股价累计涨约 40.5%，需求仍有不确定性",
+      "fact": "长飞说明 12 月 2 日 A 股收于涨停；相对 11 月 26 日收盘累计涨约 40.5%，12 月 2 日滚动市盈率约 38 倍。公司称经营未发生重大变化，未来数据中心资本开支及其对产品需求仍有不确定性。",
+      "direction": "down",
+      "sector": "数据中心与电力",
+      "tickers": [
+        {
+          "symbol": "601869",
+          "name": "长飞光纤",
+          "market": "CN"
+        },
+        {
+          "symbol": "06869",
+          "name": "长飞光纤光缆",
+          "market": "HK"
+        }
+      ],
+      "why": "公司风险提示限制市场把短线涨幅当成新增业绩的做法，情绪面偏利空；不等于光纤行业利润下修。A/H 股的流动性和定价各异，不机械套用同一交易节奏。",
+      "watch": "复核数据中心光缆的实际新增订单、出货、毛利与交付，区分 A 股涨停、H 股跌涨和公司基本面。",
+      "sources": [
+        {
+          "label": "长飞光纤：股票交易风险提示公告",
+          "kind": "primary",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-12-03/1225702695.PDF"
+        }
+      ]
+    },
+    {
+      "id": "shenzhen-huaqiang-ai-compute-revenue-below-point-four",
+      "sourceDate": "2026-12-03",
+      "title": "深圳华强披露：上半年 AI 算力综合服务收入占比不到 0.4%",
+      "fact": "12 月 2 日收盘后，公司在异动公告中表示连续三个交易日收盘涨幅偏离值累计超过 20%；公司 AI 算力综合服务包括华为计算部件总经销等业务，但 2026 年上半年相关收入占公司总收入不到 0.4%。",
+      "direction": "down",
+      "sector": "芯片与算力",
+      "tickers": [
+        {
+          "symbol": "000062",
+          "name": "深圳华强",
+          "market": "CN"
+        }
+      ],
+      "why": "昇腾生态的技术利好与分销商短期利润贡献需要拆开。较低的初始收入占比削弱仅凭概念给出高增长预期的依据，不能把该占比外推到下半年。",
+      "watch": "等带合同额的订单、分部收入、毛利和回款数据；没有增量披露前，不按芯片供应商口径估算华强利润弹性。",
+      "sources": [
+        {
+          "label": "深圳华强：股票交易异常波动公告",
+          "kind": "primary",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-12-03/1225704695.PDF"
+        }
+      ]
+    },
+    {
+      "id": "china-nine-agency-ai-urban-governance-2030",
+      "sourceDate": "2026-12-02",
+      "title": "九部门部署人工智能＋城市治理：到 2030 年建设示范工程与治理智能体",
+      "fact": "国家数据局发布九部门意见，提出到 2030 年推动标志性创新工程、城市治理智能体和高质量数据集，并推进城市信息模型平台与城市运行管理系统的融合。",
+      "direction": "mixed",
+      "sector": "AI 应用",
+      "tickers": [
+        {
+          "symbol": "300075",
+          "name": "数字政通",
+          "market": "CN"
+        }
+      ],
+      "why": "对数字治理软件、数据治理与城市运营平台提供潜在需求方向；数字政通是相关业务观察标的，不是该文件指定供应商。全国目标也不是已下达预算、招标或公司订单。",
+      "watch": "看地方财政预算、正式招标文件、供应商中标及验收回款；把政策目标与可确认合同分开。",
+      "sources": [
+        {
+          "label": "国家数据局：九部门关于人工智能＋城市治理的意见",
+          "kind": "primary",
+          "url": "https://www.nda.gov.cn/sjj/zwgk/zcfb/1202/20261202193631146753972_pc.html"
+        },
+        {
+          "label": "数字政通：公司公告及城市治理业务资料",
+          "kind": "primary",
+          "url": "https://www.egova.com.cn/Public/uploads/697ffe7552317.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ai-cryptography-research-nsa-pqc-migration-guidance",
+      "sourceDate": "2026-12-02",
+      "title": "AI 密码学研究引发迁移关注；NSA 加快推动后量子升级，并非标准已被破解",
+      "fact": "美国 NSA 12 月 2 日建议加快国家安全系统的后量子密码迁移。英国 NCSC 对近期 AI 辅助的格密码理论研究的判断是：不构成对目前标准化后量子密码的现实威胁，英国迁移时间表不变。IBM Research 也对研究的边界作了说明。",
+      "direction": "mixed",
+      "sector": "政策与市场",
+      "tickers": [
+        {
+          "symbol": "IBM",
+          "name": "IBM",
+          "market": "US"
+        }
+      ],
+      "why": "迁移节奏变化可能增加企业安全改造、合规与服务需求，IBM 有公开的研究与产品敞口；政策建议不等于厂商拿到订单，理论结果也不能外推成互联网加密已经失效。",
+      "watch": "关注机构采购、认证合规与厂商披露的付费迁移项目，避免以理论研究或媒体标题推算当期收入。",
+      "sources": [
+        {
+          "label": "美国 NSA：加快国家安全系统后量子迁移",
+          "kind": "primary",
+          "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/"
+        },
+        {
+          "label": "英国 NCSC：后量子密码研究评估",
+          "kind": "primary",
+          "url": "https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research"
+        },
+        {
+          "label": "IBM Research：对后量子密码研究的评估",
+          "kind": "primary",
+          "url": "https://research.ibm.com/blog/anthropic-pqc-security"
+        }
+      ]
+    }
+  ],
+  "recommendations": [
+    {
+      "horizon": "下一交易日",
+      "target": "SNOW／CRM：区分云软件收入、使用和回款",
+      "action": "SNOW 先看财报后的常规收盘是否确认；CRM 先观察现金流改善，不凭 AI 工作量上升加仓。",
+      "trigger": "SNOW 首个常规收盘维持在 12 月 2 日财报前收盘之上；CRM 需看到下一季现金流与剔除并购后的增长改善。",
+      "risk": "盘后波动、分部口径和公司指引都不是已经实现的利润。"
+    },
+    {
+      "horizon": "未来 1–3 个月",
+      "target": "英伟达／AMD／HPE：合规与交付是两条线",
+      "action": "英伟达不凭听证单独追空；AMD/HPE 看商业交付，不以合作公告替代订单。",
+      "trigger": "英伟达只响应正式规则或量化的订单变动；AMD/HPE 等具名客户订单与出货窗口。",
+      "risk": "监管范围、客户认证、供应和液冷部署会改变收入兑现时间。"
+    },
+    {
+      "horizon": "未来 1–3 个月",
+      "target": "长飞光纤／深圳华强：验证国产算力链的利润增量",
+      "action": "不追逐仅有主题热度的放量上涨，已持仓按预设仓位上限复核。",
+      "trigger": "分别跟新型光纤订单与毛利、AI 分销收入占比与回款；待数据出现再评估。",
+      "risk": "收入弹性、现金占用和短线涨幅之间不是线性关系。"
+    }
+  ],
+  "tradePlans": [
+    {
+      "action": "add",
+      "state": "waiting",
+      "ticker": {
+        "symbol": "SNOW",
+        "name": "Snowflake",
+        "market": "US"
+      },
+      "horizon": "下一交易日",
+      "rationale": "FY2027 Q3 产品收入同比增 45%，全年产品收入指引上调。使用与留存改善偏积极，但报告在常规交易收盘后公布。",
+      "trigger": "仅限已有仓位且未超目标权重。财报后首个美股常规收盘高于财报前的 298.75 美元，再评估分批加仓；盘后报价不触发。",
+      "invalidation": "后续收盘跌回 12 月 2 日基准下方，或公司下修 Q4 产品收入指引至 17.19 亿美元以下，撤销加仓判断。",
+      "risk": "若开盘大幅跳空，成交滑点和估值回撤可抵消业绩改善；产品收入并非 AI 单项收入。",
+      "sources": [
+        {
+          "label": "Snowflake FY2027 Q3 财报演示材料",
+          "kind": "primary",
+          "url": "https://s26.q4cdn.com/463892824/files/doc_financials/2027/q3/Q3-FY2027-Investor-Presentation_vFF.pdf"
+        },
+        {
+          "label": "Snowflake 投资者关系：分季度业绩",
+          "kind": "primary",
+          "url": "https://investors.snowflake.com/financials/quarterly-results/default.aspx"
+        }
+      ]
+    },
+    {
+      "action": "long",
+      "state": "waiting",
+      "ticker": {
+        "symbol": "AMD",
+        "name": "AMD",
+        "market": "US"
+      },
+      "horizon": "未来 1–3 个月",
+      "rationale": "HPE 扩大 Helios 整机渠道，提高 AMD 数据中心 CPU/GPU 的客户可达性，但未披露新增合同金额。",
+      "trigger": "等待具名终端客户的付费订单或已交付的生产部署；再核对公司是否维持适用的数据中心营收展望，条件同时满足才评估小仓做多。",
+      "invalidation": "交付实质延期、具名订单被取消，或公司将数据中心增长展望下修。",
+      "risk": "软硬件适配、机柜集成、供应能力与竞争定价影响利润，合作公告不提供交易时点保证。",
+      "sources": [
+        {
+          "label": "AMD／HPE 联合公告：扩大 AI 基础设施合作",
+          "kind": "primary",
+          "url": "https://newsroom.amd.com/news/amd-hpe-accelerate-ai-deployment-enterprise-modernization/"
+        }
+      ]
+    },
+    {
+      "action": "reduce",
+      "state": "waiting",
+      "ticker": {
+        "symbol": "601869",
+        "name": "长飞光纤",
+        "market": "CN"
+      },
+      "horizon": "下一交易日",
+      "rationale": "A 股累计涨幅较大，公司提示资本开支和设备需求仍有不确定性。风险信号针对情绪，不等于公司已下调经营预期。",
+      "trigger": "仅限已有持仓且高于目标仓位。若下一 A 股交易日收盘低于 12 月 2 日基准 282.81 元，且未见可核实的增量订单，复核并考虑降至原定仓位。",
+      "invalidation": "后续常规收盘重新站上参考价，或公司披露具备明确金额与交付周期的新增订单，重新评估，不机械减持。",
+      "risk": "涨跌停和流动性可能导致滑点；H 股波动不能替代 A 股交易条件。",
+      "sources": [
+        {
+          "label": "长飞光纤：股票交易风险提示公告",
+          "kind": "primary",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-12-03/1225702695.PDF"
+        }
+      ]
+    },
+    {
+      "action": "short",
+      "state": "review",
+      "ticker": {
+        "symbol": "NVDA",
+        "name": "英伟达",
+        "market": "US"
+      },
+      "horizon": "未来 1–3 个月",
+      "rationale": "听证增加出口与治理不确定性；此时未经证实的产品限制和单日下跌都不构成做空理由。",
+      "trigger": "观察项，不立即做空。须有已生效的出口变化或公司量化订单受损，而且股价在连续两个常规收盘相对费城半导体指数走弱，再复核借券与仓位风险。",
+      "invalidation": "正式规则覆盖有限、公司确认影响不重大，或股票重新跑赢半导体指数后撤销做空评估。",
+      "risk": "做空可能发生逼空、借券成本上升与无限损失，听证、政策和价格不是同一信号。",
+      "sources": [
+        {
+          "label": "美国参议院银行委员会：公开听证安排",
+          "kind": "primary",
+          "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls"
+        },
+        {
+          "label": "美联社：众议院 12 月 2 日后续问询",
+          "kind": "media",
+          "url": "https://apnews.com/article/jensen-huang-nvidia-trump-lutnick-chinese-spy-8772e75cc4e79ade3701c82ce4a9f697"
+        }
+      ]
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-12-03",
+      "title": "23:00（北京时间）｜英伟达出口管制公开听证",
+      "focus": "看证词及委员会是否有新的书面要求。公开听证本身不等于新政落地。",
+      "source": {
+        "label": "美国参议院银行委员会：公开听证安排",
+        "kind": "primary",
+        "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls"
+      }
+    },
+    {
+      "date": "2026-12-04",
+      "title": "21:30（北京时间）｜美国 11 月非农就业",
+      "focus": "核对新增就业、失业率与薪资，观察美债收益率和成长股折现率。",
+      "source": {
+        "label": "美国劳工统计局 2026 年 12 月发布日程",
+        "kind": "primary",
+        "url": "https://www.bls.gov/schedule/2026/12_sched.htm"
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "title": "北京时间 12 月 10 日凌晨｜美联储 12 月议息结果",
+      "focus": "美国当地 12 月 8–9 日开会，关注利率决议与经济预测。",
+      "source": {
+        "label": "美联储 2026 年 12 月官方日程",
+        "kind": "primary",
+        "url": "https://www.federalreserve.gov/newsevents/2026-december.htm"
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "title": "06:00（北京时间）｜博通 FY2026 Q4 财报电话会",
+      "focus": "关注定制 AI 芯片、网络业务、客户集中度与新的下一季指引。",
+      "source": {
+        "label": "博通官方财报日程",
+        "kind": "primary",
+        "url": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announce-fourth-quarter-and-fiscal-year-2026"
+      }
+    }
+  ],
+  "marketSnapshot": {
+    "asOf": "2026-12-02T23:13:17.000Z",
+    "indices": [
+      {
+        "symbol": "SPX",
+        "market": "US",
+        "tradeDate": "2026-12-02",
+        "close": 7401.26,
+        "changePct": -0.04,
+        "source": {
+          "label": "Yahoo Finance · 常规收盘",
+          "url": "https://finance.yahoo.com/quote/%5EGSPC/history/"
+        },
+        "name": "标普 500"
+      },
+      {
+        "symbol": "IXIC",
+        "market": "US",
+        "tradeDate": "2026-12-02",
+        "close": 24689.01,
+        "changePct": -0.45,
+        "source": {
+          "label": "Yahoo Finance · 常规收盘",
+          "url": "https://finance.yahoo.com/quote/%5EIXIC/history/"
+        },
+        "name": "纳斯达克综合"
+      },
+      {
+        "symbol": "DJI",
+        "market": "US",
+        "tradeDate": "2026-12-02",
+        "close": 51257.32,
+        "changePct": 0.63,
+        "source": {
+          "label": "Yahoo Finance · 常规收盘",
+          "url": "https://finance.yahoo.com/quote/%5EDJI/history/"
+        },
+        "name": "道琼斯工业"
+      },
+      {
+        "symbol": "SOX",
+        "market": "US",
+        "tradeDate": "2026-12-02",
+        "close": 9626.8,
+        "changePct": -2.59,
+        "source": {
+          "label": "Yahoo Finance · 常规收盘",
+          "url": "https://finance.yahoo.com/quote/%5ESOX/history/"
+        },
+        "name": "费城半导体"
+      },
+      {
+        "symbol": "000001",
+        "market": "CN",
+        "tradeDate": "2026-12-02",
+        "close": 3667.76,
+        "changePct": 0.4,
+        "source": {
+          "label": "东方财富 · 指数收盘行情",
+          "url": "https://quote.eastmoney.com/zssh000001.html"
+        },
+        "name": "上证指数"
+      },
+      {
+        "symbol": "399001",
+        "market": "CN",
+        "tradeDate": "2026-12-02",
+        "close": 11062.43,
+        "changePct": 0.55,
+        "source": {
+          "label": "东方财富 · 指数收盘行情",
+          "url": "https://quote.eastmoney.com/zssz399001.html"
+        },
+        "name": "深证成指"
+      },
+      {
+        "symbol": "399006",
+        "market": "CN",
+        "tradeDate": "2026-12-02",
+        "close": 2484.3,
+        "changePct": 0.62,
+        "source": {
+          "label": "东方财富 · 指数收盘行情",
+          "url": "https://quote.eastmoney.com/zssz399006.html"
+        },
+        "name": "创业板指"
+      },
+      {
+        "symbol": "HSI",
+        "market": "HK",
+        "tradeDate": "2026-12-02",
+        "close": 22663.35,
+        "changePct": -0.6,
+        "source": {
+          "label": "恒生指数公司 · 交易日收盘",
+          "url": "https://www.hsi.com.hk/zh-cn/indexes/all-indexes/index-details/?seriesCode=hsi"
+        },
+        "name": "恒生指数"
+      },
+      {
+        "symbol": "HSTECH",
+        "market": "HK",
+        "tradeDate": "2026-12-02",
+        "close": 3540.35,
+        "changePct": -1.3,
+        "source": {
+          "label": "恒生指数公司 · 交易日收盘",
+          "url": "https://www.hsi.com.hk/zh-cn/indexes/all-indexes/index-details/?seriesCode=hstech"
+        },
+        "name": "恒生科技"
+      }
+    ],
+    "stocks": [
+      {
+        "symbol": "NVDA",
+        "market": "US",
+        "tradeDate": "2026-12-02",
+        "close": 151.72,
+        "changePct": -3.16,
+        "source": {
+          "label": "Yahoo Finance · 常规收盘",
+          "url": "https://finance.yahoo.com/quote/NVDA/history/"
+        },
+        "currency": "USD"
+      },
+      {
+        "symbol": "SNOW",
+        "market": "US",
+        "tradeDate": "2026-12-02",
+        "close": 298.75,
+        "changePct": -0.32,
+        "source": {
+          "label": "Yahoo Finance · 常规收盘",
+          "url": "https://finance.yahoo.com/quote/SNOW/history/"
+        },
+        "currency": "USD"
+      },
+      {
+        "symbol": "CRM",
+        "market": "US",
+        "tradeDate": "2026-12-02",
+        "close": 192.37,
+        "changePct": -1.09,
+        "source": {
+          "label": "Yahoo Finance · 常规收盘",
+          "url": "https://finance.yahoo.com/quote/CRM/history/"
+        },
+        "currency": "USD"
+      },
+      {
+        "symbol": "AMD",
+        "market": "US",
+        "tradeDate": "2026-12-02",
+        "close": 457.75,
+        "changePct": -1.28,
+        "source": {
+          "label": "Yahoo Finance · 常规收盘",
+          "url": "https://finance.yahoo.com/quote/AMD/history/"
+        },
+        "currency": "USD"
+      },
+      {
+        "symbol": "HPE",
+        "market": "US",
+        "tradeDate": "2026-12-02",
+        "close": 46.13,
+        "changePct": -1.16,
+        "source": {
+          "label": "Yahoo Finance · 常规收盘",
+          "url": "https://finance.yahoo.com/quote/HPE/history/"
+        },
+        "currency": "USD"
+      },
+      {
+        "symbol": "VST",
+        "market": "US",
+        "tradeDate": "2026-12-02",
+        "close": 134.14,
+        "changePct": 2.39,
+        "source": {
+          "label": "Yahoo Finance · 常规收盘",
+          "url": "https://finance.yahoo.com/quote/VST/history/"
+        },
+        "currency": "USD"
+      },
+      {
+        "symbol": "FANG",
+        "market": "US",
+        "tradeDate": "2026-12-02",
+        "close": 187.77,
+        "changePct": 0.54,
+        "source": {
+          "label": "Yahoo Finance · 常规收盘",
+          "url": "https://finance.yahoo.com/quote/FANG/history/"
+        },
+        "currency": "USD"
+      },
+      {
+        "symbol": "IBM",
+        "market": "US",
+        "tradeDate": "2026-12-02",
+        "close": 252.66,
+        "changePct": 2.48,
+        "source": {
+          "label": "Yahoo Finance · 常规收盘",
+          "url": "https://finance.yahoo.com/quote/IBM/history/"
+        },
+        "currency": "USD"
+      },
+      {
+        "symbol": "601869",
+        "market": "CN",
+        "tradeDate": "2026-12-02",
+        "close": 282.81,
+        "changePct": 10,
+        "source": {
+          "label": "东方财富 · 个股收盘行情",
+          "url": "https://quote.eastmoney.com/sh601869.html"
+        },
+        "currency": "CNY"
+      },
+      {
+        "symbol": "000062",
+        "market": "CN",
+        "tradeDate": "2026-12-02",
+        "close": 23.72,
+        "changePct": 10.02,
+        "source": {
+          "label": "东方财富 · 个股收盘行情",
+          "url": "https://quote.eastmoney.com/sz000062.html"
+        },
+        "currency": "CNY"
+      },
+      {
+        "symbol": "300075",
+        "market": "CN",
+        "tradeDate": "2026-12-02",
+        "close": 8.8,
+        "changePct": 5.64,
+        "source": {
+          "label": "东方财富 · 个股收盘行情",
+          "url": "https://quote.eastmoney.com/sz300075.html"
+        },
+        "currency": "CNY"
+      },
+      {
+        "symbol": "06869",
+        "market": "HK",
+        "tradeDate": "2026-12-02",
+        "close": 93.3,
+        "changePct": 5.78,
+        "source": {
+          "label": "东方财富 · 个股收盘行情",
+          "url": "https://quote.eastmoney.com/hk06869.html"
+        },
+        "currency": "HKD"
+      }
+    ]
+  }
+}
