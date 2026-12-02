@@ -2,8 +2,8 @@
 
 import React, { useCallback, useEffect, useRef, useState } from "react";
 import {
-  beijingClock, beijingDate, directionLabel, directions, marketLabel, markets, tradeActions, tradeLabel,
-  type DashboardData, type Direction, type Edition, type Market, type NewsItem, type TradeAction, type TradePlan,
+  beijingClock, beijingDate, directionLabel, directions, marketLabel, markets, quoteKey, tradeActions, tradeLabel,
+  type DashboardData, type Direction, type Edition, type Market, type MarketSnapshot, type NewsItem, type StockQuote, type TradeAction, type TradePlan,
 } from "../lib/edition";
 
 type IconName = "signal" | "calendar" | "refresh" | "arrow" | "up" | "down" | "mixed" | "chevron" | "compass" | "clock" | "list";
@@ -74,11 +74,59 @@ function SourceLink({ source }: { source: { label: string; url: string } }) {
   </a>;
 }
 
+const closeFormat = new Intl.NumberFormat("zh-CN", { minimumFractionDigits: 2, maximumFractionDigits: 3 });
+const indexFormat = new Intl.NumberFormat("zh-CN", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+const quoteMarkets = ["US", "CN", "HK"] as const;
+type Quotes = Map<string, StockQuote>;
+
+function Change({ pct }: { pct: number }) {
+  const sign = pct > 0 ? "+" : pct < 0 ? "−" : "";
+  const move = pct > 0 ? "gain" : pct < 0 ? "loss" : "flat";
+  return <b className={"data-change " + move}>{sign}{Math.abs(pct).toFixed(2)}%</b>;
+}
+
+function MarketPanel({ snapshot }: { snapshot?: MarketSnapshot }) {
+  return (
+    <section className="market-panel" id="market" aria-labelledby="market-title">
+      <div className="market-head">
+        <div><div className="kicker">MARKET SNAPSHOT</div><h2 id="market-title">大盘行情</h2></div>
+        {snapshot && <span className="market-stamp"><time dateTime={snapshot.asOf}>{beijingDate(snapshot.asOf).slice(5)} {beijingClock(snapshot.asOf)}</time> · 北京时间截稿</span>}
+      </div>
+      {snapshot ? <>
+        <p className="market-caption">各市场截稿时最近的常规收盘。涨跌幅相对上一交易日收盘，不含盘前盘后。</p>
+        <div className="market-groups">
+          {quoteMarkets.map((market) => {
+            const indices = snapshot.indices.filter((quote) => quote.market === market);
+            return <div className="market-group" key={market}>
+              <h3>{marketLabel[market]}</h3>
+              {indices.length ? <ul>{indices.map((quote) => <li key={quote.symbol}>
+                <a className="index-quote" href={quote.source.url} target="_blank" rel="noopener noreferrer" title={quote.source.label}>
+                  <span className="index-name">{quote.name}<time dateTime={quote.tradeDate}>{shortDate(quote.tradeDate)} 收盘</time></span>
+                  <strong>{indexFormat.format(quote.close)}</strong>
+                  <Change pct={quote.changePct}/>
+                </a>
+              </li>)}</ul> : <p className="market-no-data">本期暂无可核实数据</p>}
+            </div>;
+          })}
+        </div>
+      </> : <p className="market-caption">本期存档未收录行情快照。</p>}
+    </section>
+  );
+}
+
+function StockMove({ quote }: { quote: StockQuote }) {
+  return <span className="stock-move">
+    <strong>{closeFormat.format(quote.close)} <abbr>{quote.currency}</abbr></strong>
+    <Change pct={quote.changePct}/>
+    <time dateTime={quote.tradeDate}>{shortDate(quote.tradeDate)} 收盘</time>
+  </span>;
+}
+
 const tradeIcons: Record<TradeAction, IconName> = {
   add: "up", reduce: "down", long: "arrow", short: "down",
 };
 
-function TradeDesk({ plans }: { plans: TradePlan[] }) {
+function TradeDesk({ plans, quotes }: { plans: TradePlan[]; quotes?: Quotes }) {
   const [action, setAction] = useState<TradeAction | "all">("all");
   const visible = plans.filter((plan) => action === "all" || plan.action === action);
   return (
@@ -94,12 +142,15 @@ function TradeDesk({ plans }: { plans: TradePlan[] }) {
       <p className="desk-caption">按财报、公告和市场信号制定。条件未满足时先观望；加仓和减持仅适用于已有持仓。</p>
       <span className="sr-only" role="status">显示 {visible.length} 项交易计划</span>
       {visible.length > 0 ? <div className="trade-grid">
-        {visible.map(({ ticker, action, state, horizon, rationale, trigger, invalidation, risk, sources }) => (
+        {visible.map(({ ticker, action, state, horizon, rationale, trigger, invalidation, risk, sources }) => {
+          const quote = quotes?.get(quoteKey(ticker));
+          return (
           <article className={"trade-card " + action} key={ticker.market + ticker.symbol}>
             <div className="trade-top"><span className="trade-badge"><Icon name={tradeIcons[action]} size={17}/>{tradeLabel[action]}</span>
               <span className="trade-state"><span aria-hidden="true"/>{state === "review" ? "交易日前复核" : "待触发"}</span></div>
             <h3><b>{ticker.symbol}</b><span>{ticker.name}</span></h3>
             <p className="trade-horizon">{marketLabel[ticker.market]} <span aria-hidden="true">/</span> {horizon}</p>
+            {quote && <a className="trade-quote" href={quote.source.url} target="_blank" rel="noopener noreferrer" title={quote.source.label}><StockMove quote={quote}/></a>}
             <p className="trade-rationale">{rationale}</p>
             <dl className="trade-conditions">
               <div><dt>触发</dt><dd>{trigger}</dd></div>
@@ -111,13 +162,14 @@ function TradeDesk({ plans }: { plans: TradePlan[] }) {
               <div className="sources">{sources.map((source) => <SourceLink key={source.url} source={source}/>)}</div>
             </details>
           </article>
-        ))}
+          );
+        })}
       </div> : <div className="trade-empty">{plans.length ? "本期没有这类操作。" : "本期暂无可核实且具备明确触发条件的具体操作。"}</div>}
     </section>
   );
 }
 
-function Article({ item, rank }: { item: NewsItem; rank: number }) {
+function Article({ item, rank, quotes }: { item: NewsItem; rank: number; quotes?: Quotes }) {
   const itemMarkets = unique(item.tickers.map(({ market }) => market));
   return (
     <article className="article" aria-labelledby={"news-" + item.id}>
@@ -133,9 +185,14 @@ function Article({ item, rank }: { item: NewsItem; rank: number }) {
         <h3 id={"news-" + item.id}>{item.title}</h3>
         <p className="fact">{item.fact}</p>
         <div className="tickers" aria-label="相关标的">
-          {item.tickers.map((ticker) => <span className="ticker" key={ticker.market + ticker.symbol}>
-            <b>{ticker.symbol}</b><span>{ticker.name}</span>
-          </span>)}
+          {item.tickers.map((ticker) => {
+            const key = quoteKey(ticker);
+            const quote = quotes?.get(key);
+            const name = <span className="ticker-name"><b>{ticker.symbol}</b> {ticker.name}</span>;
+            return quote ? <a className="ticker ticker-with-quote" key={key} href={quote.source.url} target="_blank" rel="noopener noreferrer" title={quote.source.label}>
+              {name}<StockMove quote={quote}/>
+            </a> : <span className="ticker" key={key}>{name}{quotes && <span className="quote-missing">暂无收盘数据</span>}</span>;
+          })}
         </div>
         <p className="reason"><b>影响逻辑</b><span>{item.why}</span></p>
         <details className="watch">
@@ -262,6 +319,7 @@ export default function Dashboard({
   }, [selected, refresh]);
 
   const edition = data.edition;
+  const quotes = edition?.marketSnapshot ? new Map(edition.marketSnapshot.stocks.map((quote) => [quoteKey(quote), quote])) : undefined;
   const articles = edition?.news ?? [];
   const filtered = articles.map((item, index) => ({ item, rank: index + 1 })).filter(({ item }) =>
     (market === "all" || item.tickers.some((ticker) => ticker.market === market)) &&
@@ -280,7 +338,7 @@ export default function Dashboard({
             <span className="brand-mark"><Icon name="signal" size={24}/></span>
             <span className="brand-type"><strong>AI 股市晨报</strong><span>SIGNAL DESK</span></span>
           </a>
-          <nav aria-label="栏目"><a href="#signals">交易计划</a><a href="#news">市场要闻</a><a href="#observations">投资观察</a></nav>
+          <nav aria-label="栏目"><a href="#market">大盘行情</a><a href="#signals">交易计划</a><a href="#news">市场要闻</a><a href="#observations">投资观察</a></nav>
           <div className="schedule-chip"><span className="status-dot"/>每日 07:00 <span className="tz">· 北京时间</span></div>
         </div>
       </header>
@@ -308,6 +366,7 @@ export default function Dashboard({
           </div>
         </div>
         {message && <p className="read-warning" role="status">{message}</p>}
+        <MarketPanel snapshot={edition?.marketSnapshot}/>
         <section className="hero" aria-labelledby="brief-title">
           <div className="hero-copy">
             <div className="hero-kicker"><span className="mini-rule"/> 今日主线 <span className="kicker">/ MARKET BRIEFING</span></div>
@@ -320,7 +379,7 @@ export default function Dashboard({
           </div>
           <Balance items={articles}/>
         </section>
-        <TradeDesk key={edition?.date ?? "empty"} plans={edition?.tradePlans ?? []}/>
+        <TradeDesk key={edition?.date ?? "empty"} plans={edition?.tradePlans ?? []} quotes={quotes}/>
         <div className="content-grid">
           <section className="news" id="news" aria-labelledby="news-title">
             <div className="section-head">
@@ -339,7 +398,7 @@ export default function Dashboard({
             </div>}
             {edition?.note && <p className="edition-note">{edition.note}</p>}
             {filtered.length ? <div className="article-stack">
-              {filtered.map(({ item, rank }) => <Article key={item.id} item={item} rank={rank}/>)}
+              {filtered.map(({ item, rank }) => <Article key={item.id} item={item} rank={rank} quotes={quotes}/>)}
             </div> : <div className="empty">
               <span className="rail-icon"><Icon name="list" size={24}/></span>
               <h3>{articles.length ? "没有匹配的要闻" : edition ? "本期暂无可核实要闻" : "这里会显示本期要闻"}</h3>

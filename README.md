@@ -29,3 +29,11 @@ npm run publish:edition -- /absolute/path/to/edition.json
 
 命令在同一提交中更新源数据与 Pages 发布目录的日期存档和索引，按远端 HEAD 原子提交并读回确认。相同内容可重试；不覆盖更新截稿。发布任务依赖运行环境的 GitHub CLI 登录，部署流程本身不生成新闻。
 
+发布新稿时，若未提供 `marketSnapshot`，发布脚本会按截稿时间采集三地市场的最近一次常规收盘和关联标的行情。收盘涨跌幅比较上一交易日，不含盘前、盘后；同一期视频使用相同 JSON。行情缺失时按缺失显示，不回填后续交易的数据。旧期存档保留原样。
+
+仅采集并核查、不发布时：
+
+```sh
+node scripts/capture-market.mjs /absolute/path/to/edition.json /absolute/path/to/edition-with-quotes.json
+```
+

@@ -11,7 +11,7 @@ export const marketLabel: Record<(typeof markets)[number], string> = {
   US: "美股", CN: "A 股", HK: "港股", OTHER: "其他市场",
 };
 export const directionLabel: Record<(typeof directions)[number], string> = {
-  up: "利好", down: "利空", mixed: "分化",
+  up: "利多", down: "利空", mixed: "分化",
 };
 export const tradeLabel: Record<(typeof tradeActions)[number], string> = {
   add: "加仓", reduce: "减持", long: "做多", short: "做空",
@@ -39,6 +39,25 @@ const tickerSchema = z.object({
   symbol: z.string().trim().min(1).max(24).regex(/^[A-Z0-9._-]+$/),
   name: line(40),
   market: z.enum(markets),
+}).strict();
+
+const quoteMarkets = ["US", "CN", "HK"] as const;
+const currencies = ["USD", "CNY", "HKD"] as const;
+const currencyForMarket = { US: "USD", CN: "CNY", HK: "HKD" } as const;
+const quotedSession = {
+  symbol: tickerSchema.shape.symbol,
+  market: z.enum(quoteMarkets),
+  tradeDate: dateSchema,
+  close: z.number().finite().positive(),
+  changePct: z.number().finite().min(-100),
+  source: sourceSchema,
+};
+const indexQuoteSchema = z.object({ ...quotedSession, name: line(40) }).strict();
+const stockQuoteSchema = z.object({ ...quotedSession, currency: z.enum(currencies) }).strict();
+const marketSnapshotSchema = z.object({
+  asOf: z.string().datetime({ offset: true }).transform((value) => new Date(value).toISOString()),
+  indices: z.array(indexQuoteSchema).min(1).max(24),
+  stocks: z.array(stockQuoteSchema).max(80),
 }).strict();
 
 const newsSchema = z.object({
@@ -91,6 +110,7 @@ export const editionSchema = z.object({
   recommendations: z.array(recommendationSchema).max(3),
   tradePlans: z.array(tradePlanSchema).max(8).default([]),
   calendar: z.array(calendarSchema).max(8),
+  marketSnapshot: marketSnapshotSchema.optional(),
 }).strict().superRefine((edition, ctx) => {
   if (beijingDate(edition.asOf) !== edition.date) {
     ctx.addIssue({ code: z.ZodIssueCode.custom, path: ["asOf"], message: "截稿时间必须属于当期的北京时间日期" });
@@ -115,6 +135,26 @@ export const editionSchema = z.object({
   if (new Set(edition.tradePlans.map(({ ticker }) => ticker.market + ":" + ticker.symbol)).size !== edition.tradePlans.length) {
     ctx.addIssue({ code: z.ZodIssueCode.custom, path: ["tradePlans"], message: "同一标的每期只保留一项交易计划" });
   }
+  const snapshot = edition.marketSnapshot;
+  if (snapshot) {
+    if (snapshot.asOf !== edition.asOf) {
+      ctx.addIssue({ code: z.ZodIssueCode.custom, path: ["marketSnapshot", "asOf"], message: "行情快照须与本期截稿时间一致" });
+    }
+    for (const kind of ["indices", "stocks"] as const) {
+      const quotes = snapshot[kind];
+      const seen = new Set<string>();
+      for (const [i, quote] of quotes.entries()) {
+        const path = ["marketSnapshot", kind, i];
+        const key = quoteKey(quote);
+        if (seen.has(key)) ctx.addIssue({ code: z.ZodIssueCode.custom, path, message: "行情标的重复" });
+        seen.add(key);
+        if (quote.tradeDate > edition.date) ctx.addIssue({ code: z.ZodIssueCode.custom, path, message: "交易日不可晚于本期日期" });
+        if ("currency" in quote && quote.currency !== currencyForMarket[quote.market]) {
+          ctx.addIssue({ code: z.ZodIssueCode.custom, path, message: "价格币种需匹配上市市场" });
+        }
+      }
+    }
+  }
 });
 
 export type Edition = z.output<typeof editionSchema>;
@@ -123,11 +163,17 @@ export type Direction = NewsItem["direction"];
 export type Market = NewsItem["tickers"][number]["market"];
 export type TradePlan = Edition["tradePlans"][number];
 export type TradeAction = TradePlan["action"];
+export type MarketSnapshot = NonNullable<Edition["marketSnapshot"]>;
+export type StockQuote = MarketSnapshot["stocks"][number];
 export type DashboardData = {
   dates: string[];
   edition: Edition | null;
   publishedAt: string | null;
 };
+
+export function quoteKey({ market, symbol }: { market: Market; symbol: string }): string {
+  return market + ":" + (market === "HK" && /^\d+$/.test(symbol) ? symbol.padStart(5, "0") : symbol);
+}
 
 const dayFormatter = new Intl.DateTimeFormat("en-CA", {
   year: "numeric", month: "2-digit", day: "2-digit", timeZone: "Asia/Shanghai",

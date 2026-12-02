@@ -5,6 +5,7 @@ import Dashboard from "../app/dashboard";
 import { beijingDate, dateSchema, editionSchema, type DashboardData } from "../lib/edition";
 import "../app/globals.css";
 import "../app/glass.css";
+import "../app/market.css";
 
 const base = new URL("./editions/", location.href);
 const manifestSchema = z.object({ dates: z.array(dateSchema).max(366) }).strict();

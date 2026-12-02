@@ -448,5 +448,264 @@
         "url": "https://submissions.mirasmart.com/ISSCC2027/PDF/ISSCC2027AdvanceProgram.pdf#page=70"
       }
     }
-  ]
+  ],
+  "marketSnapshot": {
+    "asOf": "2026-12-01T23:43:09.000Z",
+    "indices": [
+      {
+        "symbol": "SPX",
+        "market": "US",
+        "tradeDate": "2026-12-01",
+        "close": 7404.2,
+        "changePct": 0.81,
+        "source": {
+          "label": "Yahoo Finance · 常规收盘",
+          "url": "https://finance.yahoo.com/quote/%5EGSPC/history/"
+        },
+        "name": "标普 500"
+      },
+      {
+        "symbol": "IXIC",
+        "market": "US",
+        "tradeDate": "2026-12-01",
+        "close": 24800.05,
+        "changePct": 1.31,
+        "source": {
+          "label": "Yahoo Finance · 常规收盘",
+          "url": "https://finance.yahoo.com/quote/%5EIXIC/history/"
+        },
+        "name": "纳斯达克综合"
+      },
+      {
+        "symbol": "DJI",
+        "market": "US",
+        "tradeDate": "2026-12-01",
+        "close": 50935.33,
+        "changePct": 0.22,
+        "source": {
+          "label": "Yahoo Finance · 常规收盘",
+          "url": "https://finance.yahoo.com/quote/%5EDJI/history/"
+        },
+        "name": "道琼斯工业"
+      },
+      {
+        "symbol": "SOX",
+        "market": "US",
+        "tradeDate": "2026-12-01",
+        "close": 9883.19,
+        "changePct": 4.71,
+        "source": {
+          "label": "Yahoo Finance · 常规收盘",
+          "url": "https://finance.yahoo.com/quote/%5ESOX/history/"
+        },
+        "name": "费城半导体"
+      },
+      {
+        "symbol": "000001",
+        "market": "CN",
+        "tradeDate": "2026-12-01",
+        "close": 3653.22,
+        "changePct": -0.58,
+        "source": {
+          "label": "东方财富 · 指数收盘行情",
+          "url": "https://quote.eastmoney.com/zssh000001.html"
+        },
+        "name": "上证指数"
+      },
+      {
+        "symbol": "399001",
+        "market": "CN",
+        "tradeDate": "2026-12-01",
+        "close": 11001.46,
+        "changePct": -1.37,
+        "source": {
+          "label": "东方财富 · 指数收盘行情",
+          "url": "https://quote.eastmoney.com/zssz399001.html"
+        },
+        "name": "深证成指"
+      },
+      {
+        "symbol": "399006",
+        "market": "CN",
+        "tradeDate": "2026-12-01",
+        "close": 2469.09,
+        "changePct": -2.88,
+        "source": {
+          "label": "东方财富 · 指数收盘行情",
+          "url": "https://quote.eastmoney.com/zssz399006.html"
+        },
+        "name": "创业板指"
+      },
+      {
+        "symbol": "HSI",
+        "market": "HK",
+        "tradeDate": "2026-12-01",
+        "close": 22800.89,
+        "changePct": -0.44,
+        "source": {
+          "label": "恒生指数公司 · 交易日收盘",
+          "url": "https://www.hsi.com.hk/zh-cn/indexes/all-indexes/index-details/?seriesCode=hsi"
+        },
+        "name": "恒生指数"
+      },
+      {
+        "symbol": "HSTECH",
+        "market": "HK",
+        "tradeDate": "2026-12-01",
+        "close": 3587.07,
+        "changePct": -2.31,
+        "source": {
+          "label": "恒生指数公司 · 交易日收盘",
+          "url": "https://www.hsi.com.hk/zh-cn/indexes/all-indexes/index-details/?seriesCode=hstech"
+        },
+        "name": "恒生科技"
+      }
+    ],
+    "stocks": [
+      {
+        "symbol": "000034",
+        "market": "CN",
+        "tradeDate": "2026-12-01",
+        "close": 23.79,
+        "changePct": 1.28,
+        "source": {
+          "label": "东方财富 · 个股收盘行情",
+          "url": "https://quote.eastmoney.com/sz000034.html"
+        },
+        "currency": "CNY"
+      },
+      {
+        "symbol": "002261",
+        "market": "CN",
+        "tradeDate": "2026-12-01",
+        "close": 27.91,
+        "changePct": 10.01,
+        "source": {
+          "label": "东方财富 · 个股收盘行情",
+          "url": "https://quote.eastmoney.com/sz002261.html"
+        },
+        "currency": "CNY"
+      },
+      {
+        "symbol": "NVDA",
+        "market": "US",
+        "tradeDate": "2026-12-01",
+        "close": 156.67,
+        "changePct": 2.7,
+        "source": {
+          "label": "Yahoo Finance · 常规收盘",
+          "url": "https://finance.yahoo.com/quote/NVDA/history/"
+        },
+        "currency": "USD"
+      },
+      {
+        "symbol": "AMZN",
+        "market": "US",
+        "tradeDate": "2026-12-01",
+        "close": 262.48,
+        "changePct": 1.45,
+        "source": {
+          "label": "Yahoo Finance · 常规收盘",
+          "url": "https://finance.yahoo.com/quote/AMZN/history/"
+        },
+        "currency": "USD"
+      },
+      {
+        "symbol": "MRVL",
+        "market": "US",
+        "tradeDate": "2026-12-01",
+        "close": 153.67,
+        "changePct": 6.03,
+        "source": {
+          "label": "Yahoo Finance · 常规收盘",
+          "url": "https://finance.yahoo.com/quote/MRVL/history/"
+        },
+        "currency": "USD"
+      },
+      {
+        "symbol": "LITE",
+        "market": "US",
+        "tradeDate": "2026-12-01",
+        "close": 580.35,
+        "changePct": 5.38,
+        "source": {
+          "label": "Yahoo Finance · 常规收盘",
+          "url": "https://finance.yahoo.com/quote/LITE/history/"
+        },
+        "currency": "USD"
+      },
+      {
+        "symbol": "CBRS",
+        "market": "US",
+        "tradeDate": "2026-12-01",
+        "close": 116.77,
+        "changePct": 17.29,
+        "source": {
+          "label": "Yahoo Finance · 常规收盘",
+          "url": "https://finance.yahoo.com/quote/CBRS/history/"
+        },
+        "currency": "USD"
+      },
+      {
+        "symbol": "NTAP",
+        "market": "US",
+        "tradeDate": "2026-12-01",
+        "close": 179.74,
+        "changePct": 6.23,
+        "source": {
+          "label": "Yahoo Finance · 常规收盘",
+          "url": "https://finance.yahoo.com/quote/NTAP/history/"
+        },
+        "currency": "USD"
+      },
+      {
+        "symbol": "00354",
+        "market": "HK",
+        "tradeDate": "2026-12-01",
+        "close": 3.44,
+        "changePct": -8.39,
+        "source": {
+          "label": "东方财富 · 个股收盘行情",
+          "url": "https://quote.eastmoney.com/hk00354.html"
+        },
+        "currency": "HKD"
+      },
+      {
+        "symbol": "300921",
+        "market": "CN",
+        "tradeDate": "2026-12-01",
+        "close": 12.45,
+        "changePct": -0.8,
+        "source": {
+          "label": "东方财富 · 个股收盘行情",
+          "url": "https://quote.eastmoney.com/sz300921.html"
+        },
+        "currency": "CNY"
+      },
+      {
+        "symbol": "NBIS",
+        "market": "US",
+        "tradeDate": "2026-12-01",
+        "close": 103.64,
+        "changePct": 8.72,
+        "source": {
+          "label": "Yahoo Finance · 常规收盘",
+          "url": "https://finance.yahoo.com/quote/NBIS/history/"
+        },
+        "currency": "USD"
+      },
+      {
+        "symbol": "09988",
+        "market": "HK",
+        "tradeDate": "2026-12-01",
+        "close": 87.35,
+        "changePct": -1.85,
+        "source": {
+          "label": "东方财富 · 个股收盘行情",
+          "url": "https://quote.eastmoney.com/hk09988.html"
+        },
+        "currency": "HKD"
+      }
+    ]
+  }
 }
