@@ -25,6 +25,7 @@ export const dateSchema = z.string().regex(/^\d{4}-\d{2}-\d{2}$/).refine((value)
 const line = (max: number) => z.string().trim().min(1).max(max);
 const sourceSchema = z.object({
   label: line(70),
+  kind: z.enum(["primary", "media"]).optional(),
   url: z.string().max(1200).refine((value) => {
     try {
       const url = new URL(value);

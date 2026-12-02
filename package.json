@@ -10,7 +10,7 @@
     "dev": "vite",
     "build": "vite build",
     "build:pages": "npm run verify && node scripts/build-pages.mjs",
-    "verify": "node scripts/verify-editions.mjs && tsc --noEmit",
+    "verify": "node scripts/verify-editions.mjs && node --test scripts/news-filter.test.mjs && tsc --noEmit",
     "preview": "vite preview",
     "publish:edition": "node scripts/publish-edition.mjs"
   },

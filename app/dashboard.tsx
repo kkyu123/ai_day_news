@@ -1,9 +1,11 @@
 "use client";
 
 import React, { useCallback, useEffect, useRef, useState } from "react";
+import { NewsDesk, SearchGlyph, focusNewsSearch } from "./news-desk";
+import { sourceRole, type NewsSource, type StoryMatch, type Ticker } from "../lib/news-filter";
 import {
-  beijingClock, beijingDate, directionLabel, directions, marketLabel, markets, quoteKey, tradeActions, tradeLabel,
-  type DashboardData, type Direction, type Edition, type Market, type MarketSnapshot, type NewsItem, type StockQuote, type TradeAction, type TradePlan,
+  beijingClock, beijingDate, directionLabel, directions, marketLabel, quoteKey, tradeActions, tradeLabel,
+  type DashboardData, type Edition, type MarketSnapshot, type NewsItem, type StockQuote, type TradeAction, type TradePlan,
 } from "../lib/edition";
 
 type IconName = "signal" | "calendar" | "refresh" | "arrow" | "up" | "down" | "mixed" | "chevron" | "compass" | "clock" | "list";
@@ -68,9 +70,11 @@ function Balance({ items }: { items: NewsItem[] }) {
   );
 }
 
-function SourceLink({ source }: { source: { label: string; url: string } }) {
+function SourceLink({ source, showType = false }: { source: NewsSource; showType?: boolean }) {
+  const role = showType ? sourceRole(source) : "other";
   return <a className="source" href={source.url} target="_blank" rel="noopener noreferrer">
-    {source.label}<Icon name="arrow" size={13}/>
+    {role !== "other" && <span className={"source-type " + role}>{role === "primary" ? "一手" : "媒体"}</span>}
+    {source.label}
   </a>;
 }
 
@@ -132,7 +136,7 @@ function TradeDesk({ plans, quotes }: { plans: TradePlan[]; quotes?: Quotes }) {
   return (
     <section className="trade-desk" id="signals" aria-labelledby="signals-title">
       <div className="section-head trade-head">
-        <div><div className="kicker">01 / TRADE DESK</div><h2 id="signals-title">交易计划</h2></div>
+        <div><div className="kicker">TRADE DESK</div><h2 id="signals-title">交易计划</h2></div>
         {plans.length > 0 && <div className="filter-group trade-filters" role="group" aria-label="操作筛选">
           <button type="button" aria-pressed={action === "all"} onClick={() => setAction("all")}>全部</button>
           {tradeActions.map((value) => <button key={value} type="button" className={value}
@@ -169,39 +173,66 @@ function TradeDesk({ plans, quotes }: { plans: TradePlan[]; quotes?: Quotes }) {
   );
 }
 
-function Article({ item, rank, quotes }: { item: NewsItem; rank: number; quotes?: Quotes }) {
+function Article({ row, currentDate, compact, watched, toggleWatch, canAddWatch }: {
+  row: StoryMatch; currentDate?: string; compact: boolean; watched: ReadonlySet<string>;
+  toggleWatch: (ticker: Ticker) => void; canAddWatch: boolean;
+}) {
+  const { item, rank, edition, previousDates } = row;
+  const relatedIssue = edition.date !== currentDate;
+  const articleId = "news-" + (relatedIssue ? edition.date + "-" : "") + item.id;
+  const quotes = edition.marketSnapshot ? new Map(edition.marketSnapshot.stocks.map(quote => [quoteKey(quote), quote])) : undefined;
   const itemMarkets = unique(item.tickers.map(({ market }) => market));
+  const sources = [...new Map(item.sources.map(source => [source.url, source])).values()];
+  const isPrimary = sources.some(source => sourceRole(source) === "primary");
+  const evidence = <>
+    <p className="reason"><b>影响逻辑</b><span>{item.why}</span></p>
+    <details className="watch">
+      <summary>验证信号<Icon name="chevron" size={14}/></summary>
+      <p>{item.watch}</p>
+    </details>
+    <div className="sources" aria-label="来源">
+      {sources.map((source) => <SourceLink key={source.url} source={source} showType/>)}
+    </div>
+    {previousDates.length > 0 && <div className="event-history">
+      <span>同一事件的往期版本</span>
+      {previousDates.map(date => <a key={date} href={"?date=" + date + "#news-" + item.id}>{shortDate(date)} 期</a>)}
+    </div>}
+  </>;
   return (
-    <article className="article" aria-labelledby={"news-" + item.id}>
-      <div className="article-rank" aria-label={"排序 " + rank}>{num(rank)}</div>
+    <article className={"article" + (compact ? " article-compact" : "")} aria-labelledby={articleId}>
+      <div className="article-rank" aria-label={"当期排序 " + rank}>{num(rank)}</div>
       <div className="article-content">
         <div className="article-meta">
           <span className={"impact " + item.direction}><Icon size={14} name={item.direction}/>{directionLabel[item.direction]}</span>
           <span>{item.sector}</span>
           <span className="meta-dot" aria-hidden="true"/>
           <span>{itemMarkets.map((market) => marketLabel[market]).join(" / ")}</span>
+          {isPrimary && <span className="first-party" title="含发布方原文、公告或原始文件">一手出处</span>}
           <time dateTime={item.sourceDate} title="来源所列日期">{shortDate(item.sourceDate)}</time>
         </div>
-        <h3 id={"news-" + item.id}>{item.title}</h3>
-        <p className="fact">{item.fact}</p>
+        <h3 id={articleId}>{item.title}</h3>
+        {relatedIssue && <a className="story-issue" href={"?date=" + edition.date + "#news-" + item.id}>{shortDate(edition.date)} 期存档</a>}
+        {!compact && <p className="fact">{item.fact}</p>}
         <div className="tickers" aria-label="相关标的">
           {item.tickers.map((ticker) => {
             const key = quoteKey(ticker);
             const quote = quotes?.get(key);
+            const following = watched.has(key);
             const name = <span className="ticker-name"><b>{ticker.symbol}</b> {ticker.name}</span>;
-            return quote ? <a className="ticker ticker-with-quote" key={key} href={quote.source.url} target="_blank" rel="noopener noreferrer" title={quote.source.label}>
-              {name}<StockMove quote={quote}/>
-            </a> : <span className="ticker" key={key}>{name}{quotes && <span className="quote-missing">暂无收盘数据</span>}</span>;
+            return <div className="ticker-control" key={key}>
+              {quote ? <a className="ticker ticker-with-quote" href={quote.source.url} target="_blank" rel="noopener noreferrer" title={quote.source.label}>
+                {name}<StockMove quote={quote}/>
+              </a> : <span className="ticker">{name}{quotes && <span className="quote-missing">暂无收盘数据</span>}</span>}
+              <button type="button" className="ticker-watch" aria-pressed={following} disabled={!following && !canAddWatch}
+                aria-label={(following ? "移除自选 " : "加入自选 ") + ticker.symbol + " " + ticker.name}
+                title={following ? "移除自选" : "加入自选"} onClick={() => toggleWatch(ticker)}>{following ? "★" : "☆"}</button>
+            </div>;
           })}
         </div>
-        <p className="reason"><b>影响逻辑</b><span>{item.why}</span></p>
-        <details className="watch">
-          <summary>验证信号<Icon name="chevron" size={14}/></summary>
-          <p>{item.watch}</p>
-        </details>
-        <div className="sources" aria-label="来源">
-          {item.sources.map((source) => <SourceLink key={source.url} source={source}/>)}
-        </div>
+        {compact ? <details className="watch compact-evidence">
+          <summary>展开事实与来源（{sources.length} 个链接）<Icon name="chevron" size={14}/></summary>
+          <p className="fact">{item.fact}</p>{evidence}
+        </details> : evidence}
       </div>
     </article>
   );
@@ -248,23 +279,36 @@ function Observations({ edition }: { edition: Edition | null }) {
 }
 
 export default function Dashboard({
-  initial, initialSelected, today, unavailable, loadEdition,
+  initial, initialSelected, today, unavailable, loadEdition, loadArchive,
 }: {
   initial: DashboardData;
   initialSelected: string;
   today: string;
   unavailable: boolean;
   loadEdition?: (date?: string) => Promise<DashboardData>;
+  loadArchive?: (date: string) => Promise<Edition>;
 }) {
   const [data, setData] = useState(initial);
   const [selected, setSelected] = useState(initialSelected);
   const [localToday, setLocalToday] = useState(today);
-  const [market, setMarket] = useState<Market | "all">("all");
-  const [direction, setDirection] = useState<Direction | "all">("all");
   const [loading, setLoading] = useState(false);
   const [message, setMessage] = useState(unavailable ? "晨报数据暂时读取失败，请稍后刷新。" : "");
   const requestVersion = useRef(0);
   const active = useRef(false);
+  const requestData = useCallback(async (date: string) => {
+    if (loadEdition) return loadEdition(date || undefined);
+    const response = await fetch("/api/editions" + (date ? "?date=" + encodeURIComponent(date) : ""), {
+      cache: "no-store", signal: AbortSignal.timeout(12000), headers: { Accept: "application/json" },
+    });
+    if (!response.ok) throw new Error("read_failed");
+    return await response.json() as DashboardData;
+  }, [loadEdition]);
+  const readArchive = useCallback(async (date: string) => {
+    if (loadArchive) return loadArchive(date);
+    const issue = (await requestData(date)).edition;
+    if (!issue || issue.date !== date) throw new Error("archive_unavailable");
+    return issue;
+  }, [loadArchive, requestData]);
   const refresh = useCallback(async (date: string, mode: "user" | "quiet") => {
     if (mode === "quiet" && active.current) return;
     const version = ++requestVersion.current;
@@ -274,16 +318,7 @@ export default function Dashboard({
       setMessage("");
     }
     try {
-      let next: DashboardData;
-      if (loadEdition) {
-        next = await loadEdition(date || undefined);
-      } else {
-        const response = await fetch("/api/editions" + (date ? "?date=" + encodeURIComponent(date) : ""), {
-          cache: "no-store", signal: AbortSignal.timeout(12000), headers: { Accept: "application/json" },
-        });
-        if (!response.ok) throw new Error("read_failed");
-        next = await response.json() as DashboardData;
-      }
+      const next = await requestData(date);
       if (version !== requestVersion.current) return;
       setData(next);
       setLocalToday(beijingDate());
@@ -303,7 +338,7 @@ export default function Dashboard({
         setLoading(false);
       }
     }
-  }, [loadEdition]);
+  }, [requestData]);
 
   useEffect(() => {
     if (selected) return;
@@ -317,14 +352,16 @@ export default function Dashboard({
       window.removeEventListener("focus", check);
     };
   }, [selected, refresh]);
+  useEffect(() => {
+    const anchor = window.location.hash.slice(1);
+    if (!anchor) return;
+    const frame = requestAnimationFrame(() => document.getElementById(anchor)?.scrollIntoView());
+    return () => cancelAnimationFrame(frame);
+  }, []);
 
   const edition = data.edition;
   const quotes = edition?.marketSnapshot ? new Map(edition.marketSnapshot.stocks.map((quote) => [quoteKey(quote), quote])) : undefined;
   const articles = edition?.news ?? [];
-  const filtered = articles.map((item, index) => ({ item, rank: index + 1 })).filter(({ item }) =>
-    (market === "all" || item.tickers.some((ticker) => ticker.market === market)) &&
-    (direction === "all" || item.direction === direction));
-  const visibleMarkets = markets.filter((value) => value !== "OTHER" || articles.some((item) => item.tickers.some((ticker) => ticker.market === value)));
   const tickerCount = unique(articles.flatMap((item) => item.tickers.map((ticker) => ticker.market + ":" + ticker.symbol))).length;
   const displayDate = edition?.date || selected || localToday;
   const editionStatus = !edition ? "尚未出刊" : edition.date !== data.dates[0] ? "历史回看" : edition.date < localToday ? "最近一期" : "最新一期";
@@ -338,7 +375,8 @@ export default function Dashboard({
             <span className="brand-mark"><Icon name="signal" size={24}/></span>
             <span className="brand-type"><strong>AI 股市晨报</strong><span>SIGNAL DESK</span></span>
           </a>
-          <nav aria-label="栏目"><a href="#market">大盘行情</a><a href="#signals">交易计划</a><a href="#news">市场要闻</a><a href="#observations">投资观察</a></nav>
+          <nav aria-label="栏目"><a href="#market">大盘行情</a><a href="#news">市场要闻</a><a href="#signals">交易计划</a><a href="#observations">投资观察</a></nav>
+          <button type="button" className="header-search" onClick={focusNewsSearch}><SearchGlyph size={17}/>搜新闻</button>
           <div className="schedule-chip"><span className="status-dot"/>每日 07:00 <span className="tz">· 北京时间</span></div>
         </div>
       </header>
@@ -350,8 +388,6 @@ export default function Dashboard({
             <label className="archive">
               <Icon name="calendar" size={16}/><span className="sr-only">选择晨报日期</span>
               <select aria-label="选择晨报日期" value={selected} onChange={(event) => {
-                setMarket("all");
-                setDirection("all");
                 void refresh(event.target.value, "user");
               }} disabled={loading}>
                 <option value="">最新一期</option>
@@ -379,35 +415,12 @@ export default function Dashboard({
           </div>
           <Balance items={articles}/>
         </section>
-        <TradeDesk key={edition?.date ?? "empty"} plans={edition?.tradePlans ?? []} quotes={quotes}/>
         <div className="content-grid">
-          <section className="news" id="news" aria-labelledby="news-title">
-            <div className="section-head">
-              <div><div className="kicker">02 / TOP STORIES</div><h2 id="news-title">市场要闻</h2></div>
-              <span className="news-count" aria-live="polite"><b>{num(filtered.length)}</b><span> / {num(articles.length)} 条</span></span>
-            </div>
-            {articles.length > 0 && <div className="filters" aria-label="筛选要闻">
-              <div className="filter-group" role="group" aria-label="市场">
-                <button type="button" aria-pressed={market === "all"} onClick={() => setMarket("all")}>全部市场</button>
-                {visibleMarkets.map((value) => <button type="button" aria-pressed={market === value} key={value} onClick={() => setMarket(value)}>{marketLabel[value]}</button>)}
-              </div>
-              <div className="filter-group direction-filters" role="group" aria-label="影响方向">
-                <button type="button" aria-pressed={direction === "all"} onClick={() => setDirection("all")}>全部方向</button>
-                {directions.map((value) => <button type="button" className={value} aria-pressed={direction === value} key={value} onClick={() => setDirection(value)}>{directionLabel[value]}</button>)}
-              </div>
-            </div>}
-            {edition?.note && <p className="edition-note">{edition.note}</p>}
-            {filtered.length ? <div className="article-stack">
-              {filtered.map(({ item, rank }) => <Article key={item.id} item={item} rank={rank} quotes={quotes}/>)}
-            </div> : <div className="empty">
-              <span className="rail-icon"><Icon name="list" size={24}/></span>
-              <h3>{articles.length ? "没有匹配的要闻" : edition ? "本期暂无可核实要闻" : "这里会显示本期要闻"}</h3>
-              <p>{articles.length ? "换一个市场或影响方向试试。" : "要闻会附上相关标的、影响逻辑和原文链接。"}</p>
-              {articles.length > 0 && <button type="button" onClick={() => { setMarket("all"); setDirection("all"); }}>清除筛选</button>}
-            </div>}
-          </section>
+          <NewsDesk edition={edition} dates={data.dates} loadArchive={readArchive}
+            renderStory={(row, presentation) => <Article row={row} currentDate={edition?.date} {...presentation}/>}/>
           <Observations edition={edition}/>
         </div>
+        <TradeDesk key={edition?.date ?? "empty"} plans={edition?.tradePlans ?? []} quotes={quotes}/>
         <footer className="footer">
           <span><Icon name="signal" size={16}/> SIGNAL DESK · AI 股市晨报</span>
           <p>影响方向为基于公开信息的判断。新闻时间以原文为准，截稿及更新采用北京时间。</p>
