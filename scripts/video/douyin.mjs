@@ -14,8 +14,8 @@ export function buildDouyinCopy({title,tags,report,videoBytes}) {
     throw new Error("视频大小与 QA 报告不一致，请选择同一成片。");
   }
   const clean=typeof title==="string"?title.trim():"";
-  if (!clean || [...clean].length>80 || /[\p{Cc}\p{Zl}\p{Zp}#]/u.test(clean)) {
-    throw new Error("请填写单行标题，话题标签单独填写。");
+  if (!clean || [...clean].length>30 || /[\p{Cc}\p{Zl}\p{Zp}#]/u.test(clean)) {
+    throw new Error("请填写 30 字以内的单行标题，话题单独填写。");
   }
   if (!Array.isArray(tags) || tags.length<1 || tags.length>5) {
     throw new Error("按项目约定填写 1 至 5 个相关话题标签。");
@@ -25,7 +25,7 @@ export function buildDouyinCopy({title,tags,report,videoBytes}) {
       new Set(normalized.map(t=>t.normalize("NFKC").toLowerCase())).size!==normalized.length) {
     throw new Error("标签须为不重复的单个话题，使用文字、数字或下划线。");
   }
-  return "标题："+clean+"\n标签："+normalized.map(t=>"#"+t).join(" ")+"\n";
+  return "标题："+clean+"\n\n话题：点击「#添加话题」，逐项搜索并点选候选话题。\n"+normalized.join("\n")+"\n";
 }
 
 async function main() {
