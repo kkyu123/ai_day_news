@@ -4,15 +4,20 @@ import { pathToFileURL } from "node:url";
 import { parseArgs } from "node:util";
 import { dateSchema } from "../../lib/edition.ts";
 
-export function buildDouyinCopy({title,tags,report,videoBytes}) {
+export function requireReleaseQa(report,videoBytes) {
   const size=Number(report?.media?.probe?.format?.size);
   if (!dateSchema.safeParse(report?.edition).success || report.status!=="pass" ||
       report.editorial?.status!=="pass" || report.editorial.edition!==report.edition || report.media?.status!=="pass") {
-    throw new Error("抖音发布文案需使用本期通过编辑与成片 QA 的报告。");
+    throw new Error("抖音发布材料需使用本期通过编辑与成片 QA 的报告。");
   }
   if (!Number.isSafeInteger(size) || size<=0 || size!==videoBytes) {
     throw new Error("视频大小与 QA 报告不一致，请选择同一成片。");
   }
+  return report.edition;
+}
+
+export function buildDouyinCopy({title,tags,report,videoBytes}) {
+  requireReleaseQa(report,videoBytes);
   const clean=typeof title==="string"?title.trim():"";
   if (!clean || [...clean].length>30 || /[\p{Cc}\p{Zl}\p{Zp}#]/u.test(clean)) {
     throw new Error("请填写 30 字以内的单行标题，话题单独填写。");
