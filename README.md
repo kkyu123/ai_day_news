@@ -16,7 +16,11 @@ npm run verify
 npm run dev
 ```
 
-UI 或代码有改动时，运行 `npm run build:pages`，把生成的 `docs` 与源码一起提交。GitHub Pages 的发布源是 `main` 分支的 `/docs`，静态页面不需要后端或身份凭据。
+网页资源或网页构建代码有改动时，运行 `npm run build:pages`，把生成的 `docs` 与源码一起提交。GitHub Pages 的发布源是 `main` 分支的 `/docs`，静态页面不需要后端或身份凭据。
+
+## 制作视频
+
+使用同一期晨报 JSON 和审过的口播稿生成竖屏视频。新闻在前、大盘在后；标题与正文同屏，支持复用已合成的配音。参见[视频制作说明](scripts/video/README.md)。视频、配音缓存和工作稿不提交到仓库。
 
 ## 发布新一期
 
