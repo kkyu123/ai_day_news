@@ -1,6 +1,6 @@
 import { spawn } from "node:child_process";
 
-export function run(command, args, {cwd, binary=false}={}) {
+export function run(command, args, {cwd, binary=false, diagnostics=false}={}) {
   return new Promise((resolve,reject) => {
     const child = spawn(command,args,{cwd,windowsHide:true,stdio:["ignore","pipe","pipe"]});
     const out=[],err=[];
@@ -12,7 +12,8 @@ export function run(command, args, {cwd, binary=false}={}) {
         reject(new Error(command+" 退出 ("+code+")："+Buffer.concat(err).toString("utf8").slice(-2200)));
       } else {
         const data=Buffer.concat(out);
-        resolve(binary ? data : data.toString("utf8"));
+        const stdout=binary ? data : data.toString("utf8");
+        resolve(diagnostics ? {stdout,stderr:Buffer.concat(err).toString("utf8")} : stdout);
       }
     });
   });

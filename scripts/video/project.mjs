@@ -12,6 +12,7 @@ const story = z.object({
   headline: line(32),
   metrics: z.array(z.tuple([line(36), line(20)])).min(1).max(2),
   note: line(42).optional(),
+  afterClose: z.object({ market:region, tradeDate:dateSchema }).strict().optional(),
   beats,
 }).strict();
 const supplementary = z.object({
@@ -68,6 +69,9 @@ export function buildProject(rawEdition, rawScript) {
   const stories = script.stories.map(s => {
     const n = news.get(s.id);
     if (!n || seen.has(s.id)) throw new Error("新闻 ID 不存在或重复：" + s.id);
+    if (s.afterClose && (s.afterClose.tradeDate>edition.date || !n.tickers.some(t=>t.market===s.afterClose.market))) {
+      throw new Error("盘后事件须注明本期已结束的交易日及关联市场："+s.id);
+    }
     seen.add(s.id);
     const quotes = n.tickers.map(t => stockMap.get(key(t))).filter(Boolean);
     return { ...s, lane: s.lane ?? n.sector, kind: "story", direction: n.direction, sources: n.sources,

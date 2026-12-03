@@ -27,6 +27,8 @@ export function wrapCaption(text, limit=15.3) {
 }
 
 const secondsToFrames = s => Math.ceil(s * fps);
+export const minimumStableFrames = s => s.kind === "open" ? secondsToFrames(2.6) :
+  s.kind === "market" ? secondsToFrames(3 + s.indices.length) : secondsToFrames(6);
 
 export function planTimeline(scenes, clipLengths) {
   const expected = scenes.reduce((count,s) => count+s.beats.length, 0);
@@ -36,8 +38,7 @@ export function planTimeline(scenes, clipLengths) {
     const fade = i === 0 ? 0 : dissolveFrames;
     // Keep the topic and details on the same card. No short bumper is inserted.
     const lead = i === 0 ? 1 : s.kind === "market" ? 14 : 17;
-    const stable = s.kind === "open" ? secondsToFrames(2.6) :
-      s.kind === "market" ? secondsToFrames(3 + s.indices.length) : secondsToFrames(6);
+    const stable = minimumStableFrames(s);
     let local = lead;
     const cues = s.beats.map(([, text], j) => {
       const caption = wrapCaption(text);

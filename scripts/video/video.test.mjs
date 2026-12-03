@@ -1,5 +1,7 @@
 import assert from "node:assert/strict";
 import test from "node:test";
+import { prepareEditorial, requireEditorial } from "./editorial.mjs";
+import { inspectMedia, timelineFindings } from "./media-qa.mjs";
 import { buildProject } from "./project.mjs";
 import { assemblePcm, dissolveFrames, fps, planTimeline, sampleRate, samplesPerFrame, wrapCaption } from "./timeline.mjs";
 
@@ -91,4 +93,71 @@ test("漏项、重复或跨期输入在渲染前报错",()=>{
   assert.throws(()=>buildProject(edition,{...script,supplementalQuotes:[{...script.supplementalQuotes[0],tradeDate:"2026-12-03"}]}),/未来日期/);
   const untrusted={...script.supplementalQuotes[0],source:{...source,url:"无效链接"}};
   assert.throws(()=>buildProject(edition,{...script,supplementalQuotes:[untrusted]}),/HTTPS 行情来源/);
+});
+
+test("编辑 QA 绑定审过的版本，提交空白、删段或改稿均拦截",()=>{
+  const project=buildProject(edition,script);
+  const review=prepareEditorial(edition,script,project);
+  assert.throws(()=>requireEditorial(edition,script,project,undefined),/记录缺失/);
+  assert.throws(()=>requireEditorial(edition,script,project,review),/尚未通过/);
+  review.status="pass";
+  review.reviewer="测试编辑";
+  review.reviewedAt="2026-12-02T00:00:00Z";
+  for(const k of Object.keys(review.checks)) review.checks[k]=true;
+  assert.throws(()=>requireEditorial(edition,script,project,review),/通过记录/);
+  review.sections=review.sections.map(({id})=>({id,status:"pass",note:"已对照该段原文、日期和口播。"}));
+  const reordered=Object.fromEntries(Object.entries(script).reverse());
+  assert.equal(requireEditorial(edition,reordered,project,review).status,"pass");
+  const changed={...script,title:"更改了口播文件"};
+  assert.throws(()=>requireEditorial(edition,changed,project,review),/不匹配/);
+  assert.throws(()=>requireEditorial(edition,script,project,{...review,sections:review.sections.slice(1)}),/全部新闻和大盘/);
+  assert.throws(()=>requireEditorial(edition,script,project,{...review,checks:{...review.checks,logicAndScope:false}}),/检查未通过/);
+});
+
+test("盘后标签只能使用关联市场及本期已有的交易日",()=>{
+  const current=structuredClone(edition);
+  current.news[0].tickers.push({symbol:"TEST",name:"测试美股公司",market:"US"});
+  const afterClose={market:"US",tradeDate:"2026-12-01"};
+  const input={...script,stories:[{...script.stories[0],afterClose}]};
+  assert.deepEqual(buildProject(current,input).scenes[1].afterClose,afterClose);
+  assert.throws(()=>buildProject(edition,input),/关联市场/);
+  const future={...input,stories:[{...input.stories[0],afterClose:{...afterClose,tradeDate:"2026-12-03"}}]};
+  assert.throws(()=>buildProject(current,future),/交易日/);
+});
+
+test("时间轴 QA 拦截短卡片、淡入中播报及大盘顺序错误",()=>{
+  const timing=planTimeline(scenes,Array(5).fill(sampleRate));
+  assert.deepEqual(timelineFindings({scenes},timing),[]);
+  const broken=structuredClone(timing);
+  const story=broken.shots[1];
+  story.stableFrames=18;
+  story.cues[0].start=story.start;
+  broken.shots[3].kind="story";
+  const failure=timelineFindings({scenes},broken).join("、");
+  assert.match(failure,/最短阅读时间/);
+  assert.match(failure,/与淡入重叠/);
+  assert.match(failure,/大盘分段/);
+});
+
+test("媒体 QA 拦截黑帧、缺音轨、静音口播、异常响度和帧数",()=>{
+  const timing=planTimeline(scenes,Array(5).fill(sampleRate));
+  const probe={format:{duration:timing.frames/fps},streams:[
+    {codec_type:"video",codec_name:"h264",pix_fmt:"yuv420p",width:1080,height:1920,avg_frame_rate:"30/1",nb_frames:timing.frames},
+    {codec_type:"audio",codec_name:"aac",channels:1,sample_rate:"48000"},
+  ]};
+  const clean="mean_volume: -16.0 dB\nmax_volume: -1.8 dB\n";
+  assert.deepEqual(inspectMedia(probe,clean,timing).failures,[]);
+  const cue=timing.shots[1].cues[0];
+  const silence=cue.start/fps;
+  const log=clean+"black_start:0 black_end:0.0667 black_duration:0.0667\nsilence_start: "+silence+"\nsilence_end: "+(silence+1.02)+" | silence_duration: 1.02\n";
+  const bad=inspectMedia(probe,log,timing).failures.join("、");
+  assert.match(bad,/黑场/);
+  assert.match(bad,/口播大部分为静音/);
+  assert.match(inspectMedia(probe,"mean_volume: -32.0 dB\nmax_volume: 0.0 dB",timing).failures.join("、"),/峰值/);
+  const probe2=structuredClone(probe);
+  probe2.streams.pop();
+  probe2.streams[0].nb_frames--;
+  const wrong=inspectMedia(probe2,clean,timing).failures.join("、");
+  assert.match(wrong,/帧数/);
+  assert.match(wrong,/AAC/);
 });

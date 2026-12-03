@@ -4,6 +4,8 @@ import { extname, join, resolve } from "node:path";
 import { parseArgs } from "node:util";
 import { clipTasks, decode, readManifest, synthesize } from "./audio.mjs";
 import { buildCards, width, height } from "./cards.mjs";
+import { requireEditorial } from "./editorial.mjs";
+import { checkMedia } from "./media-qa.mjs";
 import { run } from "./process.mjs";
 import { buildProject } from "./project.mjs";
 import { assemblePcm, fps, planTimeline, sampleRate, wrapCaption } from "./timeline.mjs";
@@ -63,21 +65,23 @@ async function main() {
   const key=process.env.MINIMAX_API_KEY?.trim();
   delete process.env.MINIMAX_API_KEY;
   const {values:args}=parseArgs({options:{
-    edition:{type:"string"},script:{type:"string"},out:{type:"string"},
+    edition:{type:"string"},script:{type:"string"},qa:{type:"string"},out:{type:"string"},
     "audio-manifest":{type:"string"},minimax:{type:"boolean"},help:{type:"boolean"},
   }});
   if(args.help){
-    console.log("npm run render:video -- --edition <晨报JSON> --script <口播JSON> (--audio-manifest <配音清单> | --minimax) --out <MP4>");
+    console.log("npm run render:video -- --edition <晨报JSON> --script <口播JSON> --qa <已通过编辑QA> (--audio-manifest <配音清单> | --minimax) --out <MP4>");
     return;
   }
-  if(!args.edition||!args.script||!args.out||Boolean(args.minimax)===Boolean(args["audio-manifest"])) {
-    throw new Error("请填写 --edition、--script 和 --out，并在 --audio-manifest、--minimax 中选一项。");
+  if(!args.edition||!args.script||!args.qa||!args.out||Boolean(args.minimax)===Boolean(args["audio-manifest"])) {
+    throw new Error("请填写 --edition、--script、--qa 和 --out，并在 --audio-manifest、--minimax 中选一项。");
   }
   const out=resolve(args.out);
   if(extname(out).toLowerCase()!==".mp4" || await stat(out).catch(()=>null)) throw new Error("--out 须指定尚未存在的 MP4 文件。");
   const json=async file=>JSON.parse(await readFile(file,"utf8"));
-  const project=buildProject(await json(args.edition),await json(args.script));
+  const [edition,script]=await Promise.all([json(args.edition),json(args.script)]);
+  const project=buildProject(edition,script);
   for(const s of project.scenes) for(const [,caption] of s.beats) wrapCaption(caption);
+  const editorial=requireEditorial(edition,script,project,await json(args.qa));
   const tasks=clipTasks(project.scenes);
   const root=resolve("work");
   await mkdir(root,{recursive:true});
@@ -103,20 +107,18 @@ async function main() {
     "-c:a","aac","-b:a","144k","-ar",String(sampleRate),"-ac","1","-movflags","+faststart","-t",seconds.toFixed(6),
     "-metadata","title="+project.title,"-metadata","comment="+(voice.provider==="MiniMax"?"Synthetic narration by MiniMax Speech.":"Narration sourced from the supplied production audio."),
     master],{cwd:dir});
-  const probe=JSON.parse(await run("ffprobe",["-v","error","-show_entries",
-    "format=duration,size:stream=codec_type,codec_name,width,height,avg_frame_rate,nb_frames,channels","-of","json",master],{cwd:dir}));
-  const v=probe.streams.find(s=>s.codec_type==="video"),a=probe.streams.find(s=>s.codec_type==="audio");
-  if(v?.width!==width||v.height!==height||v.codec_name!=="h264"||v.avg_frame_rate!==fps+"/1"||
-    Number(v.nb_frames)!==timing.frames||a?.codec_name!=="aac"||Math.abs(Number(probe.format.duration)-seconds)>.08){
-    throw new Error("成片帧数、音轨或格式与时间轴不一致。");
-  }
+  const media=await checkMedia(project,timing,dir,master);
+  const qaReport=join(dir,"qa-report.json");
+  await writeFile(qaReport,JSON.stringify({edition:project.date,status:media.status,editorial,media},null,2)+"\n","utf8");
+  if(media.status!=="pass") throw new Error("成片 QA 未通过，未导出："+media.failures.join("；")+"。报告："+qaReport);
   const report={edition:project.date,title:project.title,seconds, ...timing,
     narrator:{provider:voice.provider,model:voice.model,voiceId:voice.voiceId},
-    scenes:project.scenes.map(({id,kind,indices,quotes,sources,otherQuoteCount})=>({id,kind,indices,quotes,sources,otherQuoteCount})),probe};
+    scenes:project.scenes.map(({id,kind,indices,quotes,sources,afterClose,otherQuoteCount})=>({id,kind,indices,quotes,sources,afterClose,otherQuoteCount})),
+    probe:media.probe,qa:{status:"pass",report:"qa-report.json",inputs:editorial.inputs}};
   const manifest=join(dir,"render-manifest.json");
   await writeFile(manifest,JSON.stringify(report,null,2)+"\n","utf8");
   await copyFile(join(dir,master),out,constants.COPYFILE_EXCL);
-  console.log(JSON.stringify({out,manifest,seconds,shots:timing.shots.length,
+  console.log(JSON.stringify({out,manifest,qaReport,seconds,shots:timing.shots.length,
     shortestStableSeconds:Math.min(...timing.shots.map(s=>s.stableFrames))/fps}));
 }
 

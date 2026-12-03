@@ -63,14 +63,16 @@ function storyQuotes(s) {
   const rows=s.quotes, y=1135, column=(838-14*(rows.length-1))/Math.max(1,rows.length);
   if(!rows.length) return text(76,y+41,"本期暂无相关标的收盘报价",27,{color:dim});
   const uniform=quoteDays(rows).size===1;
-  let body=text(76,y-14,(uniform?day(rows[0].tradeDate)+" ":"")+"常规收盘 · 股价 / 日涨跌",26,{color:dim});
+  const before=q=>s.afterClose?.market===q.market && q.tradeDate<=s.afterClose.tradeDate;
+  const allBefore=rows.every(before);
+  let body=text(76,y-14,(uniform?day(rows[0].tradeDate)+" ":"")+"常规收盘 · "+(allBefore?"消息发布前":"股价 / 日涨跌"),26,{color:dim});
   if(s.otherQuoteCount) body+=text(914,y-14,"另 "+s.otherQuoteCount+" 只见网站",25,{anchor:"end",space:236,color:dim});
   for(const [i,q] of rows.entries()){
     const x=76+i*(column+14);
     const price=(q.currency==="JPY"&&Number.isInteger(q.close)?q.close.toLocaleString("en-US"):format.format(q.close))+" "+(currency[q.currency]??q.currency);
     const tag=q.symbol+(q.market==="OTHER"?" · 其他":q.market==="HK"?" · 港股":q.market==="CN"?" · A 股":"");
     body+=box(x,y,column,126,"#fffefa",24,lineColor)+
-      text(x+20,y+42,tag+(uniform?"":" · "+day(q.tradeDate)),28,{color:dim,space:column-40})+
+      text(x+20,y+42,tag+(uniform?"":" · "+day(q.tradeDate))+(!allBefore&&before(q)?" · 消息前":""),28,{color:dim,space:column-40})+
       text(x+20,y+96,price,rows.length===1?50:38,{space:column*.54-22})+
       text(x+column-18,y+96,pct(q.changePct),rows.length===1?54:39,{anchor:"end",color:pctColor(q.changePct),space:column*.40-18});
   }
@@ -78,17 +80,19 @@ function storyQuotes(s) {
 }
 function storyCard(date,s,i,count) {
   const [bg,fg]=signal[s.direction];
-  let body=header(date,s.lane)+box(782,215,132,62,bg,30)+text(848,256,directionLabel[s.direction],30,{anchor:"middle",color:fg,space:80})+
-    text(76,365,s.label,39,{color:jade})+text(71,467,s.headline,77)+box(76,554,838,313,"#fffefa",28,lineColor);
+  let body=header(date,s.lane)+box(732,215,182,62,bg,30)+text(823,256,"消息 · "+directionLabel[s.direction],26,{anchor:"middle",color:fg,space:156})+
+    text(76,365,s.label,39,{color:jade})+text(71,467,s.headline,77);
   if(s.metrics.length===2) {
-    body+=line(493,596,493,819);
+    const gap=26, column=(838-gap)/2;
     for(const [j,[label,value]] of s.metrics.entries()){
-      const x=105+j*421;
-      body+=text(x,650,label,33,{color:dim,space:362})+text(x,778,value,106,{color:deltaTextColor(value),space:366});
+      const x=76+j*(column+gap);
+      body+=box(x,554,column,313,"#fffefa",26,lineColor)+text(x+26,650,label,32,{color:dim,space:column-52})+
+        text(x+26,778,value,88,{color:deltaTextColor(value),space:(column-52)*.80});
     }
   } else {
     const [[label,value]]=s.metrics;
-    body+=text(103,745,value,139,{color:deltaTextColor(value),space:784})+text(108,829,label,38,{color:dim,space:780});
+    body+=box(76,554,838,313,"#fffefa",28,lineColor)+text(103,745,value,139,{color:deltaTextColor(value),space:784})+
+      text(108,829,label,38,{color:dim,space:780});
   }
   if(s.note) body+=text(76,965,s.note,39,{color:jade});
   const pitch=838/count;
