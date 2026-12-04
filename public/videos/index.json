@@ -1,4 +1,13 @@
 {
   "version": 1,
-  "items": []
+  "items": [
+    {
+      "date": "2026-12-05",
+      "editionAsOf": "2026-12-04T23:00:00.000Z",
+      "title": "英伟达收跌7.81%｜盘后确认季报延期",
+      "durationSeconds": 143,
+      "videoSha256": "1a5039fb256fd48164fad04e3afa86a3df72d2f9e9c3411c371cf36a99030878",
+      "posterSha256": "0e8fd8305036553044a1a0f119d3c2ab3a76b1d24156cba126b55c1588cfecdc"
+    }
+  ]
 }
