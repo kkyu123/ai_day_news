@@ -404,6 +404,7 @@ export default function Dashboard({
           </div>
         </div>
         {message && <p className="read-warning" role="status">{message}</p>}
+        <EditionVideoPanel edition={edition} loadVideo={loadVideo}/>
         <MarketPanel snapshot={edition?.marketSnapshot}/>
         <section className="hero" aria-labelledby="brief-title">
           <div className="hero-copy">
@@ -417,7 +418,6 @@ export default function Dashboard({
           </div>
           <Balance items={articles}/>
         </section>
-        <EditionVideoPanel edition={edition} loadVideo={loadVideo}/>
         <div className="content-grid">
           <NewsDesk edition={edition} dates={data.dates} loadArchive={readArchive}
             renderStory={(row, presentation) => <Article row={row} currentDate={edition?.date} {...presentation}/>}/>

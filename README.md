@@ -43,7 +43,7 @@ npm run publish:edition -- /absolute/path/to/edition.json
 
 ### 挂载同一期视频
 
-文字版可以先上线。成片 QA 通过并生成 1080×1920 封面后，用同一期的晨报 JSON、审校口播 JSON 和渲染产生的 QA 报告执行：
+文字版可以先上线。对应视频出片后会以折叠卡片显示在期号下方，展开才加载播放器。成片 QA 通过并生成 1080×1920 封面后，用同一期的晨报 JSON、审校口播 JSON 和渲染产生的 QA 报告执行：
 
 ```sh
 npm run publish:video -- --edition /absolute/edition.json --script /absolute/script.json --qa /absolute/qa-report.json --video /absolute/final.mp4 --poster /absolute/cover.png --title "当期标题" --dry-run
