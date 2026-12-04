@@ -41,6 +41,17 @@ npm run publish:edition -- /absolute/path/to/edition.json
 
 命令在同一提交中更新源数据与 Pages 发布目录的日期存档和索引，按远端 HEAD 原子提交并读回确认。相同内容可重试；不覆盖更新截稿。发布任务依赖运行环境的 GitHub CLI 登录，部署流程本身不生成新闻。
 
+### 挂载同一期视频
+
+文字版可以先上线。成片 QA 通过并生成 1080×1920 封面后，用同一期的晨报 JSON、审校口播 JSON 和渲染产生的 QA 报告执行：
+
+```sh
+npm run publish:video -- --edition /absolute/edition.json --script /absolute/script.json --qa /absolute/qa-report.json --video /absolute/final.mp4 --poster /absolute/cover.png --title "当期标题" --dry-run
+npm run publish:video -- --edition /absolute/edition.json --script /absolute/script.json --qa /absolute/qa-report.json --video /absolute/final.mp4 --poster /absolute/cover.png --title "当期标题"
+```
+
+命令核对同一份网站稿件、口播和成片哈希，只把最终 MP4 和 PNG 上传到 GitHub Releases，并在公开下载校验后按远端 HEAD 原子更新 `public/videos/index.json` 与 `docs/videos/index.json`。大文件不进入 Git 历史；报告、口播、配音及缓存保持本地。重复运行同一成品不会重复上传。正文修订后，播放器只显示与当前截稿版本吻合的视频；媒体缺失或挂载失败不影响新闻阅读。发布后确认 Pages 已上线，再在对应期号展开并测试播放。这个流程只更新网站，不向抖音发布。
+
 发布新稿时，若未提供 `marketSnapshot`，发布脚本会按截稿时间采集三地市场的最近一次常规收盘和关联标的行情。收盘涨跌幅比较上一交易日，不含盘前、盘后；同一期视频使用相同 JSON。行情缺失时按缺失显示，不回填后续交易的数据。旧期存档保留原样。
 
 仅采集并核查、不发布时：

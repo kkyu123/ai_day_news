@@ -10,7 +10,7 @@
     "dev": "vite",
     "build": "vite build",
     "build:pages": "npm run verify && node scripts/build-pages.mjs",
-    "verify": "node scripts/verify-editions.mjs && node --test scripts/news-filter.test.mjs scripts/video/video.test.mjs scripts/video/douyin.test.mjs scripts/video/cover.test.mjs && tsc --noEmit",
+    "verify": "node scripts/verify-editions.mjs && node --test scripts/news-filter.test.mjs scripts/video/video.test.mjs scripts/video/douyin.test.mjs scripts/video/cover.test.mjs scripts/video/web-release.test.mjs && tsc --noEmit",
     "test:video": "node --test scripts/video/video.test.mjs scripts/video/douyin.test.mjs scripts/video/cover.test.mjs",
     "test:video:media": "node --test scripts/video/media.integration.test.mjs",
     "qa:video": "node scripts/video/prepare-qa.mjs",
@@ -18,7 +18,8 @@
     "release:douyin": "node scripts/video/douyin.mjs",
     "cover:douyin": "node scripts/video/cover.mjs",
     "preview": "vite preview",
-    "publish:edition": "node scripts/publish-edition.mjs"
+    "publish:edition": "node scripts/publish-edition.mjs",
+    "publish:video": "node --use-env-proxy scripts/publish-video.mjs"
   },
   "dependencies": {
     "react": "19.2.6",

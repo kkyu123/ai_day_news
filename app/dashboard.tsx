@@ -2,6 +2,7 @@
 
 import React, { useCallback, useEffect, useRef, useState } from "react";
 import { NewsDesk, SearchGlyph, focusNewsSearch } from "./news-desk";
+import { EditionVideoPanel, type LoadEditionVideo } from "./edition-video";
 import { sourceRole, type NewsSource, type StoryMatch, type Ticker } from "../lib/news-filter";
 import {
   beijingClock, beijingDate, directionLabel, directions, marketLabel, quoteKey, tradeActions, tradeLabel,
@@ -279,7 +280,7 @@ function Observations({ edition }: { edition: Edition | null }) {
 }
 
 export default function Dashboard({
-  initial, initialSelected, today, unavailable, loadEdition, loadArchive,
+  initial, initialSelected, today, unavailable, loadEdition, loadArchive, loadVideo,
 }: {
   initial: DashboardData;
   initialSelected: string;
@@ -287,6 +288,7 @@ export default function Dashboard({
   unavailable: boolean;
   loadEdition?: (date?: string) => Promise<DashboardData>;
   loadArchive?: (date: string) => Promise<Edition>;
+  loadVideo?: LoadEditionVideo;
 }) {
   const [data, setData] = useState(initial);
   const [selected, setSelected] = useState(initialSelected);
@@ -415,6 +417,7 @@ export default function Dashboard({
           </div>
           <Balance items={articles}/>
         </section>
+        <EditionVideoPanel edition={edition} loadVideo={loadVideo}/>
         <div className="content-grid">
           <NewsDesk edition={edition} dates={data.dates} loadArchive={readArchive}
             renderStory={(row, presentation) => <Article row={row} currentDate={edition?.date} {...presentation}/>}/>

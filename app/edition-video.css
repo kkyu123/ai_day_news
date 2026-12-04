@@ -1,0 +1,74 @@
+.issue-video {
+  margin: 14px 0 20px;
+  border: 1px solid var(--edge);
+  border-radius: 18px;
+  background: linear-gradient(116deg, #fff, #f1f7ff);
+  box-shadow: var(--shine);
+  color: var(--ink);
+}
+.issue-video-summary {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 14px;
+  padding: 12px 16px;
+  border-radius: inherit;
+  cursor: pointer;
+  list-style: none;
+}
+.issue-video-summary::-webkit-details-marker { display: none; }
+.issue-video-summary:hover { background: #eaf3ffa6; }
+.issue-video-summary img {
+  display: block;
+  width: 44px;
+  height: 68px;
+  object-fit: cover;
+  background: #e7f1f9;
+  border: 1px solid var(--edge);
+  border-radius: 8px;
+}
+.issue-video-label {
+  display: grid;
+  min-width: 0;
+  gap: 2px;
+}
+.issue-video-label strong { overflow-wrap: anywhere; font-size: 1rem; line-height: 1.4; }
+.issue-video-kicker { color: var(--green-deep); font-size: .78rem; font-weight: 700; }
+.issue-video-duration { color: var(--muted); font-size: .78rem; }
+.issue-video-action { display: flex; align-items: center; gap: 7px; color: var(--green-deep); font-size: .82rem; font-weight: 700; }
+.issue-video-play {
+  display: inline-grid;
+  width: 30px;
+  height: 30px;
+  place-items: center;
+  border-radius: 50%;
+  background: #dcecff;
+  font-size: .72rem;
+}
+.issue-video-collapse, .issue-video details[open] .issue-video-expand { display: none; }
+.issue-video details[open] .issue-video-collapse { display: inline; }
+.issue-video-body {
+  display: grid;
+  justify-items: center;
+  gap: 10px;
+  padding: 16px 14px;
+  border-top: 1px solid var(--edge);
+  color: var(--muted);
+  font-size: .85rem;
+}
+.issue-video-body video {
+  display: block;
+  width: min(100%, 305px);
+  height: auto;
+  aspect-ratio: 9 / 16;
+  background: #eaf3f4;
+  border-radius: 12px;
+}
+.issue-video-body a { color: var(--green-deep); text-decoration: underline; text-underline-offset: 3px; }
+@media (max-width: 540px) {
+  .issue-video-summary { padding: 10px 12px; gap: 9px; }
+  .issue-video-summary img { width: 36px; height: 58px; }
+  .issue-video-label strong { font-size: .91rem; }
+  .issue-video-action { font-size: .74rem; gap: 4px; }
+  .issue-video-play { width: 22px; height: 22px; }
+}

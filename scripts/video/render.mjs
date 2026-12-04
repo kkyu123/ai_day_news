@@ -3,6 +3,7 @@ import { copyFile, mkdir, mkdtemp, readFile, stat, writeFile } from "node:fs/pro
 import { extname, join, resolve } from "node:path";
 import { parseArgs } from "node:util";
 import { clipTasks, decode, readManifest, synthesize } from "./audio.mjs";
+import { sha256 } from "./web-release.mjs";
 import { buildCards, width, height } from "./cards.mjs";
 import { requireEditorial } from "./editorial.mjs";
 import { checkMedia } from "./media-qa.mjs";
@@ -109,7 +110,8 @@ async function main() {
     master],{cwd:dir});
   const media=await checkMedia(project,timing,dir,master);
   const qaReport=join(dir,"qa-report.json");
-  await writeFile(qaReport,JSON.stringify({edition:project.date,status:media.status,editorial,media},null,2)+"\n","utf8");
+  const outputSha256=media.status==="pass"?sha256(await readFile(join(dir,master))):undefined;
+  await writeFile(qaReport,JSON.stringify({edition:project.date,status:media.status,editorial,media,outputSha256},null,2)+"\n","utf8");
   if(media.status!=="pass") throw new Error("成片 QA 未通过，未导出："+media.failures.join("；")+"。报告："+qaReport);
   const report={edition:project.date,title:project.title,seconds, ...timing,
     narrator:{provider:voice.provider,model:voice.model,voiceId:voice.voiceId},
