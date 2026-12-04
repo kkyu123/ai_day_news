@@ -1,0 +1,717 @@
+{
+  "date": "2026-12-04",
+  "asOf": "2026-12-04T00:21:06.000Z",
+  "headline": "长电披露 3.2T 光引擎交付，数据港拟募资不超过 25.08 亿元",
+  "summary": "12 月 3 日纳指涨 0.34%、费城半导体涨 3.90%，英伟达跌 0.76%；上证跌 0.10%、恒生科技跌 0.64%。光互连看交付与流片的不同阶段；智算看数据港定增；软件看 UiPath、SentinelOne 的盘后财报。IDC 的内存预测提示，存储供应商与 PC 整机商面对的利润影响不同。",
+  "note": "行情为 12 月 3 日常规收盘，不含盘前盘后。技术观察：DeepMind 披露数论预印本，称对 Cohen–Lenstra 的 5-挠平均值给出证明；团队宣布 Lean 代码待公开，独立复核未确认，未纳入股价要闻。",
+  "news": [
+    {
+      "id": "jcet-32t-optical-engine-multibatch-delivery",
+      "sourceDate": "2026-12-03",
+      "title": "长电科技披露：3.2T 光引擎已向三家客户交付",
+      "fact": "12 月 3 日长电科技在香港先进封装开发者大会披露，已向三家头部客户交付多款、多批次 3.2T 光引擎，并与客户联合开发 6.4T 产品。公司另称部分大尺寸 2.5D 先进封装产品已小批量生产；未披露光引擎交付总量、金额和客户名称。",
+      "direction": "up",
+      "sector": "芯片与算力",
+      "tickers": [
+        {
+          "symbol": "600584",
+          "name": "长电科技",
+          "market": "CN"
+        }
+      ],
+      "why": "多批交付比样品点亮更接近收入兑现。放量后才可能提高先进封装收入占比；光耦合良率、热管理和测试成本决定这部分毛利是否改善。",
+      "watch": "核对具名订单或连续批量收入、良率和毛利。6.4T 目前是联合研发，不按已交付处理。",
+      "sources": [
+        {
+          "label": "每日经济新闻：长电科技先进封装开发者大会现场",
+          "kind": "media",
+          "url": "https://finance.eastmoney.com/a/202612033946940726.html"
+        },
+        {
+          "label": "长电科技：2026 年第三季度业绩说明会记录",
+          "kind": "primary",
+          "url": "https://dataclouds.cninfo.com.cn/shgonggao/investor/2026/20261030/66b6f738c3df0c00055577b58e5733f7.pdf"
+        }
+      ]
+    },
+    {
+      "id": "nvidia-congress-export-oversight-dec2026",
+      "sourceDate": "2026-12-03",
+      "title": "英伟达出席出口管制听证，会后收到文件保留函",
+      "fact": "美国参议院银行委员会 12 月 3 日听取黄仁勋证词。委员会主席随后发函，要求保全自 2023 年 1 月起与调查范围相关的记录，并要求 12 月 10 日前书面确认已发出保全指令。函件是监督步骤，未认定违法，也未宣布新增出口限制。",
+      "direction": "down",
+      "sector": "政策与市场",
+      "tickers": [
+        {
+          "symbol": "NVDA",
+          "name": "英伟达",
+          "market": "US"
+        }
+      ],
+      "why": "合规和治理不确定性上升，后续若出现正式限制才可能改变可交付产品组合、订单和市场估值；书面保全要求本身不等于订单减少。",
+      "watch": "观察公司书面回复、监管正式文件及公司量化订单影响。股价当日与费半走势不同，不能仅据收盘价判断原因。",
+      "sources": [
+        {
+          "label": "美国参议院银行委员会主席：要求英伟达保存记录的函件",
+          "kind": "primary",
+          "url": "https://www.scott.senate.gov/wp-content/uploads/12.3.2026-Document-Preservation-Letter-NVIDIA.pdf"
+        },
+        {
+          "label": "美国参议院银行委员会：听证议程、视频及证词",
+          "kind": "primary",
+          "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls"
+        }
+      ]
+    },
+    {
+      "id": "uipath-fy27-q3-revenue-and-currency",
+      "sourceDate": "2026-12-03",
+      "title": "UiPath 营收和 ARR 均增 12%，下一季指引计入汇率压力",
+      "fact": "美东 12 月 3 日收盘后，UiPath 公布 FY2027 Q3 营收 4.61 亿美元、年度经常性收入（ARR）19.98 亿美元，均同比增长 12%。下一季营收指引 5.02 亿–5.07 亿美元，管理层称计入了较上次沟通增加的汇率压力。",
+      "direction": "mixed",
+      "sector": "AI 应用",
+      "tickers": [
+        {
+          "symbol": "PATH",
+          "name": "UiPath",
+          "market": "US"
+        }
+      ],
+      "why": "企业自动化订阅仍在增长，财报前的收盘跌幅不代表市场已对新财报表态。汇率与续约、订单的实际兑现会影响营收增速和估值。",
+      "watch": "看财报后的常规交易，以及下一季营收、净增 ARR 和公司对汇率影响的拆分。",
+      "sources": [
+        {
+          "label": "UiPath 投资者关系：FY2027 Q3 财报（8-K 附件）",
+          "kind": "primary",
+          "url": "https://ir.uipath.com/financials/sec-filings/content/0001734722-26-000053/0001734722-26-000053.pdf"
+        },
+        {
+          "label": "UiPath 投资者关系：财报公布时间",
+          "kind": "primary",
+          "url": "https://ir.uipath.com/news/detail/480/uipath-announces-third-quarter-fiscal-2027-financial-results-conference-call"
+        }
+      ]
+    },
+    {
+      "id": "dataport-private-placement-2508m",
+      "sourceDate": "2026-12-03",
+      "title": "数据港拟定增募资不超过 25.08 亿元，投向两项智算建设",
+      "fact": "数据港于 12 月 3 日晚披露向特定对象发行预案，拟募资不超过 25.08 亿元，扣除费用后拟用于中卫智算中心和国产智算集群。中卫项目规划约 60 MW IT 负载。公司公告拟在 2027 年 1 月 8 日提交股东会审议。",
+      "direction": "mixed",
+      "sector": "数据中心与电力",
+      "tickers": [
+        {
+          "symbol": "603881",
+          "name": "数据港",
+          "market": "CN"
+        }
+      ],
+      "why": "定增有助扩大机房和算力供给，但募资和开工均有条件；若客户利用率爬坡慢，新增折旧和股本摊薄先于收益出现。",
+      "watch": "看股东会、审核及发行条款、客户合同、项目上架率和每兆瓦成本。25.08 亿元是募资上限，不是已经到账。",
+      "sources": [
+        {
+          "label": "数据港：2027 年第一次临时股东会通知及待审议议案",
+          "kind": "primary",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225706867.PDF"
+        },
+        {
+          "label": "第一财经：数据港定增预案报道",
+          "kind": "media",
+          "url": "https://www.yicai.com/news/103466745.html"
+        },
+        {
+          "label": "东方财富转引上海证券报：募资及项目规划",
+          "kind": "media",
+          "url": "https://finance.eastmoney.com/a/202612043946961121.html"
+        }
+      ]
+    },
+    {
+      "id": "mediatek-ayar-coupe-optical-engines-tapeout",
+      "sourceDate": "2026-12-02",
+      "title": "联发科和 Ayar Labs 确认光引擎流片，含每波长 200Gbps 版本",
+      "fact": "两家 12 月 2 日公告，联合光引擎系列在台积电 COUPE 平台完成设计流片，含每波长 200Gbps 的版本。COUPE 把电子与光子芯片混合键合。项目下一步是取得首批芯片供客户评估，公告未给出量产时点。",
+      "direction": "up",
+      "sector": "芯片与算力",
+      "tickers": [
+        {
+          "symbol": "2454",
+          "name": "联发科",
+          "market": "OTHER"
+        },
+        {
+          "symbol": "TSM",
+          "name": "台积电 ADR",
+          "market": "US"
+        }
+      ],
+      "why": "把光接口移到算力芯片附近有望缓解铜互连距离和功耗瓶颈；先进封装与设计订单取决于首硅参数、可靠性和客户采用。",
+      "watch": "等首硅实测、端到端功耗和具名客户认证。每波长速度与长电 3.2T 光引擎总速率不是同一口径，不作直接比较。",
+      "sources": [
+        {
+          "label": "联发科与 Ayar Labs：COUPE 光引擎联合公告",
+          "kind": "primary",
+          "url": "https://www.mediatek.com/press-room/ayar-labs-and-mediatek-collaborate-to-tape-out-portfolio-of-optical-engines-on-tsmcs-coupe-platform?hs_amp=true"
+        }
+      ]
+    },
+    {
+      "id": "stm-picadvanced-silicon-photonics-agreement",
+      "sourceDate": "2026-12-03",
+      "title": "意法半导体签协议拟收购 PICadvanced，补硅光设计验证",
+      "fact": "意法半导体 12 月 3 日公告，已签署收购葡萄牙光子设计商 PICadvanced 的协议，预计 2026 年底前交割，仍须满足常规条件。拟补足光电芯片设计、验证实验室和快速打样能力，未公布成交金额。",
+      "direction": "up",
+      "sector": "芯片与算力",
+      "tickers": [
+        {
+          "symbol": "STM",
+          "name": "意法半导体",
+          "market": "US"
+        }
+      ],
+      "why": "设计和验证团队补齐后，意法有机会更早参与客户的数据中心光互连设计；能否新增收入仍看订单、交付和整合成本。",
+      "watch": "核对交割、设计导入、此前硅光平台出货及并表披露，不把签协议等同完成收购。",
+      "sources": [
+        {
+          "label": "意法半导体：拟收购 PICadvanced 联合消息",
+          "kind": "primary",
+          "url": "https://newsroom.st.com/media-center/press-item.html/stmicroelectronics-to-expand-silicon-photonics-design-and-development-capabilities-with-the-acquisition-of-picadvanced-2026-c3429.html"
+        }
+      ]
+    },
+    {
+      "id": "fujifilm-film-polyimide-packaging-samples",
+      "sourceDate": "2026-12-03",
+      "title": "富士胶片启动感光聚酰亚胺薄膜样品生产",
+      "fact": "富士胶片 12 月 3 日宣布开始生产先进封装用的新型感光聚酰亚胺薄膜样品，将以接近量产的条件制样供半导体厂商评价与资格验证。目标支持更细布线和大面积多层封装，未宣布取得客户认证或批量订货。",
+      "direction": "mixed",
+      "sector": "芯片与算力",
+      "tickers": [
+        {
+          "symbol": "4901",
+          "name": "富士胶片控股",
+          "market": "OTHER"
+        }
+      ],
+      "why": "若大面积厚度一致性和细线可靠性通过认证，材料供应商可进入下一代封装物料清单；样品期先看验证成本和产线投入。",
+      "watch": "等待具名客户资格验证、细线量产良率、产能和销售披露；“接近量产条件”描述制样工艺。",
+      "sources": [
+        {
+          "label": "富士胶片：薄膜型感光聚酰亚胺开始样品生产",
+          "kind": "primary",
+          "url": "https://www.fujifilm.com/kr/en/news/hq/14262"
+        }
+      ]
+    },
+    {
+      "id": "idc-2027-pc-smartphone-memory-supply-forecast",
+      "sourceDate": "2026-12-02",
+      "title": "IDC 预测 2027 年 PC 和手机出货各降逾一成",
+      "fact": "IDC 12 月 2 日公布新预测：2027 年全球 PC 出货同比下滑 11.2% 至 2.27 亿台，智能手机下滑 12.6% 至 9.53 亿台。IDC 将内存供给偏紧视为主因之一，并预计供应缓解不会早于 2028 年下半年。这是预测，不是实际出货。",
+      "direction": "mixed",
+      "sector": "芯片与算力",
+      "tickers": [
+        {
+          "symbol": "MU",
+          "name": "美光科技",
+          "market": "US"
+        },
+        {
+          "symbol": "DELL",
+          "name": "戴尔科技",
+          "market": "US"
+        }
+      ],
+      "why": "内存紧张短期支撑存储售价，但终端提价可能压销量；戴尔等整机商的 PC 毛利和 AI 服务器利润要分开看，美光也有终端需求波动。",
+      "watch": "看 DRAM/NAND 合约价、PC 库存、美光分部营收和戴尔商用 PC 毛利。若供给和终端订单改善，评估可能反转。",
+      "sources": [
+        {
+          "label": "IDC 原始预测：内存供给与 2027 年终端出货",
+          "kind": "primary",
+          "url": "https://www.idc.com/resource-center/blog/smartphones-and-pcs-forecast-to-drop-by-double-digits-in-2027/"
+        }
+      ]
+    },
+    {
+      "id": "pboc-ai-financing-remarks-dec2026",
+      "sourceDate": "2026-12-03",
+      "title": "央行行长称将完善 AI 企业融资支持体系",
+      "fact": "12 月 3 日，潘功胜在上海出席人工智能、货币政策与金融稳定会议时表示，央行将进一步完善 AI 企业融资支持体系，提高支持强度和多元化水平。报道未披露新工具额度或具名受益企业。当日 MiniMax 与智谱走强，无法仅据同行上涨确认原因。",
+      "direction": "mixed",
+      "sector": "政策与市场",
+      "tickers": [
+        {
+          "symbol": "00100",
+          "name": "MINIMAX-W",
+          "market": "HK"
+        },
+        {
+          "symbol": "02513",
+          "name": "智谱",
+          "market": "HK"
+        }
+      ],
+      "why": "明确工具如落地，有助缓解模型研发和算力支出的融资约束；政策表态本身不增加公司收入，股价短期上涨也可能提前计入预期。",
+      "watch": "观察具体文件和条件、企业现金流、营收及具名融资公告。不能把港股涨幅当作资金到账。",
+      "sources": [
+        {
+          "label": "新华社：人民银行行长在上海会议上的表态",
+          "kind": "media",
+          "url": "https://www.news.cn/20261203/6241be0b662948cfb9999b274ad1a0ac/c.html"
+        }
+      ]
+    },
+    {
+      "id": "sentinelone-fy27-q3-arr-margin-outlook",
+      "sourceDate": "2026-12-03",
+      "title": "SentinelOne 营收增 22%，提高全年展望",
+      "fact": "美东 12 月 3 日盘后，网络安全公司 SentinelOne 公布 FY2027 Q3 营收 3.147 亿美元，增 22%；ARR 同比增 21%。非 GAAP 营业利润率为 14.4%，GAAP 营业利润率仍为 −13.1%。公司提高全年营收展望，并授权最高 3 亿美元回购。",
+      "direction": "up",
+      "sector": "AI 应用",
+      "tickers": [
+        {
+          "symbol": "S",
+          "name": "SentinelOne",
+          "market": "US"
+        }
+      ],
+      "why": "续约和客户增购推动规模提升，风险是把调整后利润当作会计利润，或把授权额度当作已回购；AI 安全业务收入未从这些整体指标单列。",
+      "watch": "看下一季 ARR、新增大客户与 GAAP 亏损收窄，以及实际执行的回购额度。",
+      "sources": [
+        {
+          "label": "SentinelOne：FY2027 Q3 财报原文",
+          "kind": "primary",
+          "url": "https://s28.q4cdn.com/399982429/files/content_files/S-Q3-FY27-EPR-FINAL.pdf"
+        },
+        {
+          "label": "SentinelOne 投资者关系：盘后公布时间",
+          "kind": "primary",
+          "url": "https://investors.sentinelone.com/press-releases/news-details/2026/SentinelOne-Announces-Date-of-Fiscal-Third-Quarter-2027-Financial-Results-Conference-Call-and-Participation-in-Upcoming-Investor-Conference/default.aspx"
+        }
+      ]
+    }
+  ],
+  "recommendations": [
+    {
+      "horizon": "未来 1–3 个月",
+      "target": "600584／TSM／STM：区分交付、流片和签约",
+      "action": "把投产、良率、可确认收入分开核对，不把相同赛道当成同等订单进度。",
+      "trigger": "长电后续批次和营收，COUPE 首硅测试，意法并购交割与客户导入。",
+      "risk": "封装散热、光电良率和认证延期可能抵消技术进展。"
+    },
+    {
+      "horizon": "下一交易日",
+      "target": "PATH／S：财报后首个常规交易日",
+      "action": "分别核对营收、ARR 与会计利润，不用财报公布前的收盘价判断结果。",
+      "trigger": "财报后常规收盘的价格和成交表现；确认公司关键业务指标是否维持。",
+      "risk": "汇率、估值和一次性会计影响会放大短线波动。"
+    },
+    {
+      "horizon": "未来 1–3 个月",
+      "target": "00100／02513／603881：融资与经营分开",
+      "action": "政策表态先看落地，募资预案先看批准与实际到资。",
+      "trigger": "明确融资条款、实际募集规模及可验证的客户订单。",
+      "risk": "波动、摊薄和项目折旧不一定与收入同周期。"
+    }
+  ],
+  "tradePlans": [
+    {
+      "action": "add",
+      "state": "waiting",
+      "ticker": {
+        "symbol": "600584",
+        "name": "长电科技",
+        "market": "CN"
+      },
+      "horizon": "未来 1–3 个月",
+      "rationale": "3.2T 多批交付是客户导入证据，尚未披露规模和毛利。",
+      "trigger": "仅限已有且低于目标权重的仓位。等公司披露持续批量订单或对应营收，同时验证光电封装良率/毛利未恶化，再评估分批加仓。",
+      "invalidation": "重复订单被撤回、客户认证延后或该业务毛利显著承压，取消计划。",
+      "risk": "客户未具名，增量收入不可从交付次数推算，封装测试和产能投入可能先行。",
+      "sources": [
+        {
+          "label": "每日经济新闻：长电科技先进封装开发者大会现场",
+          "kind": "media",
+          "url": "https://finance.eastmoney.com/a/202612033946940726.html"
+        },
+        {
+          "label": "长电科技：2026 年第三季度业绩说明会记录",
+          "kind": "primary",
+          "url": "https://dataclouds.cninfo.com.cn/shgonggao/investor/2026/20261030/66b6f738c3df0c00055577b58e5733f7.pdf"
+        }
+      ]
+    },
+    {
+      "action": "long",
+      "state": "waiting",
+      "ticker": {
+        "symbol": "PATH",
+        "name": "UiPath",
+        "market": "US"
+      },
+      "horizon": "未来 1–3 个月",
+      "rationale": "收入和 ARR 同比增长 12%，下一季指引仍有汇率压力。",
+      "trigger": "等财报后的连续两个美股常规收盘均高于财报前 11.41 美元，同时下季营收指引下限仍为至少 5.02 亿美元，再评估小仓做多。",
+      "invalidation": "若随后收盘跌回 11.41 美元下方，或公司下调指引下限，撤销；重新核对 ARR。",
+      "risk": "趋势确认不保证后续收益，汇率、估值和客户转化的波动可能盖过收入增长。",
+      "sources": [
+        {
+          "label": "UiPath 投资者关系：FY2027 Q3 财报（8-K 附件）",
+          "kind": "primary",
+          "url": "https://ir.uipath.com/financials/sec-filings/content/0001734722-26-000053/0001734722-26-000053.pdf"
+        },
+        {
+          "label": "UiPath 投资者关系：财报公布时间",
+          "kind": "primary",
+          "url": "https://ir.uipath.com/news/detail/480/uipath-announces-third-quarter-fiscal-2027-financial-results-conference-call"
+        }
+      ]
+    },
+    {
+      "action": "reduce",
+      "state": "waiting",
+      "ticker": {
+        "symbol": "00100",
+        "name": "MINIMAX-W",
+        "market": "HK"
+      },
+      "horizon": "下一交易日",
+      "rationale": "12 月 3 日收涨 19.14%，央行发言未给到具名融资，日涨幅不是现金流变化。",
+      "trigger": "仅限已有且高于预设权重。下一港股常规收盘若低于 132.60 港元且没有可核实的新增订单或融资，评估分批降至目标权重。",
+      "invalidation": "若出现已签且具金额的订单或明确融资条款，先重新估算，不机械减持。",
+      "risk": "高波动和买卖差价可造成滑点；政策细则可能改变预期。",
+      "sources": [
+        {
+          "label": "新华社：人民银行行长在上海会议上的表态",
+          "kind": "media",
+          "url": "https://www.news.cn/20261203/6241be0b662948cfb9999b274ad1a0ac/c.html"
+        }
+      ]
+    },
+    {
+      "action": "short",
+      "state": "review",
+      "ticker": {
+        "symbol": "NVDA",
+        "name": "英伟达",
+        "market": "US"
+      },
+      "horizon": "未来 1–3 个月",
+      "rationale": "保全函提高合规风险，但当前没有确认的新限制或量化销量损失。",
+      "trigger": "仅列复核。须见已生效的新限制或公司量化订单受损，并确认连续两个美股常规收盘相对费城半导体走弱，再评估是否具备借券条件。",
+      "invalidation": "若规则影响有限、公司确认订单影响不重大或相对指数走势反转，撤销做空评估。",
+      "risk": "借券费、召回、突发利好带来的跳空与逼空；仅有听证和保全函时不触发。",
+      "sources": [
+        {
+          "label": "美国参议院银行委员会主席：要求英伟达保存记录的函件",
+          "kind": "primary",
+          "url": "https://www.scott.senate.gov/wp-content/uploads/12.3.2026-Document-Preservation-Letter-NVIDIA.pdf"
+        },
+        {
+          "label": "美国参议院银行委员会：听证议程、视频及证词",
+          "kind": "primary",
+          "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls"
+        }
+      ]
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-12-04",
+      "title": "美国 11 月非农就业数据",
+      "focus": "北京时间 21:30；工资和失业率会影响利率预期及科技股估值。",
+      "source": {
+        "label": "美国劳工统计局：12 月发布日历",
+        "kind": "primary",
+        "url": "https://www.bls.gov/schedule/2026/12_sched.htm"
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "title": "美联储 12 月利率决议",
+      "focus": "北京时间 03:00，03:30 为记者会；看政策利率和 2027 年路径。",
+      "source": {
+        "label": "美联储：2026 年 12 月日历",
+        "kind": "primary",
+        "url": "https://www.federalreserve.gov/newsevents/2026-december.htm"
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "title": "博通 FY2026 年度业绩电话会",
+      "focus": "北京时间 06:00；核对 AI 加速器收入、网络业务和下一季指引。",
+      "source": {
+        "label": "博通投资者关系：财报时间公告",
+        "kind": "primary",
+        "url": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announce-fourth-quarter-and-fiscal-year-2026"
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "title": "英伟达文件保全确认期限（美东日期）",
+      "focus": "议员来函要求在该日期前书面确认保全指令，未指定北京时间。",
+      "source": {
+        "label": "美国参议院银行委员会主席：要求英伟达保存记录的函件",
+        "kind": "primary",
+        "url": "https://www.scott.senate.gov/wp-content/uploads/12.3.2026-Document-Preservation-Letter-NVIDIA.pdf"
+      }
+    },
+    {
+      "date": "2027-01-08",
+      "title": "数据港临时股东会",
+      "focus": "北京时间 14:00，审议包括定增预案在内的议案；股东会通过不是资金到账。",
+      "source": {
+        "label": "数据港：2027 年第一次临时股东会通知及待审议议案",
+        "kind": "primary",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225706867.PDF"
+      }
+    }
+  ],
+  "marketSnapshot": {
+    "asOf": "2026-12-04T00:21:06.000Z",
+    "indices": [
+      {
+        "symbol": "SPX",
+        "market": "US",
+        "tradeDate": "2026-12-03",
+        "close": 7405.98,
+        "changePct": 0.06,
+        "source": {
+          "label": "Yahoo Finance · 常规收盘",
+          "url": "https://finance.yahoo.com/quote/%5EGSPC/history/"
+        },
+        "name": "标普 500"
+      },
+      {
+        "symbol": "IXIC",
+        "market": "US",
+        "tradeDate": "2026-12-03",
+        "close": 24773.02,
+        "changePct": 0.34,
+        "source": {
+          "label": "Yahoo Finance · 常规收盘",
+          "url": "https://finance.yahoo.com/quote/%5EIXIC/history/"
+        },
+        "name": "纳斯达克综合"
+      },
+      {
+        "symbol": "DJI",
+        "market": "US",
+        "tradeDate": "2026-12-03",
+        "close": 51156.87,
+        "changePct": -0.2,
+        "source": {
+          "label": "Yahoo Finance · 常规收盘",
+          "url": "https://finance.yahoo.com/quote/%5EDJI/history/"
+        },
+        "name": "道琼斯工业"
+      },
+      {
+        "symbol": "SOX",
+        "market": "US",
+        "tradeDate": "2026-12-03",
+        "close": 10002.29,
+        "changePct": 3.9,
+        "source": {
+          "label": "Yahoo Finance · 常规收盘",
+          "url": "https://finance.yahoo.com/quote/%5ESOX/history/"
+        },
+        "name": "费城半导体"
+      },
+      {
+        "symbol": "000001",
+        "market": "CN",
+        "tradeDate": "2026-12-03",
+        "close": 3664.02,
+        "changePct": -0.1,
+        "source": {
+          "label": "东方财富 · 指数收盘行情",
+          "url": "https://quote.eastmoney.com/zssh000001.html"
+        },
+        "name": "上证指数"
+      },
+      {
+        "symbol": "399001",
+        "market": "CN",
+        "tradeDate": "2026-12-03",
+        "close": 11035.2,
+        "changePct": -0.25,
+        "source": {
+          "label": "东方财富 · 指数收盘行情",
+          "url": "https://quote.eastmoney.com/zssz399001.html"
+        },
+        "name": "深证成指"
+      },
+      {
+        "symbol": "399006",
+        "market": "CN",
+        "tradeDate": "2026-12-03",
+        "close": 2464.51,
+        "changePct": -0.8,
+        "source": {
+          "label": "东方财富 · 指数收盘行情",
+          "url": "https://quote.eastmoney.com/zssz399006.html"
+        },
+        "name": "创业板指"
+      },
+      {
+        "symbol": "HSI",
+        "market": "HK",
+        "tradeDate": "2026-12-03",
+        "close": 22536.62,
+        "changePct": -0.56,
+        "source": {
+          "label": "恒生指数公司 · 交易日收盘",
+          "url": "https://www.hsi.com.hk/zh-cn/indexes/all-indexes/index-details/?seriesCode=hsi"
+        },
+        "name": "恒生指数"
+      },
+      {
+        "symbol": "HSTECH",
+        "market": "HK",
+        "tradeDate": "2026-12-03",
+        "close": 3517.81,
+        "changePct": -0.64,
+        "source": {
+          "label": "恒生指数公司 · 交易日收盘",
+          "url": "https://www.hsi.com.hk/zh-cn/indexes/all-indexes/index-details/?seriesCode=hstech"
+        },
+        "name": "恒生科技"
+      }
+    ],
+    "stocks": [
+      {
+        "symbol": "NVDA",
+        "market": "US",
+        "tradeDate": "2026-12-03",
+        "close": 150.57,
+        "changePct": -0.76,
+        "source": {
+          "label": "Yahoo Finance · 常规收盘",
+          "url": "https://finance.yahoo.com/quote/NVDA/history/"
+        },
+        "currency": "USD"
+      },
+      {
+        "symbol": "PATH",
+        "market": "US",
+        "tradeDate": "2026-12-03",
+        "close": 11.41,
+        "changePct": -4.12,
+        "source": {
+          "label": "Yahoo Finance · 常规收盘",
+          "url": "https://finance.yahoo.com/quote/PATH/history/"
+        },
+        "currency": "USD"
+      },
+      {
+        "symbol": "S",
+        "market": "US",
+        "tradeDate": "2026-12-03",
+        "close": 26.58,
+        "changePct": 3.71,
+        "source": {
+          "label": "Yahoo Finance · 常规收盘",
+          "url": "https://finance.yahoo.com/quote/S/history/"
+        },
+        "currency": "USD"
+      },
+      {
+        "symbol": "TSM",
+        "market": "US",
+        "tradeDate": "2026-12-03",
+        "close": 376.05,
+        "changePct": 1.47,
+        "source": {
+          "label": "Yahoo Finance · 常规收盘",
+          "url": "https://finance.yahoo.com/quote/TSM/history/"
+        },
+        "currency": "USD"
+      },
+      {
+        "symbol": "STM",
+        "market": "US",
+        "tradeDate": "2026-12-03",
+        "close": 44.82,
+        "changePct": 5.78,
+        "source": {
+          "label": "Yahoo Finance · 常规收盘",
+          "url": "https://finance.yahoo.com/quote/STM/history/"
+        },
+        "currency": "USD"
+      },
+      {
+        "symbol": "MU",
+        "market": "US",
+        "tradeDate": "2026-12-03",
+        "close": 761.1,
+        "changePct": 5.78,
+        "source": {
+          "label": "Yahoo Finance · 常规收盘",
+          "url": "https://finance.yahoo.com/quote/MU/history/"
+        },
+        "currency": "USD"
+      },
+      {
+        "symbol": "DELL",
+        "market": "US",
+        "tradeDate": "2026-12-03",
+        "close": 376.18,
+        "changePct": 5.33,
+        "source": {
+          "label": "Yahoo Finance · 常规收盘",
+          "url": "https://finance.yahoo.com/quote/DELL/history/"
+        },
+        "currency": "USD"
+      },
+      {
+        "symbol": "600584",
+        "market": "CN",
+        "tradeDate": "2026-12-03",
+        "close": 60.9,
+        "changePct": -2.28,
+        "source": {
+          "label": "东方财富 · 个股收盘行情",
+          "url": "https://quote.eastmoney.com/sh600584.html"
+        },
+        "currency": "CNY"
+      },
+      {
+        "symbol": "603881",
+        "market": "CN",
+        "tradeDate": "2026-12-03",
+        "close": 20.6,
+        "changePct": -1.25,
+        "source": {
+          "label": "东方财富 · 个股收盘行情",
+          "url": "https://quote.eastmoney.com/sh603881.html"
+        },
+        "currency": "CNY"
+      },
+      {
+        "symbol": "00100",
+        "market": "HK",
+        "tradeDate": "2026-12-03",
+        "close": 132.6,
+        "changePct": 19.14,
+        "source": {
+          "label": "东方财富 · 个股收盘行情",
+          "url": "https://quote.eastmoney.com/hk00100.html"
+        },
+        "currency": "HKD"
+      },
+      {
+        "symbol": "02513",
+        "market": "HK",
+        "tradeDate": "2026-12-03",
+        "close": 353,
+        "changePct": 3.04,
+        "source": {
+          "label": "东方财富 · 个股收盘行情",
+          "url": "https://quote.eastmoney.com/hk02513.html"
+        },
+        "currency": "HKD"
+      }
+    ]
+  }
+}
