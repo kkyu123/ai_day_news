@@ -1,10 +1,64 @@
 {
   "date": "2026-12-04",
-  "asOf": "2026-12-04T00:21:06.000Z",
-  "headline": "长电披露 3.2T 光引擎交付，数据港拟募资不超过 25.08 亿元",
-  "summary": "12 月 3 日纳指涨 0.34%、费城半导体涨 3.90%，英伟达跌 0.76%；上证跌 0.10%、恒生科技跌 0.64%。光互连看交付与流片的不同阶段；智算看数据港定增；软件看 UiPath、SentinelOne 的盘后财报。IDC 的内存预测提示，存储供应商与 PC 整机商面对的利润影响不同。",
-  "note": "行情为 12 月 3 日常规收盘，不含盘前盘后。技术观察：DeepMind 披露数论预印本，称对 Cohen–Lenstra 的 5-挠平均值给出证明；团队宣布 Lean 代码待公开，独立复核未确认，未纳入股价要闻。",
+  "asOf": "2026-12-04T00:39:00.000Z",
+  "headline": "比特币 24 小时跌超 10%，长电科技披露 3.2T 光引擎交付",
+  "summary": "比特币 24 小时跌超 10%，密码安全预警与杠杆多头强平受到关注。12 月 3 日纳指涨 0.34%、费城半导体涨 3.90%，英伟达跌 0.76%；上证跌 0.10%、恒生科技跌 0.64%。光互连区分交付与流片，智算看数据港定增，软件看 UiPath、SentinelOne 盘后财报。",
+  "note": "股票和指数为 12 月 3 日常规收盘；BTC 为 12 月 4 日 08:39 滚动行情。技术观察：DeepMind 披露数论预印本，称对 Cohen–Lenstra 的 5-挠平均值给出证明；Lean 代码待公开，独立复核未确认。",
   "news": [
+    {
+      "id": "btc-cryptography-warning-liquidation-dec2026",
+      "sourceDate": "2026-12-04",
+      "title": "比特币 24 小时跌超 10%：密码安全预警后，多头强平放大跌势",
+      "fact": "12 月 4 日北京时间约 08:39，Coinbase BTC/USD 报 52,958.83 美元，滚动 24 小时下跌 10.53%，区间低见 50,730.05 美元。前一晚 18:53，MEXC 的 24 小时跌幅为 11.02%。美国网络安全主管办公室、NSA 与 CISA 称，AI 公司的研究影响部分现用密码技术，建议加快升级；公开联合声明未披露比特币签名被破解。The Block 援引 CoinGlass 称，另一个 24 小时统计窗口里全市场加密衍生品强平约 20 亿美元，其中多头约 19 亿美元。",
+      "direction": "mixed",
+      "sector": "政策与市场",
+      "tickers": [
+        {
+          "symbol": "MSTR",
+          "name": "Strategy",
+          "market": "US"
+        },
+        {
+          "symbol": "NET",
+          "name": "Cloudflare",
+          "market": "US"
+        },
+        {
+          "symbol": "COIN",
+          "name": "Coinbase",
+          "market": "US"
+        }
+      ],
+      "why": "机构预警加重市场对密码安全的担忧；价格快速下行后，杠杆多头的强平又加重卖压。12 月 3 日美股常规盘，Strategy、Coinbase 下跌，Cloudflare 收涨。密码迁移可能带来网安需求，但当天股价上涨不代表已有对应新增订单。",
+      "watch": "分别看 BTC 现货与衍生品清算是否降温、权威机构是否披露可复核的技术细节，以及 Cloudflare 等是否把迁移需求转成收费客户。不同交易所的滚动窗口不可混作统一收盘。",
+      "sources": [
+        {
+          "label": "Coinbase Exchange：BTC/USD 滚动 24 小时行情接口",
+          "kind": "primary",
+          "url": "https://api.exchange.coinbase.com/products/BTC-USD/stats"
+        },
+        {
+          "label": "美国 ONCD、NSA、CISA：关于密码与网络安全进展的联合声明",
+          "kind": "primary",
+          "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/"
+        },
+        {
+          "label": "OpenAI 等八家企业：支持加快采用后量子密码标准",
+          "kind": "primary",
+          "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/"
+        },
+        {
+          "label": "The Block：援引 CoinGlass 的衍生品强平数据",
+          "kind": "media",
+          "url": "https://www.theblock.co/news/markets/2026-12-03-bitcoin-plunges-15-amid-renewed-cryptography-warnings-as-liquidations-top-2-billion-449627"
+        },
+        {
+          "label": "MEXC：12 月 3 日 18:53 的比特币行情快照",
+          "kind": "primary",
+          "url": "https://www.mexc.com/zh-hans/crypto-pulse/article/bitcoin-falls-below-54k-197120"
+        }
+      ]
+    },
     {
       "id": "jcet-32t-optical-engine-multibatch-delivery",
       "sourceDate": "2026-12-03",
@@ -233,35 +287,6 @@
       ]
     },
     {
-      "id": "pboc-ai-financing-remarks-dec2026",
-      "sourceDate": "2026-12-03",
-      "title": "央行行长称将完善 AI 企业融资支持体系",
-      "fact": "12 月 3 日，潘功胜在上海出席人工智能、货币政策与金融稳定会议时表示，央行将进一步完善 AI 企业融资支持体系，提高支持强度和多元化水平。报道未披露新工具额度或具名受益企业。当日 MiniMax 与智谱走强，无法仅据同行上涨确认原因。",
-      "direction": "mixed",
-      "sector": "政策与市场",
-      "tickers": [
-        {
-          "symbol": "00100",
-          "name": "MINIMAX-W",
-          "market": "HK"
-        },
-        {
-          "symbol": "02513",
-          "name": "智谱",
-          "market": "HK"
-        }
-      ],
-      "why": "明确工具如落地，有助缓解模型研发和算力支出的融资约束；政策表态本身不增加公司收入，股价短期上涨也可能提前计入预期。",
-      "watch": "观察具体文件和条件、企业现金流、营收及具名融资公告。不能把港股涨幅当作资金到账。",
-      "sources": [
-        {
-          "label": "新华社：人民银行行长在上海会议上的表态",
-          "kind": "media",
-          "url": "https://www.news.cn/20261203/6241be0b662948cfb9999b274ad1a0ac/c.html"
-        }
-      ]
-    },
-    {
       "id": "sentinelone-fy27-q3-arr-margin-outlook",
       "sourceDate": "2026-12-03",
       "title": "SentinelOne 营收增 22%，提高全年展望",
@@ -293,6 +318,13 @@
   ],
   "recommendations": [
     {
+      "horizon": "下一交易日",
+      "target": "MSTR／COIN／NET：区分币价暴露和网安需求",
+      "action": "不把强平低点当作企稳确认，也不把 NET 单日上涨当成业绩兑现。等待价格和订单分别给证据。",
+      "trigger": "BTC 现货止住新低且多头强平降温；NET 关注收费业务与指引的实际变化。",
+      "risk": "币价隔夜跳空、强平反复与网安股情绪回吐可能同日发生。"
+    },
+    {
       "horizon": "未来 1–3 个月",
       "target": "600584／TSM／STM：区分交付、流片和签约",
       "action": "把投产、良率、可确认收入分开核对，不把相同赛道当成同等订单进度。",
@@ -305,13 +337,6 @@
       "action": "分别核对营收、ARR 与会计利润，不用财报公布前的收盘价判断结果。",
       "trigger": "财报后常规收盘的价格和成交表现；确认公司关键业务指标是否维持。",
       "risk": "汇率、估值和一次性会计影响会放大短线波动。"
-    },
-    {
-      "horizon": "未来 1–3 个月",
-      "target": "00100／02513／603881：融资与经营分开",
-      "action": "政策表态先看落地，募资预案先看批准与实际到资。",
-      "trigger": "明确融资条款、实际募集规模及可验证的客户订单。",
-      "risk": "波动、摊薄和项目折旧不一定与收入同周期。"
     }
   ],
   "tradePlans": [
@@ -468,7 +493,7 @@
     }
   ],
   "marketSnapshot": {
-    "asOf": "2026-12-04T00:21:06.000Z",
+    "asOf": "2026-12-04T00:39:00.000Z",
     "indices": [
       {
         "symbol": "SPX",
@@ -580,6 +605,42 @@
       }
     ],
     "stocks": [
+      {
+        "symbol": "MSTR",
+        "market": "US",
+        "tradeDate": "2026-12-03",
+        "close": 70.96,
+        "changePct": -15.49,
+        "source": {
+          "label": "Yahoo Finance · 常规收盘",
+          "url": "https://finance.yahoo.com/quote/MSTR/history/"
+        },
+        "currency": "USD"
+      },
+      {
+        "symbol": "NET",
+        "market": "US",
+        "tradeDate": "2026-12-03",
+        "close": 373.65,
+        "changePct": 13.23,
+        "source": {
+          "label": "Yahoo Finance · 常规收盘",
+          "url": "https://finance.yahoo.com/quote/NET/history/"
+        },
+        "currency": "USD"
+      },
+      {
+        "symbol": "COIN",
+        "market": "US",
+        "tradeDate": "2026-12-03",
+        "close": 97.38,
+        "changePct": -9.92,
+        "source": {
+          "label": "Yahoo Finance · 常规收盘",
+          "url": "https://finance.yahoo.com/quote/COIN/history/"
+        },
+        "currency": "USD"
+      },
       {
         "symbol": "NVDA",
         "market": "US",
