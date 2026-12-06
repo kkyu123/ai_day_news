@@ -1,0 +1,742 @@
+{
+  "date": "2026-12-06",
+  "asOf": "2026-12-05T23:00:00.000Z",
+  "headline": "散热股 Modexus 盘后涨逾六成；英特尔披露 HBM 验证，OpenAI 发布四维猜想手稿",
+  "summary": "三星据报以约 150 亿美元洽购 Modexus，标的盘后涨 63.76%，未见签约公告。英特尔称大尺寸封装开始初期量产，三家 HBM 完成验证；OpenAI 声称找到光滑四维庞加莱猜想的反例，尚待独立核验。周日三地休市，行情沿用 12 月 4 日常规收盘：费半跌 6.40%，创业板跌 4.48%，恒科跌 1.38%。",
+  "note": "北京时间 12 月 6 日 07:00 截稿。周末版补录上期未覆盖的 12 月 4 日技术披露，明确区分首发、复核和盘后报价。方向标签针对所述消息，交易计划均未触发。",
+  "news": [
+    {
+      "id": "samsung-modexus-cooling-buyout-talks",
+      "sourceDate": "2026-12-05",
+      "title": "三星据报洽购数据中心散热商 Modexus，标的盘后涨 63.76%",
+      "fact": "彭博援引知情人士称，三星电子正就约 150 亿美元现金收购 Modexus（原 Modine Manufacturing）进行后期谈判。截至截稿未见双方公布正式协议。纽约 12 月 4 日，MOD 常规收于 142.59 美元、跌 3.66%；盘后 19:59 报 233.50 美元，较常规收盘涨 63.76%。",
+      "direction": "up",
+      "sector": "数据中心与电力",
+      "tickers": [
+        {
+          "symbol": "MOD",
+          "name": "Modexus",
+          "market": "US"
+        },
+        {
+          "symbol": "005930.KS",
+          "name": "三星电子",
+          "market": "OTHER"
+        }
+      ],
+      "why": "对 MOD 属潜在并购溢价，对三星则是数据中心散热布局与现金支出的权衡。盘后价格不能当成下一交易日成交价。",
+      "watch": "等双方公告确认是否有协议、收购价、融资条件和审批要求。",
+      "sources": [
+        {
+          "label": "彭博：三星洽购 Modexus 的价格与进度",
+          "kind": "media",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-04/samsung-is-said-to-near-15-billion-deal-for-modexus-solutions"
+        },
+        {
+          "label": "Aju Press：韩国时间 12 月 5 日跟进",
+          "kind": "media",
+          "url": "https://www.ajupress.com/view/20261205094045649"
+        },
+        {
+          "label": "Stock Analysis：MOD 常规收盘与盘后分列",
+          "kind": "media",
+          "url": "https://stockanalysis.com/stocks/mod/history/"
+        }
+      ]
+    },
+    {
+      "id": "openai-smooth-4d-poincare-counterexample",
+      "sourceDate": "2026-12-05",
+      "title": "OpenAI 称找到光滑四维庞加莱猜想的反例，仍待独立核验",
+      "fact": "OpenAI 把六份研究手稿和一套 Lean 形式化材料放到公开仓库，声称构造出了光滑四维庞加莱猜想的反例。形式化材料对核心命题走的是与主论文不同的论证路线。该主张不涉及已解决的三维庞加莱猜想，截至截稿未见独立专家确认结论。",
+      "direction": "mixed",
+      "sector": "云与模型",
+      "tickers": [
+        {
+          "symbol": "MSFT",
+          "name": "微软",
+          "market": "US"
+        }
+      ],
+      "why": "若证实，有助于评估模型在高难度科研中的能力；没有披露由此产生的合同、收入或微软利润变化。",
+      "watch": "跟踪外部拓扑学专家的复核及独立编译；模型能力、可用产品和商业收入分开看。",
+      "sources": [
+        {
+          "label": "OpenAI：四维庞加莱猜想研究原稿",
+          "kind": "primary",
+          "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/README.md"
+        },
+        {
+          "label": "The Morrow Report：12 月 5 日材料核查，未验证结论",
+          "kind": "media",
+          "url": "https://www.morrow.report/openai-poincare-disproof-lean-proof-imports/"
+        }
+      ]
+    },
+    {
+      "id": "intel-emib-t-9x-hbm-qualification",
+      "sourceDate": "2026-12-05",
+      "title": "英特尔称 9 倍光罩封装开始初期生产，三家 HBM 完成验证",
+      "fact": "英特尔在 12 月 4 日先进封装圆桌会上称，约 120×120 毫米、9 倍光罩规格的 AI 封装已开始初期量产，相关高带宽内存（HBM）完成三家厂商验证。韩媒报道涉及三星电子、SK 海力士和美光。企业称后续将推进放量，未披露出货量。",
+      "direction": "up",
+      "sector": "芯片与算力",
+      "tickers": [
+        {
+          "symbol": "INTC",
+          "name": "英特尔",
+          "market": "US"
+        },
+        {
+          "symbol": "MU",
+          "name": "美光科技",
+          "market": "US"
+        },
+        {
+          "symbol": "005930.KS",
+          "name": "三星电子",
+          "market": "OTHER"
+        },
+        {
+          "symbol": "000660.KS",
+          "name": "SK 海力士",
+          "market": "OTHER"
+        }
+      ],
+      "why": "算力芯片与更多 HBM 可集成在同一封装，给客户多一个先进封装选择。通过验证不等于新增内存采购合同。",
+      "watch": "看客户和交付批次能否确认、良率与规模出货的时间，以及代工业务收入。",
+      "sources": [
+        {
+          "label": "ZDNet Korea：英特尔先进封装圆桌会",
+          "kind": "media",
+          "url": "https://zdnet.co.kr/view/?no=20261204143035"
+        },
+        {
+          "label": "IT之家：9 倍光罩与 HBM 适配进展",
+          "kind": "media",
+          "url": "https://www.ithome.com/1/037/539.htm"
+        }
+      ]
+    },
+    {
+      "id": "nvidia-house-dec1-transcript-release",
+      "sourceDate": "2026-12-05",
+      "title": "美国众院公开黄仁勋 12 月 1 日闭门访谈全文",
+      "fact": "美国众议院外交委员会和对华特别委员会在美东 12 月 4 日公开黄仁勋 12 月 1 日接受的闭门宣誓访谈全文。记录包含委员会就 AI 芯片出口合规提出的问题。此次更新是访谈记录公开，不是监管裁决；英伟达正式 10-Q 仍需跟踪。",
+      "direction": "down",
+      "sector": "政策与市场",
+      "tickers": [
+        {
+          "symbol": "NVDA",
+          "name": "英伟达",
+          "market": "US"
+        }
+      ],
+      "why": "听证记录便于市场追踪公司治理和出口合规风险；调查范围或业务影响仍需正式披露。12 月 4 日常规收盘跌幅不归因于记录公开。",
+      "watch": "先看正式 10-Q、控制缺陷的补救措施，以及监管机构是否出台对销售有明确约束的措施。",
+      "sources": [
+        {
+          "label": "美国众议院外交委员会：12 月 1 日访谈全记录",
+          "kind": "primary",
+          "url": "https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-jensen-huang-transcribed-interview-0"
+        },
+        {
+          "label": "美联社：黄仁勋访谈公开及出口合规背景",
+          "kind": "media",
+          "url": "https://apnews.com/article/nvidia-jensen-huang-trump-congress-03fc40c64c91eb145d892ad6d4fe299f"
+        },
+        {
+          "label": "SEC EDGAR：英伟达 NT 10-Q",
+          "kind": "primary",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm"
+        }
+      ]
+    },
+    {
+      "id": "anthropic-openai-cryptography-migration-dec5",
+      "sourceDate": "2026-12-05",
+      "title": "Anthropic 与 OpenAI 将自身抗量子加密迁移提前至 2027 年上半年",
+      "fact": "两家公司 12 月 5 日联合表示，测试未发布模型时各自发现现有部分密码体系的弱点，已向美国政府报告。公司称既有发现不影响 NIST 的后量子密码标准，也不构成眼下的直接威胁。两家计划将自身迁移提到 2027 年上半年，关键系统更早。",
+      "direction": "mixed",
+      "sector": "政策与市场",
+      "tickers": [
+        {
+          "symbol": "ANT",
+          "name": "Anthropic",
+          "market": "US"
+        },
+        {
+          "symbol": "NET",
+          "name": "Cloudflare",
+          "market": "US"
+        }
+      ],
+      "why": "加速迁移可能增加安全基础设施升级需求，也会给运营方带来改造成本。迁移计划不是 Cloudflare 等供应商的新增订单。",
+      "watch": "看企业具体迁移期限、正式采购和可确认的收入。",
+      "sources": [
+        {
+          "label": "Anthropic 与 OpenAI：12 月 5 日联合声明",
+          "kind": "primary",
+          "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+        },
+        {
+          "label": "美联社：两家实验室确认加速加密迁移",
+          "kind": "media",
+          "url": "https://apnews.com/article/ai-artificial-intelligence-encryption-security-anthropic-openai-bd8ee8d5cfe695f147b2acd85f62b592"
+        }
+      ]
+    },
+    {
+      "id": "koal-software-pqc-revenue-risk-dec5",
+      "sourceDate": "2026-12-05",
+      "title": "格尔软件提示交易异常：抗量子密码收入占比极小",
+      "fact": "格尔软件披露，12 月 3 日及 4 日收盘涨幅偏离值累计超过 20%，近五个交易日股价约涨 50.86%。公司称抗量子密码业务仍在推广初期，收入占比极小，前三季度归母净亏损约 8055.72 万元。12 月 4 日收于 19.37 元、涨 9.99%。",
+      "direction": "down",
+      "sector": "AI 应用",
+      "tickers": [
+        {
+          "symbol": "603232",
+          "name": "格尔软件",
+          "market": "CN"
+        }
+      ],
+      "why": "题材热度和可核实的业务收入差距仍大。涨幅偏离值是交易所监测口径，与当日个股涨幅不是同一个数字。",
+      "watch": "看后续定期报告中的抗量子订单、确认收入及回款；分辨股价波动和经营变化。",
+      "sources": [
+        {
+          "label": "格尔软件：股票交易异常波动公告 2026-065（指定披露报纸）",
+          "kind": "primary",
+          "url": "https://epaper.stcn.com/att/202612/05/ZQ05B041-BB_eBook.pdf"
+        },
+        {
+          "label": "证券之星：格尔软件 12 月 4 日收盘及大宗交易",
+          "kind": "media",
+          "url": "https://stock.stockstar.com/RB2026120400033025.shtml"
+        }
+      ]
+    },
+    {
+      "id": "alibaba-qwen4-open-weight",
+      "sourceDate": "2026-12-04",
+      "title": "阿里开放 Qwen4 多模态权重，首日支持多种推理框架",
+      "fact": "通义团队发布 Apache 2.0 许可的 Qwen4-35B-A3B，支持图像、视频和文本输入。模型卡注明约 350 亿主参数、每次使用约 30 亿激活参数，另有嵌入模块。Hugging Face 列出首日适配的推理生态。激活参数量不能直接换算所需内存。",
+      "direction": "up",
+      "sector": "云与模型",
+      "tickers": [
+        {
+          "symbol": "09988",
+          "name": "阿里巴巴-W",
+          "market": "HK"
+        }
+      ],
+      "why": "本地与云端部署路径增多，有助扩大阿里模型生态；开放权重也使自托管更易，商业化仍看付费和云端用量。",
+      "watch": "测试目标设备上长上下文及图像的实际内存和延迟，后续看阿里云收入和调用结构。",
+      "sources": [
+        {
+          "label": "通义团队：Qwen4-35B-A3B 模型卡",
+          "kind": "primary",
+          "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+        },
+        {
+          "label": "Hugging Face 与通义：Qwen4 首批推理适配",
+          "kind": "primary",
+          "url": "https://huggingface.co/blog/qwen4"
+        }
+      ]
+    },
+    {
+      "id": "fujitsu-photon-long-context-inference",
+      "sourceDate": "2026-12-04",
+      "title": "富士通 PHOTON 在内部长文本测试中将吞吐提高至约 10 倍",
+      "fact": "富士通称，把两款开源权重模型转换到 PHOTON 架构后，在自家 GPU 环境并行处理约百万 token 长文本时，吞吐是转换前的约 10 倍。富士通已开始与客户进行概念验证；并未宣称所有任务都能达到同一增幅。 富士通 12 月 4 日东京常规收盘为 3931 日元，较前收 3731 日元涨 5.36%。",
+      "direction": "up",
+      "sector": "云与模型",
+      "tickers": [
+        {
+          "symbol": "6702.T",
+          "name": "富士通",
+          "market": "OTHER"
+        }
+      ],
+      "why": "若客户复现，可改善长文本推理的容量和成本经济性。吞吐提升不是单次响应速度提升，也不等于可兑现营收。",
+      "watch": "观察同精度对照、短文本和不同硬件环境的实测，以及试验向付费项目转化。",
+      "sources": [
+        {
+          "label": "富士通：PHOTON 转换架构及客户试验",
+          "kind": "primary",
+          "url": "https://global.fujitsu/en-global/pr/news/2026/12/04-02"
+        },
+        {
+          "label": "Yahoo Finance：富士通东京市场历史行情",
+          "kind": "media",
+          "url": "https://finance.yahoo.com/quote/6702.T/history/"
+        }
+      ]
+    },
+    {
+      "id": "multiverse-ash-jetson-memory",
+      "sourceDate": "2026-12-04",
+      "title": "Ash 机器人模型在 8 GB Jetson 上运行，实测占用约 2.9 GB",
+      "fact": "Multiverse Computing 发布压缩后的 Ash-Droid 与 Ash-Libero。在 8 GB 的英伟达 Jetson Orin Nano Super 上，厂商以 TensorRT 测得两款模型约用 2.9 GB 内存、每步决策约 230 毫秒和 221 毫秒；同设置下原始全精度模型无法装入内存。",
+      "direction": "mixed",
+      "sector": "芯片与算力",
+      "tickers": [
+        {
+          "symbol": "NVDA",
+          "name": "英伟达",
+          "market": "US"
+        }
+      ],
+      "why": "更小的动作模型能在低内存设备运行，利于端侧选型；并不代表整台机器人的反应时间或安全验收，也不代表 Jetson 新订单。",
+      "watch": "看真实设备任务成功率、延迟、功耗及试点出货，而不是只看实验室内存数字。",
+      "sources": [
+        {
+          "label": "Multiverse Computing：Ash 模型与 Jetson 测试",
+          "kind": "primary",
+          "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
+        }
+      ]
+    },
+    {
+      "id": "anthropic-claude-riemann-proof-status",
+      "sourceDate": "2026-12-05",
+      "title": "黎曼猜想跟踪：Claude 辅助稿过独立机器核验，克雷尚未宣布结案",
+      "fact": "11 月 20 日，数学家 Levent Alpöge 公布用 Claude 辅助得到的黎曼猜想证明。MIT 的 Andrew Sutherland 已记录独立编译与内核检查通过。12 月 5 日的复核梳理显示，克雷数学研究所截至截稿仍将该题标记为 Active；这并非本周末才公布证明。",
+      "direction": "mixed",
+      "sector": "云与模型",
+      "tickers": [
+        {
+          "symbol": "ANT",
+          "name": "Anthropic",
+          "market": "US"
+        }
+      ],
+      "why": "独立机器检查通过，比单方提交手稿多了一层证据。数学界的人工审阅、奖项机构的认定和商业收入是三件不同的事。",
+      "watch": "跟踪可由同行阅读的数学证明和克雷进一步公告，不把理论成果直接换成目标价。",
+      "sources": [
+        {
+          "label": "Levent Alpöge：11 月 20 日黎曼猜想证明说明",
+          "kind": "primary",
+          "url": "https://alpo.ge/remark.pdf"
+        },
+        {
+          "label": "Andrew Sutherland（MIT）：独立 Lean 核验记录",
+          "kind": "primary",
+          "url": "https://math.mit.edu/~drew/grh/"
+        },
+        {
+          "label": "克雷数学研究所：黎曼猜想状态",
+          "kind": "primary",
+          "url": "https://www.claymath.org/millennium/riemann-hypothesis/"
+        },
+        {
+          "label": "Cairn Commons：12 月 5 日独立核验与人工审阅进度",
+          "kind": "media",
+          "url": "https://cairn-commons.com/problems/riemann-hypothesis"
+        }
+      ]
+    }
+  ],
+  "recommendations": [
+    {
+      "horizon": "下一交易日",
+      "target": "Modexus（MOD）、格尔软件（603232）",
+      "action": "盘后跳空或连续涨停后的首个常规交易日不追价。",
+      "trigger": "MOD 等正式协议；格尔等量价回稳并核对业务公告，已有题材仓位按原风控线复核。",
+      "risk": "报价不代表可成交价格；传闻落空或情绪反转均可能引发跳空。"
+    },
+    {
+      "horizon": "未来 1–3 个月",
+      "target": "英特尔（INTC）、美光（MU）",
+      "action": "先跟踪验证转向订单，不因为一次封装披露调高二者盈利预期。",
+      "trigger": "出现可核实的客户、交付规模和对应财务披露，再回看估值与竞争。",
+      "risk": "终端需求、代工良率与内存价格周期仍可能压过单条工程进展。"
+    }
+  ],
+  "tradePlans": [
+    {
+      "action": "long",
+      "state": "waiting",
+      "ticker": {
+        "symbol": "MOD",
+        "name": "Modexus",
+        "market": "US"
+      },
+      "horizon": "下一交易日",
+      "rationale": "据报处于收购谈判后期，盘后出现明显溢价，常规收盘时尚未公布这份报道。",
+      "trigger": "只有双方正式宣布协议、价格与条件可核查，且常规交易的报价与条款之间仍有足够风险补偿，才研究小仓。",
+      "invalidation": "谈判终止、条款缩水，或常规价格逼近或超过对价，取消方案。",
+      "risk": "并购失败、审批、盘后波动与流动性；目前无介入信号。",
+      "sources": [
+        {
+          "label": "彭博：三星洽购 Modexus 的价格与进度",
+          "kind": "media",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-04/samsung-is-said-to-near-15-billion-deal-for-modexus-solutions"
+        },
+        {
+          "label": "Stock Analysis：MOD 常规收盘与盘后分列",
+          "kind": "media",
+          "url": "https://stockanalysis.com/stocks/mod/history/"
+        }
+      ]
+    },
+    {
+      "action": "add",
+      "state": "waiting",
+      "ticker": {
+        "symbol": "INTC",
+        "name": "英特尔",
+        "market": "US"
+      },
+      "horizon": "未来 1–3 个月",
+      "rationale": "初期生产与 HBM 认证给先进封装多一个兑现节点。",
+      "trigger": "看到具名客户、明确交付节奏且后续财报中对应业务有验证；已有仓位再考虑分批。",
+      "invalidation": "量产爬坡延后，或者披露的良率、收入与毛利不支持预期。",
+      "risk": "代工业务费用、价格竞争和行业整体估值回落。",
+      "sources": [
+        {
+          "label": "ZDNet Korea：英特尔先进封装圆桌会",
+          "kind": "media",
+          "url": "https://zdnet.co.kr/view/?no=20261204143035"
+        },
+        {
+          "label": "IT之家：9 倍光罩与 HBM 适配进展",
+          "kind": "media",
+          "url": "https://www.ithome.com/1/037/539.htm"
+        }
+      ]
+    },
+    {
+      "action": "reduce",
+      "state": "review",
+      "ticker": {
+        "symbol": "603232",
+        "name": "格尔软件",
+        "market": "CN"
+      },
+      "horizon": "下一交易日",
+      "rationale": "公司公告称主题业务收入占比极小，五日上涨与经营兑现不同步。",
+      "trigger": "仅已有主题仓位；下一交易日明显高开后跌回前收、而且无可量化披露时，按原有风控核对是否分批减持。",
+      "invalidation": "可核实的大额合同和清晰确认收入进度改变基本假设时，重新评估。",
+      "risk": "涨跌停和开盘跳空可能限制成交；热门板块也可能继续上涨。",
+      "sources": [
+        {
+          "label": "格尔软件：股票交易异常波动公告 2026-065（指定披露报纸）",
+          "kind": "primary",
+          "url": "https://epaper.stcn.com/att/202612/05/ZQ05B041-BB_eBook.pdf"
+        },
+        {
+          "label": "证券之星：格尔软件 12 月 4 日收盘及大宗交易",
+          "kind": "media",
+          "url": "https://stock.stockstar.com/RB2026120400033025.shtml"
+        }
+      ]
+    },
+    {
+      "action": "short",
+      "state": "review",
+      "ticker": {
+        "symbol": "NVDA",
+        "name": "英伟达",
+        "market": "US"
+      },
+      "horizon": "未来 1–3 个月",
+      "rationale": "正式季报延期和治理风险已在跟踪，访谈记录公开没有量化订单影响。",
+      "trigger": "仅列观察：待正式财报或监管文件披露出可量化的不利影响，并确认相对费半走弱与借券成本后再评估。",
+      "invalidation": "正式披露无实质不利调整、相对走势回稳或借券条件不足时取消。",
+      "risk": "大幅下跌后可能反弹，且有借券费、召回和逼空风险。",
+      "sources": [
+        {
+          "label": "美国众议院外交委员会：12 月 1 日访谈全记录",
+          "kind": "primary",
+          "url": "https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-jensen-huang-transcribed-interview-0"
+        },
+        {
+          "label": "SEC EDGAR：英伟达 NT 10-Q",
+          "kind": "primary",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm"
+        }
+      ]
+    },
+    {
+      "action": "add",
+      "state": "waiting",
+      "ticker": {
+        "symbol": "09988",
+        "name": "阿里巴巴-W",
+        "market": "HK"
+      },
+      "horizon": "未来 1–3 个月",
+      "rationale": "新开放权重有利于生态，但商业效果仍要看阿里云。",
+      "trigger": "下一次云财务披露确认用量转付费、云收入及利润率未被价格竞争明显侵蚀，再评估已有仓位。",
+      "invalidation": "设备适配不足或付费用量、利润率与原假设反向。",
+      "risk": "开源替代付费、自托管分流以及 AI 云定价竞争。",
+      "sources": [
+        {
+          "label": "通义团队：Qwen4-35B-A3B 模型卡",
+          "kind": "primary",
+          "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+        },
+        {
+          "label": "Hugging Face 与通义：Qwen4 首批推理适配",
+          "kind": "primary",
+          "url": "https://huggingface.co/blog/qwen4"
+        }
+      ]
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-12-07",
+      "title": "港股指数调整生效",
+      "focus": "看恒生科技成分调整后的实际交易和权重。",
+      "source": {
+        "label": "恒生指数公司：季度检讨正式名单及生效日",
+        "kind": "primary",
+        "url": "https://www.hsi.com.hk/content/dam/wpb/hsil/zh_cn/press_releases/content/20261120T174500.pdf"
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "title": "美联储利率决议",
+      "focus": "北京时间凌晨 03:00；看利率路径、决议与记者会表述。",
+      "source": {
+        "label": "美联储：12 月政策与公告日历",
+        "kind": "primary",
+        "url": "https://www.federalreserve.gov/newsevents/2026-december.htm"
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "title": "博通年度业绩与电话会",
+      "focus": "北京时间 06:00 电话会；看 AI 定制芯片、网络收入和下期指引。",
+      "source": {
+        "label": "博通：第四财季与全年业绩发布安排",
+        "kind": "primary",
+        "url": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announce-fourth-quarter-and-fiscal-year-2026"
+      }
+    }
+  ],
+  "marketSnapshot": {
+    "asOf": "2026-12-05T23:00:00.000Z",
+    "indices": [
+      {
+        "symbol": "SPX",
+        "market": "US",
+        "tradeDate": "2026-12-04",
+        "close": 7297.07,
+        "changePct": -1.47,
+        "source": {
+          "label": "Yahoo Finance · 常规收盘",
+          "url": "https://finance.yahoo.com/quote/%5EGSPC/history/"
+        },
+        "name": "标普 500"
+      },
+      {
+        "symbol": "IXIC",
+        "market": "US",
+        "tradeDate": "2026-12-04",
+        "close": 24186.78,
+        "changePct": -2.37,
+        "source": {
+          "label": "Yahoo Finance · 常规收盘",
+          "url": "https://finance.yahoo.com/quote/%5EIXIC/history/"
+        },
+        "name": "纳斯达克综合"
+      },
+      {
+        "symbol": "DJI",
+        "market": "US",
+        "tradeDate": "2026-12-04",
+        "close": 50760.79,
+        "changePct": -0.77,
+        "source": {
+          "label": "Yahoo Finance · 常规收盘",
+          "url": "https://finance.yahoo.com/quote/%5EDJI/history/"
+        },
+        "name": "道琼斯工业"
+      },
+      {
+        "symbol": "SOX",
+        "market": "US",
+        "tradeDate": "2026-12-04",
+        "close": 9362.48,
+        "changePct": -6.4,
+        "source": {
+          "label": "Yahoo Finance · 常规收盘",
+          "url": "https://finance.yahoo.com/quote/%5ESOX/history/"
+        },
+        "name": "费城半导体"
+      },
+      {
+        "symbol": "000001",
+        "market": "CN",
+        "tradeDate": "2026-12-04",
+        "close": 3618.69,
+        "changePct": -1.24,
+        "source": {
+          "label": "东方财富 · 指数收盘行情",
+          "url": "https://quote.eastmoney.com/zssh000001.html"
+        },
+        "name": "上证指数"
+      },
+      {
+        "symbol": "399001",
+        "market": "CN",
+        "tradeDate": "2026-12-04",
+        "close": 10701.06,
+        "changePct": -3.03,
+        "source": {
+          "label": "东方财富 · 指数收盘行情",
+          "url": "https://quote.eastmoney.com/zssz399001.html"
+        },
+        "name": "深证成指"
+      },
+      {
+        "symbol": "399006",
+        "market": "CN",
+        "tradeDate": "2026-12-04",
+        "close": 2354.09,
+        "changePct": -4.48,
+        "source": {
+          "label": "东方财富 · 指数收盘行情",
+          "url": "https://quote.eastmoney.com/zssz399006.html"
+        },
+        "name": "创业板指"
+      },
+      {
+        "symbol": "HSI",
+        "market": "HK",
+        "tradeDate": "2026-12-04",
+        "close": 22272.52,
+        "changePct": -1.17,
+        "source": {
+          "label": "恒生指数公司 · 交易日收盘",
+          "url": "https://www.hsi.com.hk/zh-cn/indexes/all-indexes/index-details/?seriesCode=hsi"
+        },
+        "name": "恒生指数"
+      },
+      {
+        "symbol": "HSTECH",
+        "market": "HK",
+        "tradeDate": "2026-12-04",
+        "close": 3469.14,
+        "changePct": -1.38,
+        "source": {
+          "label": "恒生指数公司 · 交易日收盘",
+          "url": "https://www.hsi.com.hk/zh-cn/indexes/all-indexes/index-details/?seriesCode=hstech"
+        },
+        "name": "恒生科技"
+      }
+    ],
+    "stocks": [
+      {
+        "symbol": "MOD",
+        "market": "US",
+        "tradeDate": "2026-12-04",
+        "close": 142.59,
+        "changePct": -3.66,
+        "source": {
+          "label": "Yahoo Finance · 常规收盘",
+          "url": "https://finance.yahoo.com/quote/MOD/history/"
+        },
+        "currency": "USD"
+      },
+      {
+        "symbol": "MSFT",
+        "market": "US",
+        "tradeDate": "2026-12-04",
+        "close": 450,
+        "changePct": -3.66,
+        "source": {
+          "label": "Yahoo Finance · 常规收盘",
+          "url": "https://finance.yahoo.com/quote/MSFT/history/"
+        },
+        "currency": "USD"
+      },
+      {
+        "symbol": "INTC",
+        "market": "US",
+        "tradeDate": "2026-12-04",
+        "close": 58.51,
+        "changePct": -7.22,
+        "source": {
+          "label": "Yahoo Finance · 常规收盘",
+          "url": "https://finance.yahoo.com/quote/INTC/history/"
+        },
+        "currency": "USD"
+      },
+      {
+        "symbol": "MU",
+        "market": "US",
+        "tradeDate": "2026-12-04",
+        "close": 727.08,
+        "changePct": -4.47,
+        "source": {
+          "label": "Yahoo Finance · 常规收盘",
+          "url": "https://finance.yahoo.com/quote/MU/history/"
+        },
+        "currency": "USD"
+      },
+      {
+        "symbol": "NVDA",
+        "market": "US",
+        "tradeDate": "2026-12-04",
+        "close": 138.81,
+        "changePct": -7.81,
+        "source": {
+          "label": "Yahoo Finance · 常规收盘",
+          "url": "https://finance.yahoo.com/quote/NVDA/history/"
+        },
+        "currency": "USD"
+      },
+      {
+        "symbol": "ANT",
+        "market": "US",
+        "tradeDate": "2026-12-04",
+        "close": 126,
+        "changePct": 4.1,
+        "source": {
+          "label": "Yahoo Finance · 常规收盘",
+          "url": "https://finance.yahoo.com/quote/ANT/history/"
+        },
+        "currency": "USD"
+      },
+      {
+        "symbol": "NET",
+        "market": "US",
+        "tradeDate": "2026-12-04",
+        "close": 384.01,
+        "changePct": 2.77,
+        "source": {
+          "label": "Yahoo Finance · 常规收盘",
+          "url": "https://finance.yahoo.com/quote/NET/history/"
+        },
+        "currency": "USD"
+      },
+      {
+        "symbol": "603232",
+        "market": "CN",
+        "tradeDate": "2026-12-04",
+        "close": 19.37,
+        "changePct": 9.99,
+        "source": {
+          "label": "东方财富 · 个股收盘行情",
+          "url": "https://quote.eastmoney.com/sh603232.html"
+        },
+        "currency": "CNY"
+      },
+      {
+        "symbol": "09988",
+        "market": "HK",
+        "tradeDate": "2026-12-04",
+        "close": 83.75,
+        "changePct": -2.84,
+        "source": {
+          "label": "东方财富 · 个股收盘行情",
+          "url": "https://quote.eastmoney.com/hk09988.html"
+        },
+        "currency": "HKD"
+      }
+    ]
+  }
+}
