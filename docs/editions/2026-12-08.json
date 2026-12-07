@@ -1,0 +1,804 @@
+{
+  "date": "2026-12-08",
+  "asOf": "2026-12-07T23:00:00.000Z",
+  "headline": "特斯拉与 SpaceX 终止合并谈判；企业级 SSD 五大供应商季度营收环比增 48.2%",
+  "summary": "特斯拉与 SpaceX 终止合并谈判，特斯拉在美股常规交易中收跌逾 10%；美股主要指数和费城半导体指数走低。存储有独立数据：企业级 SSD 五大供应商第三季营收环比增加 48.2%。港股指数调整生效，MiniMax 与智谱同批加入恒生中国企业指数、收盘却一涨一跌。今天重点区分已落地的产品、合同或定期数据，与还未确定的收购、量产和客户订单。",
+  "note": "北京时间 12 月 8 日 07:00 截稿。行情统一用三地 12 月 7 日常规交易收盘，不使用盘前盘后价格。新闻优先近 24 小时；个别采用 72 小时内新披露。理论和基础研究未发现有独立佐证且近期可追踪至上市公司业绩的新突破。",
+  "news": [
+    {
+      "id": "tesla-spacex-combination-talks-end",
+      "sourceDate": "2026-12-07",
+      "title": "特斯拉与 SpaceX 终止合并谈判，特斯拉常规交易收跌逾 10%",
+      "fact": "特斯拉 12 月 7 日提交 8-K，披露已与 SpaceX 终止潜在合并谈判。美联社报道称，双方未能就估值等条款达成一致。公告没有承诺恢复谈判，也没有宣布终止车企与航天企业现有合作。",
+      "direction": "down",
+      "sector": "AI 应用",
+      "tickers": [
+        {
+          "symbol": "TSLA",
+          "name": "特斯拉",
+          "market": "US"
+        },
+        {
+          "symbol": "SPCX",
+          "name": "SpaceX",
+          "market": "US"
+        }
+      ],
+      "why": "原先寄望于合并的估值溢价失去一项依据。接下来应分别评估特斯拉自动驾驶和机器人业务、SpaceX 的卫星与其他业务。当天收盘跌幅是市场事实，不代表可把全部波动归因于公告。",
+      "watch": "看有无新的书面安排，以及特斯拉后续披露的无人驾驶业务收入、运营成本或交付进度。",
+      "sources": [
+        {
+          "label": "Tesla · SEC 8-K，12 月 7 日",
+          "kind": "primary",
+          "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026077532/tsla-20261207.htm"
+        },
+        {
+          "label": "美联社 · 会谈终止确认",
+          "kind": "media",
+          "url": "https://apnews.com/article/fb1347340c470afd53d7fb31bbbf9428"
+        },
+        {
+          "label": "美联社 · 12 月 7 日美股收盘综述",
+          "kind": "media",
+          "url": "https://apnews.com/article/795ecad8f6e3515f40aa5e31b46a5fb4"
+        }
+      ]
+    },
+    {
+      "id": "trendforce-enterprise-ssd-q3-revenue-dec7",
+      "sourceDate": "2026-12-07",
+      "title": "企业级 SSD 五大供应商第三季营收环比升 48.2%",
+      "fact": "TrendForce 12 月 7 日发布调查：2026 年第三季前五大企业级 SSD 供应商合计营收约 556.9 亿美元，环比增 48.2%；企业级 SSD 合约价环比上涨近两成。机构提到北美 AI 智能体相关需求和中国客户提前备货。",
+      "direction": "up",
+      "sector": "芯片与算力",
+      "tickers": [
+        {
+          "symbol": "MU",
+          "name": "美光科技",
+          "market": "US"
+        },
+        {
+          "symbol": "SNDK",
+          "name": "闪迪",
+          "market": "US"
+        }
+      ],
+      "why": "企业级 NAND 产品涨价和出货结构变化可抬升供应商营收及毛利，但收入增速不等于销量增速，也不是 HBM 价格数据。若部分需求是提前备货，后续增速可能回落。",
+      "watch": "跟踪美光、闪迪财报里数据中心 SSD 业务、下一季价格和存储毛利；区分客户提早采购与持续用量。",
+      "sources": [
+        {
+          "label": "TrendForce · 第三季企业级 SSD 调查",
+          "kind": "primary",
+          "url": "https://www.trendforce.com/presscenter/news/20261207-13341.html"
+        }
+      ]
+    },
+    {
+      "id": "nvidia-teter-interview-transcript-dec7",
+      "sourceDate": "2026-12-07",
+      "title": "美国众议院公开英伟达总法律顾问访谈记录",
+      "fact": "美国众议院两个委员会主席 12 月 7 日发布英伟达总法律顾问 Tim Teter 于 12 月 2 日接受访谈的记录。访谈涉及 2020 年收购 Mellanox 时的监管安排；发布记录不是行政部门发布的新规则、禁售令或处罚。",
+      "direction": "down",
+      "sector": "政策与市场",
+      "tickers": [
+        {
+          "symbol": "NVDA",
+          "name": "英伟达",
+          "market": "US"
+        }
+      ],
+      "why": "并购与出口合规仍是估值风险。只有正式许可、限制条款或客户订单变化，才能进一步估算销售影响。不能用这份文件单独解释英伟达当天跌幅。",
+      "watch": "看监管部门或公司是否正式更新许可、产品销售范围、合规成本或财务影响。",
+      "sources": [
+        {
+          "label": "美国众议院外交事务委员会 · 发布访谈记录",
+          "kind": "primary",
+          "url": "https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-tim-teter-transcribed-interview"
+        },
+        {
+          "label": "美联社 · 访谈背景及监管事项",
+          "kind": "media",
+          "url": "https://apnews.com/article/61bd6158b61db4a93d3865bf7333578f"
+        }
+      ]
+    },
+    {
+      "id": "hang-seng-tech-rebalance-implementation",
+      "sourceDate": "2026-12-07",
+      "title": "恒生科技扩至 50 只；调仓首日 MiniMax 涨、智谱跌",
+      "fact": "恒生指数系列调整 12 月 7 日生效，恒生科技成分从 30 只扩至 50 只。MiniMax 和智谱这一轮都获纳入另一个指数——恒生中国企业指数；首个生效交易日两家公司收盘一涨一跌。",
+      "direction": "mixed",
+      "sector": "政策与市场",
+      "tickers": [
+        {
+          "symbol": "00100",
+          "name": "MiniMax",
+          "market": "HK"
+        },
+        {
+          "symbol": "02513",
+          "name": "智谱",
+          "market": "HK"
+        }
+      ],
+      "why": "指数调整会改变跟踪基金的配置需求，但同批纳入的个股走势仍可分化。仅据单日表现，无法区分指数资金、存量抛售与盈利预期的贡献。",
+      "watch": "对比生效后一周两只股票的成交额、收盘相对强弱和后续经营披露，不以纳入指数作为买入条件。",
+      "sources": [
+        {
+          "label": "恒生指数公司 · 12 月 7 日生效成分调整 PDF",
+          "kind": "primary",
+          "url": "https://www.hsi.com.hk/content/dam/wpb/hsil/zh_hk/press_releases/content/20261120T174500.pdf"
+        },
+        {
+          "label": "新华财经研究 · 港股 12 月 7 日收盘",
+          "kind": "media",
+          "url": "https://www.newtimespace.com/zh-cn/research/1468266.html"
+        },
+        {
+          "label": "每日经济新闻 · 港股收盘",
+          "kind": "media",
+          "url": "https://www.nbd.com.cn/articles/2026-12-07/4671824.html"
+        }
+      ]
+    },
+    {
+      "id": "shenzhen-huaqiang-compute-revenue-dec7",
+      "sourceDate": "2026-12-07",
+      "title": "深圳华强提示：上半年 AI 算力综合服务营收占比不足 0.4%",
+      "fact": "深圳华强在 12 月 7 日晚公开的股票交易异常波动公告中披露，2026 年上半年 AI 算力综合服务营收占公司总营收不足 0.4%。公司同时说明华为昇腾、鲲鹏相关分销业务。公告为收盘后披露。",
+      "direction": "down",
+      "sector": "芯片与算力",
+      "tickers": [
+        {
+          "symbol": "000062",
+          "name": "深圳华强",
+          "market": "CN"
+        }
+      ],
+      "why": "算力业务当前收入占比与题材热度有差距。原有分销、服务业务和未来增量需分开衡量；不能用晚间披露解释当天已经发生的涨停。",
+      "watch": "后续是否披露新增算力合同、可确认收入和毛利，以及占比持续提升。",
+      "sources": [
+        {
+          "label": "巨潮资讯 · 深圳华强公告 2026-070",
+          "kind": "primary",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-12-08/1225712445.PDF"
+        },
+        {
+          "label": "每日经济新闻 · 12 月 7 日 21:16 披露报道",
+          "kind": "media",
+          "url": "https://www.nbd.com.cn/articles/2026-12-07/4672020.html"
+        }
+      ]
+    },
+    {
+      "id": "samsung-modexus-cooling-buyout-talks",
+      "sourceDate": "2026-12-07",
+      "title": "三星正式回应收购传闻：Modexus 交易尚未决定",
+      "fact": "三星电子 12 月 7 日回应韩国交易所要求，称关于收购冷却设备供应商 Modexus Solutions 的报道尚无已决定事项；承诺在事项确定时或最迟 2027 年 1 月 6 日更新披露。前期报道的交易估值不是双方签署价。",
+      "direction": "mixed",
+      "sector": "数据中心与电力",
+      "tickers": [
+        {
+          "symbol": "005930",
+          "name": "三星电子",
+          "market": "OTHER"
+        },
+        {
+          "symbol": "MOD",
+          "name": "Modexus Solutions",
+          "market": "US"
+        }
+      ],
+      "why": "若成交，三星可扩大直接接触数据中心散热客户的机会；但价格、业务整合及交割条件均未明确。不能据报道将收购溢价计入确定收益。",
+      "watch": "只把签署协议和后续交割视为不同的验证节点；在此之前看 Modexus 自身液冷订单、利润率和现金流。",
+      "sources": [
+        {
+          "label": "韩国 DART · 三星电子 12 月 7 日澄清",
+          "kind": "primary",
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207800533"
+        },
+        {
+          "label": "韩国 K5 · 上市公司披露列表",
+          "kind": "media",
+          "url": "https://www.k5.co.kr/stock/005930/official_notice?page=1"
+        },
+        {
+          "label": "彭博 · 12 月 4 日原始谈判报道",
+          "kind": "media",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-04/samsung-is-said-to-near-15-billion-deal-for-modexus-solutions"
+        },
+        {
+          "label": "Investing.com · 韩国 12 月 7 日常规收盘",
+          "kind": "media",
+          "url": "https://www.investing.com/equities/samsung-electronics-co-ltd-historical-data"
+        }
+      ]
+    },
+    {
+      "id": "goodix-gse30-post-quantum-chip-dec7",
+      "sourceDate": "2026-12-07",
+      "title": "汇顶科技发布 GSE30 安全芯片，硬件支持后量子密码",
+      "fact": "汇顶科技 12 月 7 日宣布推出 GSE30 安全芯片，集成经典密码、后量子密码硬件加速及芯片内安全连接功能，面向智能终端场景。这次披露属于产品发布，未给出已量产、客户订单或第三方对照测试。",
+      "direction": "up",
+      "sector": "芯片与算力",
+      "tickers": [
+        {
+          "symbol": "603160",
+          "name": "汇顶科技",
+          "market": "CN"
+        }
+      ],
+      "why": "芯片若通过设备商认证并进入量产设计，有机会带来端侧安全芯片增量；现有公告不足以推算单价、交付量或对公司毛利的贡献。",
+      "watch": "看客户验证、产品认证、功耗与时延的同口径测试，以及量产订单披露。",
+      "sources": [
+        {
+          "label": "汇顶科技 · GSE30 发布",
+          "kind": "primary",
+          "url": "https://www.goodix.com/en/about_goodix/newsroom/company_news/detail/4947"
+        },
+        {
+          "label": "证券时报 · GSE30 发布",
+          "kind": "media",
+          "url": "https://www.stcn.com/article/detail/4370439.html"
+        }
+      ]
+    },
+    {
+      "id": "meta-muse-ios-eu-availability-dec7",
+      "sourceDate": "2026-12-07",
+      "title": "Meta 的 Muse 智能体应用出现在欧盟 iOS 商店",
+      "fact": "12 月 7 日，MacRumors 等媒体确认 Meta 的 Muse 应用出现在欧盟 iOS App Store。此次是既有智能体应用增加分发市场，不是新一代模型发布；可用功能、账号资格与商业转化仍待观察。",
+      "direction": "up",
+      "sector": "云与模型",
+      "tickers": [
+        {
+          "symbol": "META",
+          "name": "Meta",
+          "market": "US"
+        }
+      ],
+      "why": "分发市场扩大有利于测试用户需求，但下载不等于持续使用，更不等于广告或订阅收入。欧盟合规和推理成本也会影响投入产出。",
+      "watch": "看主要市场的实际开放范围、用户回访和公司是否披露可核验的商业数据。",
+      "sources": [
+        {
+          "label": "MacRumors · 欧盟 iOS 商店上架",
+          "kind": "media",
+          "url": "https://www.macrumors.com/2026/12/07/meta-muse-ai-agent-ios-app-eu/"
+        },
+        {
+          "label": "西班牙《国家报》· 当地开放",
+          "kind": "media",
+          "url": "https://cincodias.elpais.com/smartlife/lifestyle/2026-12-07/muse-de-meta-ya-funciona-en-espana-y-quiere-convertirse-en-tu-asistente-para-casi-todo.html"
+        }
+      ]
+    },
+    {
+      "id": "axia-ascenty-campinas-data-center-dec7",
+      "sourceDate": "2026-12-07",
+      "title": "巴西 AXIA 签约出售数据中心项目公司，交割价 5000 万雷亚尔",
+      "fact": "AXIA Energia 12 月 7 日披露，与 Ascenty 签约出售坎皮纳斯数据中心项目公司全部股权。条款为交割时支付 5000 万雷亚尔，附带建设里程碑的对价合计最高达 5.04 亿雷亚尔。签约不等于完成交割或机房开工。",
+      "direction": "mixed",
+      "sector": "数据中心与电力",
+      "tickers": [
+        {
+          "symbol": "AXIA3",
+          "name": "AXIA Energia",
+          "market": "OTHER"
+        },
+        {
+          "symbol": "DLR",
+          "name": "Digital Realty",
+          "market": "US"
+        }
+      ],
+      "why": "卖方回款取决于交割和建设进度。Digital Realty 通过持有 Ascenty 49% 股权参与，单项目规模不等于它的合并收入。接下来还要看电力接入和客户租约。",
+      "watch": "看交割公告、电力接入、建设里程碑和客户租约，再评估各自现金流。",
+      "sources": [
+        {
+          "label": "巴西证券委员会 · AXIA Energia 市场公告 PDF",
+          "kind": "primary",
+          "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&Tela=99&descTipo=IPE&numProtocolo=1597314&numSequencia=1122020&numVersao=1"
+        },
+        {
+          "label": "路透社 · 巴西项目和交易条款",
+          "kind": "media",
+          "url": "https://economia.uol.com.br/noticias/reuters/2026/12/07/axia-energia-acerta-venda-de-projeto-de-data-center-paraascenty.amp.htm"
+        },
+        {
+          "label": "Digital Realty · SEC 三季报，Ascenty 持股 49%",
+          "kind": "primary",
+          "url": "https://investor.digitalrealty.com/static-files/a00a800e-7b14-4b9e-b615-06a68c16c4e6#page=27"
+        },
+        {
+          "label": "Yahoo Finance · 巴西 AXIA3 历史行情",
+          "kind": "media",
+          "url": "https://finance.yahoo.com/quote/AXIA3.SA/history/"
+        }
+      ]
+    },
+    {
+      "id": "china-genai-training-data-sample-dec6",
+      "sourceDate": "2026-12-06",
+      "title": "国内生成式 AI 监管通报：超六成受检企业存在训练数据合规问题",
+      "fact": "12 月 6 日媒体转述公安机关相关监管工作情况：在受检企业范围内，超六成存在训练数据来源、标注或使用等合规问题。报道未给出可用于估计全行业比例的抽样框，也未指明阿里巴巴或百度受到处罚。",
+      "direction": "mixed",
+      "sector": "政策与市场",
+      "tickers": [
+        {
+          "symbol": "09988",
+          "name": "阿里巴巴-W",
+          "market": "HK"
+        },
+        {
+          "symbol": "09888",
+          "name": "百度集团-SW",
+          "market": "HK"
+        }
+      ],
+      "why": "训练数据的版权、来源记录和审核可能增加模型企业的合规成本；有成熟数据治理的大厂可能更能承受增量成本。两家公司仅是行业敞口观察。",
+      "watch": "看主管部门正式公布的适用范围、整改期限、后续抽查结果及平台合规成本。",
+      "sources": [
+        {
+          "label": "IT之家 · 12 月 6 日监管工作情况",
+          "kind": "media",
+          "url": "https://www.ithome.com/1/037/692.htm"
+        },
+        {
+          "label": "Investing.com 中文 · 受检口径",
+          "kind": "media",
+          "url": "https://cn.investing.com/news/economy-news/article-3701514"
+        }
+      ]
+    }
+  ],
+  "recommendations": [
+    {
+      "horizon": "未来 1–3 个月",
+      "target": "企业级存储：MU、SNDK",
+      "action": "从财报验证价格能否转化成持续毛利，单次行业调查先作交叉验证。",
+      "trigger": "跟踪数据中心营收和下一季毛利指引，至少两项同向再调整风险敞口。",
+      "risk": "涨价抑制需求、客户提前备货和厂商扩产可能让上升阶段缩短。"
+    },
+    {
+      "horizon": "下一交易日",
+      "target": "高波动主题：TSLA、000062",
+      "action": "已有仓位先复盘买入依据是否仍成立，不以大跌或涨停单独决定补仓。",
+      "trigger": "等开盘后价格重新回到或跌出前一交易日区间，并结合业务披露。",
+      "risk": "跳空、涨跌停及流动性会让预设成交价落空。"
+    },
+    {
+      "horizon": "未来 1–3 个月",
+      "target": "港股模型：00100、02513",
+      "action": "指数调整从经营指标中拆开，观察相对走势及成交是否持续。",
+      "trigger": "看下一次营收、客户使用和推理成本披露；单日分化不构成趋势。",
+      "risk": "流通盘、资金调仓和定价方式加大短线波动。"
+    }
+  ],
+  "tradePlans": [
+    {
+      "action": "reduce",
+      "state": "waiting",
+      "ticker": {
+        "symbol": "TSLA",
+        "name": "特斯拉",
+        "market": "US"
+      },
+      "horizon": "下一交易日",
+      "rationale": "合并谈判终止，依赖合并估值溢价的持仓逻辑失效。",
+      "trigger": "仅限已有仓位：若下一次常规收盘未收复 12 月 7 日交易区间中位，且原买入逻辑主要依赖合并，考虑分批减持。",
+      "invalidation": "若公告新的书面安排或股价重回 12 月 7 日区间上沿，先撤销本次减持条件、重新评估。",
+      "risk": "消息后反弹可能很快；隔夜缺口会使条件化委托难以按预期价格执行。",
+      "sources": [
+        {
+          "label": "Tesla · SEC 8-K，12 月 7 日",
+          "kind": "primary",
+          "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026077532/tsla-20261207.htm"
+        },
+        {
+          "label": "美联社 · 会谈终止确认",
+          "kind": "media",
+          "url": "https://apnews.com/article/fb1347340c470afd53d7fb31bbbf9428"
+        }
+      ]
+    },
+    {
+      "action": "add",
+      "state": "waiting",
+      "ticker": {
+        "symbol": "MU",
+        "name": "美光科技",
+        "market": "US"
+      },
+      "horizon": "未来 1–3 个月",
+      "rationale": "企业级 SSD 合约价与供应商营收同时上行，等待公司财报证实存储产品结构改善。",
+      "trigger": "仅限已有仓位：下一份财报同时确认数据中心 NAND 收入增长和公司毛利指引环比改善，并给出企业级需求依据。",
+      "invalidation": "若公司指引转弱、下调存储毛利或出现明显库存积压，撤销加仓；已执行部分按仓位上限缩回。",
+      "risk": "行业合约价不等于单家公司实际售价，需分离 NAND、DRAM 和 HBM。",
+      "sources": [
+        {
+          "label": "TrendForce · 第三季企业级 SSD 调查",
+          "kind": "primary",
+          "url": "https://www.trendforce.com/presscenter/news/20261207-13341.html"
+        }
+      ]
+    },
+    {
+      "action": "long",
+      "state": "waiting",
+      "ticker": {
+        "symbol": "SNDK",
+        "name": "闪迪",
+        "market": "US"
+      },
+      "horizon": "未来 1–3 个月",
+      "rationale": "企业级 SSD 价格和需求有数据支持，仍需公司订单和利润证据。",
+      "trigger": "若闪迪下次业绩确认数据中心业务环比增长且利润展望上修，再观察财报日交易区间上沿能否被常规收盘突破。",
+      "invalidation": "若随后收盘跌回财报日区间下沿，或增长被明确归因于一次性备货，退出这项做多观察。",
+      "risk": "NAND 价格高波动、财报跳空，分批验证而非以新闻推定成交。",
+      "sources": [
+        {
+          "label": "TrendForce · 第三季企业级 SSD 调查",
+          "kind": "primary",
+          "url": "https://www.trendforce.com/presscenter/news/20261207-13341.html"
+        }
+      ]
+    },
+    {
+      "action": "reduce",
+      "state": "waiting",
+      "ticker": {
+        "symbol": "000062",
+        "name": "深圳华强",
+        "market": "CN"
+      },
+      "horizon": "下一交易日",
+      "rationale": "公告披露 AI 算力综合服务营收占比不足 0.4%，短期题材与业绩贡献需对照。",
+      "trigger": "仅限已有仓位且买入逻辑主要为算力题材：若下一常规收盘跌破 12 月 7 日交易区间下沿，再考虑分批减持。",
+      "invalidation": "若公司披露可核验的重大新增合同及确认收入时点，取消此条件，重估基本面。",
+      "risk": "A 股涨跌停可能造成现金或仓位管理计划延后。",
+      "sources": [
+        {
+          "label": "巨潮资讯 · 深圳华强公告 2026-070",
+          "kind": "primary",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-12-08/1225712445.PDF"
+        }
+      ]
+    },
+    {
+      "action": "short",
+      "state": "waiting",
+      "ticker": {
+        "symbol": "MOD",
+        "name": "Modexus Solutions",
+        "market": "US"
+      },
+      "horizon": "未来 1–3 个月",
+      "rationale": "正式回应暂无决定，若行情计入高收购溢价，消息落空存在回撤风险。",
+      "trigger": "只观察：先等双方明确否认交易或终止谈判、股价两次常规收盘跌破该公告日区间下沿，并确认借券和费率可承受。",
+      "invalidation": "若签署约束性协议、常规收盘重回公告日区间上沿，或借券被召回，撤销或退出。",
+      "risk": "可能出现竞购、逼空、借券费飙升或召回；跳空损失可能远超计划。",
+      "sources": [
+        {
+          "label": "韩国 DART · 三星电子 12 月 7 日澄清",
+          "kind": "primary",
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207800533"
+        }
+      ]
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-12-10",
+      "title": "美联储 12 月议息结果（北京时间约 03:00）",
+      "focus": "看利率决定、经济预测和后续路径；高估值科技股对贴现率变化敏感。",
+      "source": {
+        "label": "美联储 · FOMC 官方日历",
+        "kind": "primary",
+        "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "title": "美国 11 月 CPI（北京时间 21:30）",
+      "focus": "看核心价格月率与市场预期差、以及利率市场的实际反应。",
+      "source": {
+        "label": "美国劳工统计局 · 2026 年 12 月发布日程",
+        "kind": "primary",
+        "url": "https://www.bls.gov/schedule/2026/12_sched.htm"
+      }
+    },
+    {
+      "date": "2026-12-18",
+      "title": "美光财报电话会（北京时间 06:30）",
+      "focus": "看数据中心 NAND 与 HBM 是否分别受益，核对库存、单价和毛利指引。",
+      "source": {
+        "label": "美光投资者关系 · 财报会议日历",
+        "kind": "primary",
+        "url": "https://investors.micron.com/events-and-presentations"
+      }
+    }
+  ],
+  "marketSnapshot": {
+    "asOf": "2026-12-07T23:00:00.000Z",
+    "indices": [
+      {
+        "symbol": "SPX",
+        "market": "US",
+        "tradeDate": "2026-12-07",
+        "close": 7222.54,
+        "changePct": -1.02,
+        "source": {
+          "label": "Yahoo Finance · 常规收盘",
+          "url": "https://finance.yahoo.com/quote/%5EGSPC/history/"
+        },
+        "name": "标普 500"
+      },
+      {
+        "symbol": "IXIC",
+        "market": "US",
+        "tradeDate": "2026-12-07",
+        "close": 23826.04,
+        "changePct": -1.49,
+        "source": {
+          "label": "Yahoo Finance · 常规收盘",
+          "url": "https://finance.yahoo.com/quote/%5EIXIC/history/"
+        },
+        "name": "纳斯达克综合"
+      },
+      {
+        "symbol": "DJI",
+        "market": "US",
+        "tradeDate": "2026-12-07",
+        "close": 50420.61,
+        "changePct": -0.67,
+        "source": {
+          "label": "Yahoo Finance · 常规收盘",
+          "url": "https://finance.yahoo.com/quote/%5EDJI/history/"
+        },
+        "name": "道琼斯工业"
+      },
+      {
+        "symbol": "SOX",
+        "market": "US",
+        "tradeDate": "2026-12-07",
+        "close": 8991.85,
+        "changePct": -3.96,
+        "source": {
+          "label": "Yahoo Finance · 常规收盘",
+          "url": "https://finance.yahoo.com/quote/%5ESOX/history/"
+        },
+        "name": "费城半导体"
+      },
+      {
+        "symbol": "000001",
+        "market": "CN",
+        "tradeDate": "2026-12-07",
+        "close": 3600.62,
+        "changePct": -0.5,
+        "source": {
+          "label": "东方财富 · 指数收盘行情",
+          "url": "https://quote.eastmoney.com/zssh000001.html"
+        },
+        "name": "上证指数"
+      },
+      {
+        "symbol": "399001",
+        "market": "CN",
+        "tradeDate": "2026-12-07",
+        "close": 10599.24,
+        "changePct": -0.95,
+        "source": {
+          "label": "东方财富 · 指数收盘行情",
+          "url": "https://quote.eastmoney.com/zssz399001.html"
+        },
+        "name": "深证成指"
+      },
+      {
+        "symbol": "399006",
+        "market": "CN",
+        "tradeDate": "2026-12-07",
+        "close": 2301.07,
+        "changePct": -2.25,
+        "source": {
+          "label": "东方财富 · 指数收盘行情",
+          "url": "https://quote.eastmoney.com/zssz399006.html"
+        },
+        "name": "创业板指"
+      },
+      {
+        "symbol": "HSI",
+        "market": "HK",
+        "tradeDate": "2026-12-07",
+        "close": 22351.86,
+        "changePct": 0.36,
+        "source": {
+          "label": "恒生指数公司 · 交易日收盘",
+          "url": "https://www.hsi.com.hk/zh-cn/indexes/all-indexes/index-details/?seriesCode=hsi"
+        },
+        "name": "恒生指数"
+      },
+      {
+        "symbol": "HSTECH",
+        "market": "HK",
+        "tradeDate": "2026-12-07",
+        "close": 3502.17,
+        "changePct": 0.95,
+        "source": {
+          "label": "恒生指数公司 · 交易日收盘",
+          "url": "https://www.hsi.com.hk/zh-cn/indexes/all-indexes/index-details/?seriesCode=hstech"
+        },
+        "name": "恒生科技"
+      }
+    ],
+    "stocks": [
+      {
+        "symbol": "TSLA",
+        "market": "US",
+        "tradeDate": "2026-12-07",
+        "close": 368.12,
+        "changePct": -10.36,
+        "source": {
+          "label": "Yahoo Finance · 常规收盘",
+          "url": "https://finance.yahoo.com/quote/TSLA/history/"
+        },
+        "currency": "USD"
+      },
+      {
+        "symbol": "SPCX",
+        "market": "US",
+        "tradeDate": "2026-12-07",
+        "close": 128.2,
+        "changePct": -2.89,
+        "source": {
+          "label": "Yahoo Finance · 常规收盘",
+          "url": "https://finance.yahoo.com/quote/SPCX/history/"
+        },
+        "currency": "USD"
+      },
+      {
+        "symbol": "MU",
+        "market": "US",
+        "tradeDate": "2026-12-07",
+        "close": 678.12,
+        "changePct": -6.73,
+        "source": {
+          "label": "Yahoo Finance · 常规收盘",
+          "url": "https://finance.yahoo.com/quote/MU/history/"
+        },
+        "currency": "USD"
+      },
+      {
+        "symbol": "SNDK",
+        "market": "US",
+        "tradeDate": "2026-12-07",
+        "close": 90.83,
+        "changePct": -11.35,
+        "source": {
+          "label": "Yahoo Finance · 常规收盘",
+          "url": "https://finance.yahoo.com/quote/SNDK/history/"
+        },
+        "currency": "USD"
+      },
+      {
+        "symbol": "NVDA",
+        "market": "US",
+        "tradeDate": "2026-12-07",
+        "close": 130.87,
+        "changePct": -5.72,
+        "source": {
+          "label": "Yahoo Finance · 常规收盘",
+          "url": "https://finance.yahoo.com/quote/NVDA/history/"
+        },
+        "currency": "USD"
+      },
+      {
+        "symbol": "00100",
+        "market": "HK",
+        "tradeDate": "2026-12-07",
+        "close": 173.8,
+        "changePct": 11.84,
+        "source": {
+          "label": "东方财富 · 个股收盘行情",
+          "url": "https://quote.eastmoney.com/hk00100.html"
+        },
+        "currency": "HKD"
+      },
+      {
+        "symbol": "02513",
+        "market": "HK",
+        "tradeDate": "2026-12-07",
+        "close": 343.6,
+        "changePct": -5.24,
+        "source": {
+          "label": "东方财富 · 个股收盘行情",
+          "url": "https://quote.eastmoney.com/hk02513.html"
+        },
+        "currency": "HKD"
+      },
+      {
+        "symbol": "000062",
+        "market": "CN",
+        "tradeDate": "2026-12-07",
+        "close": 29.34,
+        "changePct": 10.01,
+        "source": {
+          "label": "东方财富 · 个股收盘行情",
+          "url": "https://quote.eastmoney.com/sz000062.html"
+        },
+        "currency": "CNY"
+      },
+      {
+        "symbol": "MOD",
+        "market": "US",
+        "tradeDate": "2026-12-07",
+        "close": 189.06,
+        "changePct": 32.59,
+        "source": {
+          "label": "Yahoo Finance · 常规收盘",
+          "url": "https://finance.yahoo.com/quote/MOD/history/"
+        },
+        "currency": "USD"
+      },
+      {
+        "symbol": "603160",
+        "market": "CN",
+        "tradeDate": "2026-12-07",
+        "close": 52.03,
+        "changePct": -3.76,
+        "source": {
+          "label": "东方财富 · 个股收盘行情",
+          "url": "https://quote.eastmoney.com/sh603160.html"
+        },
+        "currency": "CNY"
+      },
+      {
+        "symbol": "META",
+        "market": "US",
+        "tradeDate": "2026-12-07",
+        "close": 650.6,
+        "changePct": 3.98,
+        "source": {
+          "label": "Yahoo Finance · 常规收盘",
+          "url": "https://finance.yahoo.com/quote/META/history/"
+        },
+        "currency": "USD"
+      },
+      {
+        "symbol": "DLR",
+        "market": "US",
+        "tradeDate": "2026-12-07",
+        "close": 166.4,
+        "changePct": -1.78,
+        "source": {
+          "label": "Yahoo Finance · 常规收盘",
+          "url": "https://finance.yahoo.com/quote/DLR/history/"
+        },
+        "currency": "USD"
+      },
+      {
+        "symbol": "09988",
+        "market": "HK",
+        "tradeDate": "2026-12-07",
+        "close": 84.55,
+        "changePct": 0.96,
+        "source": {
+          "label": "东方财富 · 个股收盘行情",
+          "url": "https://quote.eastmoney.com/hk09988.html"
+        },
+        "currency": "HKD"
+      },
+      {
+        "symbol": "09888",
+        "market": "HK",
+        "tradeDate": "2026-12-07",
+        "close": 62.5,
+        "changePct": 1.13,
+        "source": {
+          "label": "东方财富 · 个股收盘行情",
+          "url": "https://quote.eastmoney.com/hk09888.html"
+        },
+        "currency": "HKD"
+      }
+    ]
+  }
+}
