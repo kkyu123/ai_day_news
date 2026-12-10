@@ -1,0 +1,799 @@
+{
+  "date": "2026-12-10",
+  "asOf": "2026-12-09T23:00:00.000Z",
+  "headline": "博通 AI 半导体季度收入同比增 245%；美联储加息，英伟达补交 10-Q",
+  "summary": "博通第四财季 AI 半导体收入 223 亿美元、同比增 245%，下一季指引为 260 亿美元；英伟达补交 10-Q，管理层确认重大内控缺陷、同时称未造成历史或当季财报错报。美联储加息 25 个基点至 4.00%–4.25%。硬件端还有三星正式签约收购 Modexus、格芯取得硅光研发协议，同飞披露拟建国产液冷温控项目。",
+  "note": "北京时间 12 月 10 日 07:00 截稿。三地行情用 12 月 9 日常规交易收盘；盘后财报、季报与公告不作为该收盘的原因。新一季收入、交割时间和项目投资进度以披露口径标为指引或条件，不当作既成事实。",
+  "news": [
+    {
+      "id": "broadcom-fy26q4-ai-semiconductor-earnings-dec9",
+      "sourceDate": "2026-12-09",
+      "title": "博通财季 AI 半导体收入 223 亿美元，同比增 245%",
+      "fact": "美东 12 月 9 日盘后，博通发布截至 11 月 1 日的 FY2026 第四财季业绩：总收入约 354 亿美元，AI 半导体收入 223 亿美元、同比增长 245%。管理层预计下一财季 AI 半导体收入约 260 亿美元，这仍是指引。12 月 9 日常规收盘早于发布。",
+      "direction": "up",
+      "sector": "芯片与算力",
+      "tickers": [
+        {
+          "symbol": "AVGO",
+          "name": "博通",
+          "market": "US"
+        }
+      ],
+      "why": "定制加速器和 AI 网络业务有已确认收入，增量可以支持产品需求判断。能否转成持续利润，需要一起看交付节奏、客户集中度、产品结构和毛利率。",
+      "watch": "观察下一季实际 AI 半导体收入能否接近指引、毛利和自由现金流有没有同步改善。",
+      "sources": [
+        {
+          "label": "博通财报原稿 · PRNewswire 转刊",
+          "kind": "primary",
+          "url": "https://finviz.com/news/431954/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026-financial-results-and-quarterly-dividend"
+        },
+        {
+          "label": "Investing.com · 博通季度与指引数据",
+          "kind": "media",
+          "url": "https://www.investing.com/news/stock-market-news/broadcom-surges-as-ai-chip-growth-drives-strongerthanexpected-outlook-5077469"
+        }
+      ]
+    },
+    {
+      "id": "fed-dec9-rate-hike-quarter-point",
+      "sourceDate": "2026-12-09",
+      "title": "美联储加息 25 个基点至 4.00%–4.25%，上调明年底利率预测",
+      "fact": "北京时间 12 月 10 日 03:00，美联储公布 12 月 9 日决定，联邦基金利率目标区间上调 25 个基点至 4.00%–4.25%。经济预测显示，2027 年末联邦基金利率中值为 4.6%，9 月时为 4.1%。该预测不是预定的加息日程。",
+      "direction": "down",
+      "sector": "政策与市场",
+      "tickers": [
+        {
+          "symbol": "QQQ",
+          "name": "纳斯达克 100 ETF",
+          "market": "US"
+        }
+      ],
+      "why": "折现率较高时，高估值成长股及现金流偏远的算力项目通常更敏感。当天价格还受政策预期、风险偏好及公司消息影响，不按同方向推断所有 AI 股票。",
+      "watch": "观察美国 CPI、国债收益率和科技股相对强弱是否同步变化；区分已经交易的预期与实际数据偏差。",
+      "sources": [
+        {
+          "label": "美联储 · 12 月 9 日 FOMC 决议",
+          "kind": "primary",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+        },
+        {
+          "label": "美联储 · 12 月经济预测表",
+          "kind": "primary",
+          "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm"
+        },
+        {
+          "label": "美联社 · 议息及市场反应",
+          "kind": "media",
+          "url": "https://apnews.com/article/0fc218e17a32a2ec3a4d9d17aee0137b"
+        }
+      ]
+    },
+    {
+      "id": "nvidia-delayed-fy27q3-10q-filed-dec9",
+      "sourceDate": "2026-12-09",
+      "title": "英伟达补交 10-Q，确认财务报告内控存在重大缺陷",
+      "fact": "英伟达 12 月 9 日美东常规交易结束后补交第三财季 10-Q。公司在报告中确认财务报告内控存在重大缺陷；管理层称相关缺陷尚未造成已发布历史财报或本季度财报错报，但此前有关内控有效性的结论不再应依赖，整改仍在推进。",
+      "direction": "mixed",
+      "sector": "政策与市场",
+      "tickers": [
+        {
+          "symbol": "NVDA",
+          "name": "英伟达",
+          "market": "US"
+        }
+      ],
+      "why": "补交解除文件未披露这一项不确定性，未解除内控与监管风险。评估估值时宜把营收和订单，与追加调查、审计发现和整改持续时间分开。",
+      "watch": "关注审计委员会后续公告、内控整改验证、监管正式决定及新披露是否影响实际订单。",
+      "sources": [
+        {
+          "label": "英伟达 · 12 月 9 日提交的 10-Q",
+          "kind": "primary",
+          "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001045810/5ee35d28-005e-4c9f-81b8-f84d23cec374.pdf"
+        },
+        {
+          "label": "Axios · 电子申报和调查进展",
+          "kind": "media",
+          "url": "https://www.axios.com/2026/12/09/nvidia-10q-earnings-filing-delayed"
+        }
+      ]
+    },
+    {
+      "id": "samsung-modexus-cooling-buyout-talks",
+      "sourceDate": "2026-12-09",
+      "title": "三星签署收购 Modexus 正式协议，股权价值约 145 亿美元",
+      "fact": "三星电子 12 月 9 日确认，已签约拟收购 Modexus 全部股权，股权价值约 145 亿美元，预计 2027 年年中交割。协议仍需 Modexus 至少三分之二有表决权股份批准及取得监管许可，尚未交割。 三星电子 12 月 9 日韩国常规交易收 182,400 韩元，跌 2.46%。",
+      "direction": "mixed",
+      "sector": "数据中心与电力",
+      "tickers": [
+        {
+          "symbol": "MOD",
+          "name": "Modexus Solutions",
+          "market": "US"
+        },
+        {
+          "symbol": "005930",
+          "name": "三星电子",
+          "market": "OTHER"
+        }
+      ],
+      "why": "交易推进到正式协议，确认三星有意扩大数据中心冷却业务。收购方仍要承担融资、整合和兑现协同的成本；标的股东最终收益受交割进度影响。",
+      "watch": "跟踪正式股东投票、监管许可、交割日期、订单双方重叠和产能整合。",
+      "sources": [
+        {
+          "label": "三星电子 · 正式协议公告",
+          "kind": "primary",
+          "url": "https://news.samsung.com/global/samsung-electronics-to-acquire-modexus-solutions-expanding-ai-data-center-cooling-solutions-for-future-growth"
+        },
+        {
+          "label": "Modexus · 交易 8-K",
+          "kind": "primary",
+          "url": "https://www.sec.gov/Archives/edgar/data/67347/000110465926135799/tm2631533d1_8k.htm"
+        },
+        {
+          "label": "美联社 · 正式协议与行业背景",
+          "kind": "media",
+          "url": "https://apnews.com/article/6f897850e8d41fbd6f91d18fe3371768"
+        },
+        {
+          "label": "Investing.com 韩国 · 12 月 9 日常规收盘",
+          "kind": "media",
+          "url": "https://kr.investing.com/equities/samsung-electronics-co-ltd-historical-data"
+        }
+      ]
+    },
+    {
+      "id": "tongfei-sanhe-liquid-cooling-project-dec9",
+      "sourceDate": "2026-12-09",
+      "title": "同飞股份拟投约 6.5 亿元建设智算液冷温控项目",
+      "fact": "同飞股份 12 月 9 日盘后披露，董事会审议通过与三河经济开发区管委会签订智算液冷温控项目协议的议案，计划总投资约 6.5 亿元，建设液冷车间、研发楼等。披露的是拟建项目，未给出对应新增订单。",
+      "direction": "mixed",
+      "sector": "数据中心与电力",
+      "tickers": [
+        {
+          "symbol": "300990",
+          "name": "同飞股份",
+          "market": "CN"
+        }
+      ],
+      "why": "项目有望增加液冷温控交付能力，但投入先影响现金流，订单和利用率才决定收益。若客户采购延后，产能爬坡也可能拖累毛利。",
+      "watch": "追踪土地、审批及建设进度，等设备交付、客户验收、首批订单和回款可核对再判断。",
+      "sources": [
+        {
+          "label": "巨潮资讯 · 同飞股份公告 2026-103",
+          "kind": "primary",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-12-10/1225715849.PDF"
+        },
+        {
+          "label": "每日经济新闻 · 盘后披露",
+          "kind": "media",
+          "url": "https://www.nbd.com.cn/articles/2026-12-09/4673874.html"
+        }
+      ]
+    },
+    {
+      "id": "google-gemini-agent-multimodel-expansion-dec9",
+      "sourceDate": "2026-12-09",
+      "title": "谷歌扩展企业 Gemini 智能体，管理员可接入第三方模型",
+      "fact": "谷歌 12 月 9 日发布企业 Gemini 智能体扩展，接入 Google Workspace，并表示管理员可以选择将 Anthropic、OpenAI 的模型纳入产品。专用小型智能体等部分能力仍处预览，按地区、订阅和权限分阶段开放。",
+      "direction": "up",
+      "sector": "云与模型",
+      "tickers": [
+        {
+          "symbol": "GOOGL",
+          "name": "Alphabet",
+          "market": "US"
+        }
+      ],
+      "why": "企业工作流分发扩大，谷歌可在接口层吸引用户，也需承担模型采购、推理及合规成本。多模型接入不会自动增加自有模型份额或本期收入。",
+      "watch": "跟踪正式可用范围、企业付费席位、续费、实际工作流使用，以及谷歌云服务利润。",
+      "sources": [
+        {
+          "label": "Google 官方博客 · Gemini 企业智能体",
+          "kind": "primary",
+          "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/"
+        },
+        {
+          "label": "Google Workspace · 功能及开放口径",
+          "kind": "primary",
+          "url": "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace"
+        },
+        {
+          "label": "Axios · 第三方模型接入确认",
+          "kind": "media",
+          "url": "https://www.axios.com/2026/12/09/google-gemini-agent-openai-anthropic"
+        }
+      ]
+    },
+    {
+      "id": "globalfoundries-nist-silicon-photonics-award-dec9",
+      "sourceDate": "2026-12-09",
+      "title": "格芯与美国商务部敲定最高 3 亿美元硅光研发支持",
+      "fact": "美国商务部 CHIPS 研发部门和格芯 12 月 9 日宣布完成协议，研发支持最高 3 亿美元，目标包括增强硅光制造及相关光互连技术。此前的意向已进入正式协议，金额是支持上限，不是签下等额客户订单。",
+      "direction": "up",
+      "sector": "芯片与算力",
+      "tickers": [
+        {
+          "symbol": "GFS",
+          "name": "格芯",
+          "market": "US"
+        }
+      ],
+      "why": "资金可缓解部分研发和制造导入的负担；从工艺验证到客户通过认证仍需要时间。对 AI 互连的影响来自未来可制造性、良率、带宽及能耗的变化。",
+      "watch": "看支持拨付与研发里程碑、试产良率、客户认证及首批付费生产订单。",
+      "sources": [
+        {
+          "label": "美国 NIST · 格芯硅光研发拨款",
+          "kind": "primary",
+          "url": "https://www.nist.gov/news-events/news/2026/12/department-commerce-announces-finalization-chips-rd-award-globalfoundries"
+        },
+        {
+          "label": "格芯 · 硅光研发协议",
+          "kind": "primary",
+          "url": "https://gf.com/news-and-events/news/globalfoundries-and-u-s-department-of-commerce-finalize-300-million-rd-award-to-advance-american-silicon-photonics-leadership/"
+        }
+      ]
+    },
+    {
+      "id": "minimax-code-open-and-harness-results-dec9",
+      "sourceDate": "2026-12-09",
+      "title": "MiniMax 公布编码工具 MiniMax Code，披露同模型内部测试",
+      "fact": "MiniMax 12 月 9 日公开介绍其终端编码工具和开源代码。公司以同一个 M4 模型在 230 项任务做内部对照：MiniMax Code 的原始 Token 用量较 Claude Code 低 57.1%，得分相差约 0.59 个百分点。该口径不是两家底层模型的对比，也不是客户账单。",
+      "direction": "up",
+      "sector": "AI 应用",
+      "tickers": [
+        {
+          "symbol": "00100",
+          "name": "MiniMax",
+          "market": "HK"
+        }
+      ],
+      "why": "工具调度效率可能减少单次任务消耗并改善产品体验，但用量不等于付费成本或任务成功率；缓存计价、任务组合和人工返工影响最终成本。",
+      "watch": "要求第三方在同一模型和任务上复现成功率、耗时和实际费用，同时看付费使用和留存。",
+      "sources": [
+        {
+          "label": "MiniMax · 编码工具源码及技术报告",
+          "kind": "primary",
+          "url": "https://github.com/MiniMax-AI/minimax-code"
+        },
+        {
+          "label": "AREX · 12 月 9 日开源与评测解读",
+          "kind": "media",
+          "url": "https://www.arex-research.com/articles/2cd2debe-008d-4a03-8dfb-6a4fc3fce9ce"
+        },
+        {
+          "label": "新时空 · 港股交易日公司动态",
+          "kind": "media",
+          "url": "https://m.newtimespace.com/zh-hk/research/1468727.html"
+        }
+      ]
+    },
+    {
+      "id": "asml-match-act-ndaabill-netherlands-dec9",
+      "sourceDate": "2026-12-09",
+      "title": "ASML 提出出口法案顾虑，荷兰就 MATCH 条款继续交涉",
+      "fact": "12 月 9 日，ASML 就美国国防授权法案文本纳入的 MATCH 条款表达顾虑，荷兰与美方交涉。相关报道涉及部分仍可向中国销售的深紫外光刻设备；披露是法案进展及公司表态，适用范围仍取决于最终文本和各方执行，不是已新增全面禁售。",
+      "direction": "down",
+      "sector": "政策与市场",
+      "tickers": [
+        {
+          "symbol": "ASML",
+          "name": "ASML ADR",
+          "market": "US"
+        },
+        {
+          "symbol": "00981",
+          "name": "中芯国际",
+          "market": "HK"
+        }
+      ],
+      "why": "若限制最终扩大，ASML 面向中国的可交付设备及维修业务可能受影响，国内晶圆代工厂则可能面临设备获取和交付时点变化。中芯国际是行业敞口观察，报道未指该公司已收到新的限制通知。",
+      "watch": "核对最终法律文本、荷兰许可实施范围、存量维护条款，以及 ASML 对订单和收入的正式指引。",
+      "sources": [
+        {
+          "label": "Euronext Live · ASML 公司回应",
+          "kind": "media",
+          "url": "https://live.euronext.com/en/financial-news/asml-warns-us-bill-could-curb-its-china-sales"
+        },
+        {
+          "label": "美联社 · 荷兰交涉及 MATCH 法案状态",
+          "kind": "media",
+          "url": "https://apnews.com/article/d0054b543e6cc7ce79021e20a7278af8"
+        }
+      ]
+    },
+    {
+      "id": "doushen-vd-gpu-service-contract-dec9",
+      "sourceDate": "2026-12-09",
+      "title": "ST 豆神披露约 3.09 亿元 GPU 算力服务合同，期限五年",
+      "fact": "ST 豆神 12 月 9 日盘后披露，全资孙公司北京豆神智算与客户签署 GPU 算力服务合同，期限 60 个月，含税金额约 3.09 亿元。公告称项目主要资金来源为客户预付款和按季度支付的服务费，并提示履约和回款有不确定性。",
+      "direction": "mixed",
+      "sector": "数据中心与电力",
+      "tickers": [
+        {
+          "symbol": "300010",
+          "name": "ST 豆神",
+          "market": "CN"
+        }
+      ],
+      "why": "合同金额构成跨期服务机会，不代表一次性收入。预付款到账、持续服务、融资和运维成本决定现金能否覆盖设备投入。",
+      "watch": "观察首笔预付款、服务上线、实际回款和客户信用披露；另外核对股票风险警示的原因及撤销条件。",
+      "sources": [
+        {
+          "label": "豆神教育 · 算力服务合同公告（新浪转载）",
+          "kind": "primary",
+          "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12751752&stockid=300010"
+        },
+        {
+          "label": "每日经济新闻 · ST 豆神盘后披露",
+          "kind": "media",
+          "url": "https://www.nbd.com.cn/articles/2026-12-09/4674079.html"
+        }
+      ]
+    }
+  ],
+  "recommendations": [
+    {
+      "horizon": "未来 1–3 个月",
+      "target": "AI 芯片：AVGO、NVDA",
+      "action": "把博通的已实现收入与下季指引拆开；评估英伟达时同时跟踪经营数据与内控整改。",
+      "trigger": "核验下一季 AI 半导体收入、毛利、交付和内控正式进展。",
+      "risk": "大客户集中、估值折现和监管消息可能放大波动。"
+    },
+    {
+      "horizon": "未来 1–3 个月",
+      "target": "液冷与硅光：MOD、300990、GFS",
+      "action": "分别判断并购、扩产和研发资助，按股东批准、建设及工艺验证各自追踪。",
+      "trigger": "等可复核的订单、验收、交割或现金流节点。",
+      "risk": "资本开支、融资及进度偏差可能早于收入出现。"
+    },
+    {
+      "horizon": "下一交易日",
+      "target": "指数与设备：QQQ、ASML",
+      "action": "先看 CPI、收益率和最终出口政策，预期落地前重视仓位与流动性。",
+      "trigger": "只在常规交易的收盘和正式信号同向时重估风险。",
+      "risk": "宏观与立法消息可反复，跳空可能使预设委托难以成交。"
+    }
+  ],
+  "tradePlans": [
+    {
+      "action": "long",
+      "state": "waiting",
+      "ticker": {
+        "symbol": "AVGO",
+        "name": "博通",
+        "market": "US"
+      },
+      "horizon": "未来 1–3 个月",
+      "rationale": "AI 半导体收入已实现同比增长，下一季仍要验证交付和毛利。",
+      "trigger": "等业绩后的首个常规交易区间形成。仅当后续公司维持 AI 收入指引、没有下调利润预期，且常规收盘放量突破该区间上沿时观察分批做多。",
+      "invalidation": "若指引下调，或持有后连续两次常规收盘回到首日区间下沿以下，退出这项计划。",
+      "risk": "财报后跳空、客户集中与 AI 定制芯片产品结构会放大波动。",
+      "sources": [
+        {
+          "label": "博通财报原稿 · PRNewswire 转刊",
+          "kind": "primary",
+          "url": "https://finviz.com/news/431954/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026-financial-results-and-quarterly-dividend"
+        },
+        {
+          "label": "Investing.com · 博通季度与指引数据",
+          "kind": "media",
+          "url": "https://www.investing.com/news/stock-market-news/broadcom-surges-as-ai-chip-growth-drives-strongerthanexpected-outlook-5077469"
+        }
+      ]
+    },
+    {
+      "action": "reduce",
+      "state": "waiting",
+      "ticker": {
+        "symbol": "NVDA",
+        "name": "英伟达",
+        "market": "US"
+      },
+      "horizon": "下一交易日",
+      "rationale": "补交文件降低短期不确定性，但内控和合规问题仍未解决。",
+      "trigger": "仅限已有仓位：若出现新增正式限制或财报更正，且下一常规收盘跌破 12 月 9 日常规区间下沿，再考虑分批减持。",
+      "invalidation": "未出现上述披露，或股价回到事件前区间并获得有效的整改披露，则撤销条件重新评估。",
+      "risk": "股价可因补交后的技术性反弹脱离治理预期，避免仅凭盘后波动作决定。",
+      "sources": [
+        {
+          "label": "英伟达 · 12 月 9 日提交的 10-Q",
+          "kind": "primary",
+          "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001045810/5ee35d28-005e-4c9f-81b8-f84d23cec374.pdf"
+        },
+        {
+          "label": "Axios · 电子申报和调查进展",
+          "kind": "media",
+          "url": "https://www.axios.com/2026/12/09/nvidia-10q-earnings-filing-delayed"
+        }
+      ]
+    },
+    {
+      "action": "add",
+      "state": "waiting",
+      "ticker": {
+        "symbol": "300990",
+        "name": "同飞股份",
+        "market": "CN"
+      },
+      "horizon": "未来 1–3 个月",
+      "rationale": "液冷项目扩充产能的意图明确，仍需融资、客户和现金流配合。",
+      "trigger": "仅限已有仓位：土地和资金安排落实，且公司披露新增可核验的液冷订单或客户验收，有毛利或回款佐证再考虑加仓。",
+      "invalidation": "融资成本明显上升、项目延期或客户延付时取消；已执行部分降回原风险限额。",
+      "risk": "资本开支前置，客户集中和产能利用率可能使项目回报低于预期。",
+      "sources": [
+        {
+          "label": "巨潮资讯 · 同飞股份公告 2026-103",
+          "kind": "primary",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-12-10/1225715849.PDF"
+        }
+      ]
+    },
+    {
+      "action": "long",
+      "state": "waiting",
+      "ticker": {
+        "symbol": "GFS",
+        "name": "格芯",
+        "market": "US"
+      },
+      "horizon": "未来 1–3 个月",
+      "rationale": "正式研发协议提供支持，硅光产业化还需认证和生产订单。",
+      "trigger": "等待披露拨付节点、试产要求和客户认证至少两项，同时与后续光电业务实际订单核对。证据齐全后再观察常规收盘向上脱离公告日区间。",
+      "invalidation": "若资助缩水、客户推迟验证，或股价收盘回落至该区间下沿以下，取消或退出。",
+      "risk": "补助不等同经营收入；试产良率、研发支出与客户定价均不确定。",
+      "sources": [
+        {
+          "label": "美国 NIST · 格芯硅光研发拨款",
+          "kind": "primary",
+          "url": "https://www.nist.gov/news-events/news/2026/12/department-commerce-announces-finalization-chips-rd-award-globalfoundries"
+        },
+        {
+          "label": "格芯 · 硅光研发协议",
+          "kind": "primary",
+          "url": "https://gf.com/news-and-events/news/globalfoundries-and-u-s-department-of-commerce-finalize-300-million-rd-award-to-advance-american-silicon-photonics-leadership/"
+        }
+      ]
+    },
+    {
+      "action": "long",
+      "state": "waiting",
+      "ticker": {
+        "symbol": "00100",
+        "name": "MiniMax",
+        "market": "HK"
+      },
+      "horizon": "未来 1–3 个月",
+      "rationale": "编码工具的内部测试有技术方向可跟踪，还未形成独立商业证据。",
+      "trigger": "等待同模型独立复测在任务完成率接近的同时实际费用下降，并有付费使用增长披露；再看常规收盘能否突破披露交易日区间。",
+      "invalidation": "若第三方结果反向、费用节省依赖特殊折扣，或股价收盘跌回突破区间，取消或退出计划。",
+      "risk": "内部任务集和客户场景可能不同；股价高波动，产品热度与留存不是一回事。",
+      "sources": [
+        {
+          "label": "MiniMax · 编码工具源码及技术报告",
+          "kind": "primary",
+          "url": "https://github.com/MiniMax-AI/minimax-code"
+        },
+        {
+          "label": "AREX · 12 月 9 日开源与评测解读",
+          "kind": "media",
+          "url": "https://www.arex-research.com/articles/2cd2debe-008d-4a03-8dfb-6a4fc3fce9ce"
+        }
+      ]
+    },
+    {
+      "action": "short",
+      "state": "waiting",
+      "ticker": {
+        "symbol": "ASML",
+        "name": "ASML ADR",
+        "market": "US"
+      },
+      "horizon": "未来 1–3 个月",
+      "rationale": "如最终法案扩大限制，设备与服务交付会有新增政策风险。",
+      "trigger": "仅在最终措施落地且公司披露订单或收入受到可量化影响时，再观察是否放量常规收盘跌破该公告日区间下沿，并确认可借券、费率和限额。",
+      "invalidation": "执行范围缩小、公司调高指引、收盘回到公告日区间上沿或借券被召回，撤销或退出。",
+      "risk": "有逼空、借券费上升和召回风险；政策反转及跳空可能放大损失。",
+      "sources": [
+        {
+          "label": "Euronext Live · ASML 公司回应",
+          "kind": "media",
+          "url": "https://live.euronext.com/en/financial-news/asml-warns-us-bill-could-curb-its-china-sales"
+        },
+        {
+          "label": "美联社 · 荷兰交涉及 MATCH 法案状态",
+          "kind": "media",
+          "url": "https://apnews.com/article/d0054b543e6cc7ce79021e20a7278af8"
+        }
+      ]
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-12-10",
+      "title": "美国 11 月 CPI（北京时间 21:30）",
+      "focus": "看核心 CPI 的月率和与市场预期的差，再判断实际利率反应。",
+      "source": {
+        "label": "美国劳工统计局 · 发布时间",
+        "kind": "primary",
+        "url": "https://www.bls.gov/schedule/2026/12_sched.htm"
+      }
+    },
+    {
+      "date": "2026-12-13",
+      "title": "IEDM 国际电子器件会议开幕（北京时间；旧金山当地 12 日）",
+      "focus": "关注先进封装、存储与存算一体的可比测试。会议论文或原型先按研发进展理解。",
+      "source": {
+        "label": "IEEE IEDM · 官方日程",
+        "kind": "primary",
+        "url": "https://ieee-iedm.org/program/schedule-at-a-glance/"
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "title": "甲骨文财报会（北京时间 06:00）",
+      "focus": "关注云基础设施订单转收入、数据中心支出以及自由现金流。",
+      "source": {
+        "label": "Oracle 投资者关系 · 披露安排",
+        "kind": "primary",
+        "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Sets-the-Date-for-its-Second-Quarter-Fiscal-Year-2027-Earnings-Announcement/default.aspx"
+      }
+    },
+    {
+      "date": "2026-12-18",
+      "title": "美光财报会（北京时间 06:30）",
+      "focus": "分别看 HBM、DRAM、NAND 的定价、出货和毛利，避免把不同内存价格当作一个行情。",
+      "source": {
+        "label": "美光投资者关系 · 活动日历",
+        "kind": "primary",
+        "url": "https://investors.micron.com/events-and-presentations"
+      }
+    }
+  ],
+  "marketSnapshot": {
+    "asOf": "2026-12-09T23:00:00.000Z",
+    "indices": [
+      {
+        "symbol": "SPX",
+        "market": "US",
+        "tradeDate": "2026-12-09",
+        "close": 7258.07,
+        "changePct": 0.01,
+        "source": {
+          "label": "Yahoo Finance · 常规收盘",
+          "url": "https://finance.yahoo.com/quote/%5EGSPC/history/"
+        },
+        "name": "标普 500"
+      },
+      {
+        "symbol": "IXIC",
+        "market": "US",
+        "tradeDate": "2026-12-09",
+        "close": 24063.38,
+        "changePct": 0.16,
+        "source": {
+          "label": "Yahoo Finance · 常规收盘",
+          "url": "https://finance.yahoo.com/quote/%5EIXIC/history/"
+        },
+        "name": "纳斯达克综合"
+      },
+      {
+        "symbol": "DJI",
+        "market": "US",
+        "tradeDate": "2026-12-09",
+        "close": 50735.17,
+        "changePct": -0.01,
+        "source": {
+          "label": "Yahoo Finance · 常规收盘",
+          "url": "https://finance.yahoo.com/quote/%5EDJI/history/"
+        },
+        "name": "道琼斯工业"
+      },
+      {
+        "symbol": "SOX",
+        "market": "US",
+        "tradeDate": "2026-12-09",
+        "close": 9228.14,
+        "changePct": 3.29,
+        "source": {
+          "label": "Yahoo Finance · 常规收盘",
+          "url": "https://finance.yahoo.com/quote/%5ESOX/history/"
+        },
+        "name": "费城半导体"
+      },
+      {
+        "symbol": "000001",
+        "market": "CN",
+        "tradeDate": "2026-12-09",
+        "close": 3635.07,
+        "changePct": -0.12,
+        "source": {
+          "label": "东方财富 · 指数收盘行情",
+          "url": "https://quote.eastmoney.com/zssh000001.html"
+        },
+        "name": "上证指数"
+      },
+      {
+        "symbol": "399001",
+        "market": "CN",
+        "tradeDate": "2026-12-09",
+        "close": 10667.45,
+        "changePct": -0.94,
+        "source": {
+          "label": "东方财富 · 指数收盘行情",
+          "url": "https://quote.eastmoney.com/zssz399001.html"
+        },
+        "name": "深证成指"
+      },
+      {
+        "symbol": "399006",
+        "market": "CN",
+        "tradeDate": "2026-12-09",
+        "close": 2304.29,
+        "changePct": -1.35,
+        "source": {
+          "label": "东方财富 · 指数收盘行情",
+          "url": "https://quote.eastmoney.com/zssz399006.html"
+        },
+        "name": "创业板指"
+      },
+      {
+        "symbol": "HSI",
+        "market": "HK",
+        "tradeDate": "2026-12-09",
+        "close": 22443.29,
+        "changePct": -0.49,
+        "source": {
+          "label": "恒生指数公司 · 交易日收盘",
+          "url": "https://www.hsi.com.hk/zh-cn/indexes/all-indexes/index-details/?seriesCode=hsi"
+        },
+        "name": "恒生指数"
+      },
+      {
+        "symbol": "HSTECH",
+        "market": "HK",
+        "tradeDate": "2026-12-09",
+        "close": 3523.02,
+        "changePct": -0.73,
+        "source": {
+          "label": "恒生指数公司 · 交易日收盘",
+          "url": "https://www.hsi.com.hk/zh-cn/indexes/all-indexes/index-details/?seriesCode=hstech"
+        },
+        "name": "恒生科技"
+      }
+    ],
+    "stocks": [
+      {
+        "symbol": "AVGO",
+        "market": "US",
+        "tradeDate": "2026-12-09",
+        "close": 316.37,
+        "changePct": 1.39,
+        "source": {
+          "label": "Yahoo Finance · 常规收盘",
+          "url": "https://finance.yahoo.com/quote/AVGO/history/"
+        },
+        "currency": "USD"
+      },
+      {
+        "symbol": "QQQ",
+        "market": "US",
+        "tradeDate": "2026-12-09",
+        "close": 653.69,
+        "changePct": 0.61,
+        "source": {
+          "label": "Yahoo Finance · 常规收盘",
+          "url": "https://finance.yahoo.com/quote/QQQ/history/"
+        },
+        "currency": "USD"
+      },
+      {
+        "symbol": "NVDA",
+        "market": "US",
+        "tradeDate": "2026-12-09",
+        "close": 132.82,
+        "changePct": 2.28,
+        "source": {
+          "label": "Yahoo Finance · 常规收盘",
+          "url": "https://finance.yahoo.com/quote/NVDA/history/"
+        },
+        "currency": "USD"
+      },
+      {
+        "symbol": "MOD",
+        "market": "US",
+        "tradeDate": "2026-12-09",
+        "close": 251,
+        "changePct": 22.7,
+        "source": {
+          "label": "Yahoo Finance · 常规收盘",
+          "url": "https://finance.yahoo.com/quote/MOD/history/"
+        },
+        "currency": "USD"
+      },
+      {
+        "symbol": "300990",
+        "market": "CN",
+        "tradeDate": "2026-12-09",
+        "close": 73.08,
+        "changePct": -1.88,
+        "source": {
+          "label": "东方财富 · 个股收盘行情",
+          "url": "https://quote.eastmoney.com/sz300990.html"
+        },
+        "currency": "CNY"
+      },
+      {
+        "symbol": "GOOGL",
+        "market": "US",
+        "tradeDate": "2026-12-09",
+        "close": 282.54,
+        "changePct": -0.71,
+        "source": {
+          "label": "Yahoo Finance · 常规收盘",
+          "url": "https://finance.yahoo.com/quote/GOOGL/history/"
+        },
+        "currency": "USD"
+      },
+      {
+        "symbol": "GFS",
+        "market": "US",
+        "tradeDate": "2026-12-09",
+        "close": 38.64,
+        "changePct": 3.62,
+        "source": {
+          "label": "Yahoo Finance · 常规收盘",
+          "url": "https://finance.yahoo.com/quote/GFS/history/"
+        },
+        "currency": "USD"
+      },
+      {
+        "symbol": "00100",
+        "market": "HK",
+        "tradeDate": "2026-12-09",
+        "close": 177,
+        "changePct": 4.12,
+        "source": {
+          "label": "东方财富 · 个股收盘行情",
+          "url": "https://quote.eastmoney.com/hk00100.html"
+        },
+        "currency": "HKD"
+      },
+      {
+        "symbol": "ASML",
+        "market": "US",
+        "tradeDate": "2026-12-09",
+        "close": 1309.24,
+        "changePct": -1.53,
+        "source": {
+          "label": "Yahoo Finance · 常规收盘",
+          "url": "https://finance.yahoo.com/quote/ASML/history/"
+        },
+        "currency": "USD"
+      },
+      {
+        "symbol": "00981",
+        "market": "HK",
+        "tradeDate": "2026-12-09",
+        "close": 52,
+        "changePct": 0.19,
+        "source": {
+          "label": "东方财富 · 个股收盘行情",
+          "url": "https://quote.eastmoney.com/hk00981.html"
+        },
+        "currency": "HKD"
+      },
+      {
+        "symbol": "300010",
+        "market": "CN",
+        "tradeDate": "2026-12-09",
+        "close": 3.4,
+        "changePct": -4.49,
+        "source": {
+          "label": "东方财富 · 个股收盘行情",
+          "url": "https://quote.eastmoney.com/sz300010.html"
+        },
+        "currency": "CNY"
+      }
+    ]
+  }
+}
