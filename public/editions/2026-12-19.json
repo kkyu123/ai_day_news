@@ -1,10 +1,88 @@
 {
   "date": "2026-12-19",
-  "asOf": "2026-12-19T08:00:00.000Z",
-  "headline": "美光营收创新高并公布 HBM 封装计划；证监会通报天普股份控制权变更案",
-  "summary": "美光第一财季收入 636.13 亿美元，同日公布在纽约州投资先进封装的计划；SK 海力士和铠侠分别披露 HBM 仿真与企业级 SSD 制造进展。国内方面，证监会就天普股份控制权变更案拟对相关主体合计罚没约 3.9 亿元，德科立和东阳光分别披露光连接拟融资、液冷拟签关联交易。美国 BIS 更新实体清单，订单暴露仍需公司验证。",
-  "note": "北京时间 12 月 19 日 16:00 截稿，周六三地休市，行情采用 12 月 18 日常规交易收盘；晶存科技首日涨幅以发售价为基准。新闻优先近 24 小时，必要时回看 72 小时，不用盘前盘后代替收盘或倒推价格原因。",
+  "asOf": "2026-12-19T08:21:00.000Z",
+  "headline": "Anthropic 周涨 27.48%、即将入指；谷歌发布 Gemini Helium，美光营收创新高",
+  "summary": "Anthropic 在纳斯达克 100 调样生效前一交易日收涨 12.78%，本周累涨 27.48%；谷歌发布面向高频任务的 Gemini Helium。存储方面，美光季度收入创纪录并公布 HBM 封装投资计划。A 股另有天普股份控制权变更案、德科立光连接融资预案与东阳光液冷合同拟签，港股新增存储标的晶存科技。",
+  "note": "北京时间 12 月 19 日 16:21 补订。周六三地休市，行情仍用 12 月 18 日常规收盘；晶存科技首日涨幅以发售价为基准。指数调仓与股价相关，但不将当日波动单独归因于某条新闻。",
   "news": [
+    {
+      "id": "anthropic-ant-rally-nasdaq100-rebalance-dec18",
+      "sourceDate": "2026-12-18",
+      "title": "Claude 开发商 Anthropic 周五收涨 12.78%，本周累涨 27.48%",
+      "fact": "Anthropic（ANT）12 月 18 日常规收盘 155.07 美元，较上一交易日涨 12.78%，较 12 月 11 日收盘涨 27.48%；当天成交量约为前一交易日的 4.2 倍。纳斯达克已公告将于 12 月 21 日美股开盘前把 Anthropic 纳入纳斯达克 100 指数，12 月 18 日是生效前最后一个交易日。",
+      "direction": "mixed",
+      "sector": "政策与市场",
+      "tickers": [
+        {
+          "symbol": "ANT",
+          "name": "Anthropic",
+          "market": "US"
+        }
+      ],
+      "why": "指数纳入会改变跟踪基金的配置需求，生效前的预期交易可能放大涨幅和尾盘成交，但公开收盘量无法识别具体买盘构成。被动调仓完成之后，估值更需要 Claude 的付费用量、续费及推理成本支撑。",
+      "watch": "区分 12 月 21 日调样生效前后的成交与相对强弱；随后看 Claude 商业客户、付费使用与现金流披露，避免用指数纳入推算营收。",
+      "sources": [
+        {
+          "label": "纳斯达克 · ANT 纳入纳斯达克 100 公告",
+          "kind": "primary",
+          "url": "https://ir.nasdaq.com/node/111401/pdf"
+        },
+        {
+          "label": "Stock Analysis · ANT 历史行情（S&P Global 数据）",
+          "kind": "media",
+          "url": "https://stockanalysis.com/stocks/ant/history/"
+        },
+        {
+          "label": "Longbridge · ANT 周度行情回顾",
+          "kind": "media",
+          "url": "https://longbridge.com/news/309255980"
+        },
+        {
+          "label": "The Motley Fool · 入指前的调仓背景",
+          "kind": "media",
+          "url": "https://www.fool.com/investing/2026/12/18/why-anthropic-stock-is-up-again/"
+        }
+      ]
+    },
+    {
+      "id": "alphabet-gemini-helium-ga-dec18",
+      "sourceDate": "2026-12-18",
+      "title": "谷歌发布面向高频任务的 Gemini Helium，开放开发者接入",
+      "fact": "谷歌 12 月 18 日推出 Gemini Helium，开放 Gemini API 等入口；Google Cloud 发布记录确认在相应开发平台正式可用，具体覆盖受账号与地区条件影响。谷歌披露每百万输入、输出 Token 的定价分别为 1.50、7.50 美元，输出 Token 比 Gemini Hydrogen 少逾 40% 只适用于官方所列测试口径。Alphabet A 股同日常规收 282.49 美元，涨 0.92%，按上周五收盘计本周涨 5.07%。",
+      "direction": "up",
+      "sector": "云与模型",
+      "tickers": [
+        {
+          "symbol": "GOOGL",
+          "name": "Alphabet A",
+          "market": "US"
+        }
+      ],
+      "why": "高频工作流若在同等质量下降低单位调用成本，会帮助谷歌争取更大的 API 用量。官方 Token 测试不同于客户的实际总成本，股价变化也不等同产品贡献。",
+      "watch": "跟踪正式开放范围、实测任务完成率和每任务费用，结合 Google Cloud 付费用量及利润率检验商业效果。",
+      "sources": [
+        {
+          "label": "谷歌官方博客 · Gemini Helium 发布说明",
+          "kind": "primary",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+        },
+        {
+          "label": "Google Cloud · Gemini Helium 正式可用记录",
+          "kind": "primary",
+          "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes"
+        },
+        {
+          "label": "Google Cloud · Gemini Helium 模型规格",
+          "kind": "primary",
+          "url": "https://docs.cloud.google.com/gemini/platform/models/gemini/helium"
+        },
+        {
+          "label": "Yahoo Finance · GOOGL 历史收盘",
+          "kind": "media",
+          "url": "https://finance.yahoo.com/quote/GOOGL/history/"
+        }
+      ]
+    },
     {
       "id": "micron-fy27q1-earnings-marcy-hbm-dec17",
       "sourceDate": "2026-12-17",
@@ -142,40 +220,6 @@
       ]
     },
     {
-      "id": "kioxia-toshiba-philippines-ssd-transfer-dec18",
-      "sourceDate": "2026-12-18",
-      "title": "铠侠签约收购东芝菲律宾 SSD 制造业务，目标 2027 年 11 月交割",
-      "fact": "铠侠 12 月 18 日披露，已签署协议收购一家新设公司的全部股权，该公司将承接东芝菲律宾的 SSD 制造业务。铠侠此前已委托该业务组装数据中心和企业级 SSD。交易预计 2027 年 11 月完成，仍待必要程序。铠侠东京市场 12 月 18 日收 9,623 日元，跌 0.69%。",
-      "direction": "up",
-      "sector": "芯片与算力",
-      "tickers": [
-        {
-          "symbol": "285A",
-          "name": "铠侠控股",
-          "market": "OTHER"
-        }
-      ],
-      "why": "将既有外包组装能力转入集团可增强制造排程和交付控制；并购不等于当期扩产或新增终端订单，后续成本节省还需验证。",
-      "watch": "跟踪前置审批、产线转移、客户认证、组装良率以及企业级 SSD 出货。",
-      "sources": [
-        {
-          "label": "铠侠 · 收购东芝菲律宾 SSD 制造业务公告",
-          "kind": "primary",
-          "url": "https://www.kioxia.com/en-jp/about/news/2026/20261218-1.html"
-        },
-        {
-          "label": "东芝 · 菲律宾 SSD 制造业务转让公告",
-          "kind": "primary",
-          "url": "https://www.global.toshiba/jp/news/corporate/2026/12/news-20261218-01.html"
-        },
-        {
-          "label": "みんかぶ · 东京市场 285A 常规收盘",
-          "kind": "media",
-          "url": "https://minkabu.jp/stock/285A/daily_bar"
-        }
-      ]
-    },
-    {
       "id": "sk-hynix-iedm-hbm-stco-simulation-dec17",
       "sourceDate": "2026-12-17",
       "title": "SK 海力士披露 HBM 协同仿真：部分负载下每焦耳吞吐为基准的 2.3 倍",
@@ -290,50 +334,21 @@
           "url": "https://blogs.microsoft.com/blog/2026/04/27/the-next-phase-of-the-microsoft-openai-partnership/"
         }
       ]
-    },
-    {
-      "id": "digi-power-x-five-year-ai-compute-dec18",
-      "sourceDate": "2026-12-18",
-      "title": "Digi Power X 签五年 AI 算力服务合同，总额约 1.716 亿美元",
-      "fact": "Digi Power X 12 月 18 日宣布签订五年 AI 算力服务合同，公告口径总额约 1.716 亿美元，计划部署约 1.6 兆瓦 IT 负载，目标于 2027 年 6 月启动服务。公司称有客户预付安排，剩余资本投入仍有自身资源或追加融资需要。",
-      "direction": "up",
-      "sector": "数据中心与电力",
-      "tickers": [
-        {
-          "symbol": "DGXX",
-          "name": "Digi Power X",
-          "market": "US"
-        }
-      ],
-      "why": "已签合同提供需求能见度，收入随多年服务分期确认。设备交付、融资和机房上线前的资金占用可能拖累现金流。",
-      "watch": "核对预付款实际到账、剩余资金来源、机房验收和首期运营回款。",
-      "sources": [
-        {
-          "label": "Digi Power X 公司新闻稿（ACCESS Newswire 转刊）",
-          "kind": "primary",
-          "url": "https://webdisclosure.com/press-release/digi-power-x-inc-nasdaq-dgxx-digi-power-x-announces-1716-million-five-year-ai-compute-contract-with-a-leading-ai-compute-platform-6VnyAsz4fnH"
-        },
-        {
-          "label": "Stock Titan · 合同金额与启动目标",
-          "kind": "media",
-          "url": "https://www.stocktitan.net/news/DGXX/digi-power-x-announces-171-6-million-five-year-ai-compute-contract-69gxju0c2sa2.html"
-        }
-      ]
     }
   ],
   "recommendations": [
     {
-      "horizon": "未来 1–3 个月",
-      "target": "存储与封装：MU、WOLF、06800",
-      "action": "把美光的已实现收入、远期封装投入和晶存的新股溢价分开观察。",
-      "trigger": "核验下一季毛利和现金流、试线进度，以及新股成交深度和库存周转。",
-      "risk": "周期报价、资金支出和上市初期滑点都可能改变预期。"
+      "horizon": "下一交易日",
+      "target": "模型与云平台：ANT、GOOGL",
+      "action": "区分指数调仓和产品商业化。ANT 看调样后的成交能否维持；GOOGL 看正式开放能否形成付费用量。",
+      "trigger": "观察 12 月 21 日调样生效后的常规收盘，以及后续经营披露、云服务用量和毛利。",
+      "risk": "指数预期退潮、API 降价与推理支出都可能削弱股价或利润表现。"
     },
     {
       "horizon": "未来 1–3 个月",
-      "target": "光连接、液冷与机房：688205、600673、DGXX",
-      "action": "把发行预案、拟签关联交易和已签服务合同按各自阶段估值。",
-      "trigger": "关注正式审批、资金落实、客户验证、安装验收和实际回款。",
+      "target": "光连接、液冷和新股：688205、600673、06800",
+      "action": "融资预案、拟签关联交易和新股首日成交按实际阶段分开分析。",
+      "trigger": "关注正式审批、资金落实、设备验收、客户回款和新股上市后流动性。",
       "risk": "未成交、延期、客户集中或追加融资可能使现金流低于计划。"
     },
     {
@@ -345,6 +360,58 @@
     }
   ],
   "tradePlans": [
+    {
+      "action": "long",
+      "state": "waiting",
+      "ticker": {
+        "symbol": "ANT",
+        "name": "Anthropic",
+        "market": "US"
+      },
+      "horizon": "未来 1–3 个月",
+      "rationale": "指数纳入改变资金配置，长期仍需 Claude 的商业增长和成本数据验证。",
+      "trigger": "等待指数生效后的至少三个常规收盘，观察成交恢复常态；只有后续披露验证付费需求与现金流好于预期、且常规收盘放量突破调仓后的整理上沿，才观察做多。",
+      "invalidation": "若股价放量跌破调仓后区间下沿，或企业需求、现金流显著低于披露指引，取消或退出。",
+      "risk": "指数资金退潮、估值过高和大幅跳空可放大损失；把指数调整与持续经营分开。",
+      "sources": [
+        {
+          "label": "纳斯达克 · ANT 纳入纳斯达克 100 公告",
+          "kind": "primary",
+          "url": "https://ir.nasdaq.com/node/111401/pdf"
+        },
+        {
+          "label": "Stock Analysis · ANT 历史行情（S&P Global 数据）",
+          "kind": "media",
+          "url": "https://stockanalysis.com/stocks/ant/history/"
+        }
+      ]
+    },
+    {
+      "action": "long",
+      "state": "waiting",
+      "ticker": {
+        "symbol": "GOOGL",
+        "name": "Alphabet A",
+        "market": "US"
+      },
+      "horizon": "未来 1–3 个月",
+      "rationale": "正式开放高频模型扩大商用入口，需核对用量增长能否覆盖价格与推理投入。",
+      "trigger": "下一次公司财报或可核验业务披露确认 Google Cloud 付费 AI 用量增加且利润率未明显走弱，再观察常规收盘放量突破财报后区间上沿。",
+      "invalidation": "若价格下行却没有用量补偿、利润率明显走弱，或收盘回到突破区间下沿以下，取消或退出。",
+      "risk": "行业降价、推理支出和其他业务的波动可能抵消单个产品贡献。",
+      "sources": [
+        {
+          "label": "谷歌官方博客 · Gemini Helium 发布说明",
+          "kind": "primary",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+        },
+        {
+          "label": "Google Cloud · Gemini Helium 正式可用记录",
+          "kind": "primary",
+          "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes"
+        }
+      ]
+    },
     {
       "action": "add",
       "state": "waiting",
@@ -479,27 +546,6 @@
           "url": "https://finance.eastmoney.com/a/202612183959402287.html"
         }
       ]
-    },
-    {
-      "action": "long",
-      "state": "waiting",
-      "ticker": {
-        "symbol": "DGXX",
-        "name": "Digi Power X",
-        "market": "US"
-      },
-      "horizon": "未来 1–3 个月",
-      "rationale": "五年服务合同给出名义收入能见度，尚未开始提供服务。",
-      "trigger": "等待公司证明客户预付款已到账，且剩余设备及机房资金落实；再观察常规收盘能否放量突破公告后的整理区间。",
-      "invalidation": "客户延付、融资成本显著恶化、进度延期或收盘跌回整理区间下沿以下，取消或退出。",
-      "risk": "客户集中、建设顺延和潜在股权融资会放大风险，盈利还取决于成本和实际履约。",
-      "sources": [
-        {
-          "label": "Digi Power X 公司新闻稿（ACCESS Newswire 转刊）",
-          "kind": "primary",
-          "url": "https://webdisclosure.com/press-release/digi-power-x-inc-nasdaq-dgxx-digi-power-x-announces-1716-million-five-year-ai-compute-contract-with-a-leading-ai-compute-platform-6VnyAsz4fnH"
-        }
-      ]
     }
   ],
   "calendar": [
@@ -545,7 +591,7 @@
     }
   ],
   "marketSnapshot": {
-    "asOf": "2026-12-19T08:00:00.000Z",
+    "asOf": "2026-12-19T08:21:00.000Z",
     "indices": [
       {
         "symbol": "SPX",
@@ -658,6 +704,30 @@
     ],
     "stocks": [
       {
+        "symbol": "ANT",
+        "market": "US",
+        "tradeDate": "2026-12-18",
+        "close": 155.07,
+        "changePct": 12.78,
+        "source": {
+          "label": "Yahoo Finance · 常规收盘",
+          "url": "https://finance.yahoo.com/quote/ANT/history/"
+        },
+        "currency": "USD"
+      },
+      {
+        "symbol": "GOOGL",
+        "market": "US",
+        "tradeDate": "2026-12-18",
+        "close": 282.49,
+        "changePct": 0.92,
+        "source": {
+          "label": "Yahoo Finance · 常规收盘",
+          "url": "https://finance.yahoo.com/quote/GOOGL/history/"
+        },
+        "currency": "USD"
+      },
+      {
         "symbol": "MU",
         "market": "US",
         "tradeDate": "2026-12-18",
@@ -750,18 +820,6 @@
         "source": {
           "label": "Yahoo Finance · 常规收盘",
           "url": "https://finance.yahoo.com/quote/MSFT/history/"
-        },
-        "currency": "USD"
-      },
-      {
-        "symbol": "DGXX",
-        "market": "US",
-        "tradeDate": "2026-12-18",
-        "close": 2.3,
-        "changePct": 12.75,
-        "source": {
-          "label": "Yahoo Finance · 常规收盘",
-          "url": "https://finance.yahoo.com/quote/DGXX/history/"
         },
         "currency": "USD"
       }
