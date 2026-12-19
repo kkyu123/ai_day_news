@@ -1,0 +1,770 @@
+{
+  "date": "2026-12-19",
+  "asOf": "2026-12-19T08:00:00.000Z",
+  "headline": "美光营收创新高并公布 HBM 封装计划；证监会通报天普股份控制权变更案",
+  "summary": "美光第一财季收入 636.13 亿美元，同日公布在纽约州投资先进封装的计划；SK 海力士和铠侠分别披露 HBM 仿真与企业级 SSD 制造进展。国内方面，证监会就天普股份控制权变更案拟对相关主体合计罚没约 3.9 亿元，德科立和东阳光分别披露光连接拟融资、液冷拟签关联交易。美国 BIS 更新实体清单，订单暴露仍需公司验证。",
+  "note": "北京时间 12 月 19 日 16:00 截稿，周六三地休市，行情采用 12 月 18 日常规交易收盘；晶存科技首日涨幅以发售价为基准。新闻优先近 24 小时，必要时回看 72 小时，不用盘前盘后代替收盘或倒推价格原因。",
+  "news": [
+    {
+      "id": "micron-fy27q1-earnings-marcy-hbm-dec17",
+      "sourceDate": "2026-12-17",
+      "title": "美光季度收入创纪录，同日公布 250 亿美元 HBM 封装计划",
+      "fact": "美光披露 FY2027 第一财季收入 636.13 亿美元，高于上一季度的 542.29 亿美元；下一财季收入指引为 680 亿美元、上下浮动 15 亿美元。同日公布纽约州 Marcy 先进封装投资计划约 250 亿美元，目标 2031 年支持 HBM 生产，并拟先利用 Wolfspeed 设施于 2028 年开展小批量试线。",
+      "direction": "mixed",
+      "sector": "芯片与算力",
+      "tickers": [
+        {
+          "symbol": "MU",
+          "name": "美光科技",
+          "market": "US"
+        },
+        {
+          "symbol": "WOLF",
+          "name": "Wolfspeed",
+          "market": "US"
+        }
+      ],
+      "why": "已实现收入、下季指引和多年资本开支分别对应当前需求、短期预期和长期供给。封装项目若取得所需进展，有望增加供应，但前期支出会占用现金，现阶段还没有新增量产。Wolfspeed 的直接关系是配套设施合作。",
+      "watch": "跟踪下一季实际收入、存储毛利和自由现金流，以及试线设备到位、良率与正式投产进度。",
+      "sources": [
+        {
+          "label": "美光投资者关系 · FY2027 第一财季财报",
+          "kind": "primary",
+          "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/default.aspx"
+        },
+        {
+          "label": "美光 · Marcy HBM 先进封装公告",
+          "kind": "primary",
+          "url": "https://investors.micron.com/news/press-release/2026/Micron-to-Invest-25-Billion-in-Marcy-New-York-for-its-First-U-S--Advanced-Packaging-Site-for-High-Bandwidth-Memory/default.aspx"
+        },
+        {
+          "label": "Wolfspeed 投资者关系 · 双方合作公告",
+          "kind": "primary",
+          "url": "https://investor.wolfspeed.com/news/news-details/2026/Micron-and-Wolfspeed-Announce-600-Million-Strategic-Collaboration/default.aspx"
+        },
+        {
+          "label": "Axios · 美光财报与指引解读",
+          "kind": "media",
+          "url": "https://www.axios.com/2026/12/18/micron-ai-stocks-buyback"
+        }
+      ]
+    },
+    {
+      "id": "csrc-tianpu-zhonghao-penalty-notice-dec18",
+      "sourceDate": "2026-12-18",
+      "title": "中昊芯英、天普股份等案件进展：证监会拟合计罚没约 3.9 亿元",
+      "fact": "中国证监会 12 月 18 日通报天普股份控制权变更案，披露收购人中昊芯英等相关主体涉嫌财务造假、重大事项披露遗漏及内幕交易，拟对相关违法主体合计罚没约 3.9 亿元并责令改正。天普股份晚间披露收到行政处罚事先告知书。合计金额不是对天普股份单独的罚款，处罚尚非最终决定。",
+      "direction": "down",
+      "sector": "政策与市场",
+      "tickers": [
+        {
+          "symbol": "605255",
+          "name": "天普股份",
+          "market": "CN"
+        }
+      ],
+      "why": "拟处罚和后续整改会影响市场对控股权交易、资产安排与治理的预期。未披露可验证的芯片收入和完成手续前，不把收购题材计入上市公司经营业绩。",
+      "watch": "看正式处罚、整改与表决权安排、交易所最新公告及公司后续对业务的可核对说明。",
+      "sources": [
+        {
+          "label": "证监会 · 中昊芯英与天普股份案件通报",
+          "kind": "primary",
+          "url": "https://www.csrc.gov.cn/csrc/c100028/c7678394/content.shtml"
+        },
+        {
+          "label": "巨潮资讯 · 天普股份收到行政处罚事先告知书",
+          "kind": "primary",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-12-19/1225735277.PDF"
+        }
+      ]
+    },
+    {
+      "id": "bis-entity-list-47-additions-dec18",
+      "sourceDate": "2026-12-18",
+      "title": "美国 BIS 更新实体清单，新增 47 个实体、修改 3 个既有条目",
+      "fact": "美国商务部工业与安全局的正式规则新增 47 个实体，并修改 3 个既有条目，自 12 月 18 日生效。规则涉及多地先进计算相关供应链，适用对象和许可证条件以正式文本为准；英伟达是相关设备供应链观察标的，并非本次公告里的被列主体。",
+      "direction": "down",
+      "sector": "政策与市场",
+      "tickers": [
+        {
+          "symbol": "NVDA",
+          "name": "英伟达",
+          "market": "US"
+        }
+      ],
+      "why": "部分供应链交付可能增加许可证与客户核验时间，进而影响订单兑现。新增名单不等于所有 AI 芯片均新增限制，也不直接给出英伟达收入影响。",
+      "watch": "跟踪公司披露的受影响订单、区域营收和具体许可实施变化，再判断影响幅度。",
+      "sources": [
+        {
+          "label": "美国联邦公报 · BIS 实体清单更新正式规则",
+          "kind": "primary",
+          "url": "https://public-inspection.federalregister.gov/2026-26009.pdf"
+        },
+        {
+          "label": "Axios · 12 月 18 日规则与行业背景",
+          "kind": "media",
+          "url": "https://www.axios.com/2026/12/18/commerce-department-entity-list-nvidia-howard-lutnick"
+        }
+      ]
+    },
+    {
+      "id": "rayson-hk-ipo-memory-first-close-dec18",
+      "sourceDate": "2026-12-18",
+      "title": "晶存科技在香港挂牌，首日收 313 港元",
+      "fact": "存储产品供应商晶存科技 12 月 18 日在港交所挂牌，最终发售价 218 港元，首日常规收盘 313 港元，较发售价上涨 43.58%。首日涨幅以发售价计算。公司经营存储产品，上市并不意味着取得 HBM 量产能力。",
+      "direction": "mixed",
+      "sector": "芯片与算力",
+      "tickers": [
+        {
+          "symbol": "06800",
+          "name": "晶存科技",
+          "market": "HK"
+        }
+      ],
+      "why": "香港市场新增可观察的存储产品标的。首日成交反映新股供需，后续业绩则要看下游订单和毛利；其产品结构与 HBM 制造应分别评价。",
+      "watch": "观察上市后成交深度、存储产品构成、产业客户、毛利和库存周转。",
+      "sources": [
+        {
+          "label": "披露易 · 晶存科技全球发售定价及配发结果",
+          "kind": "primary",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1217/2026121701554_c.pdf"
+        },
+        {
+          "label": "披露易 · 晶存科技招股章程",
+          "kind": "primary",
+          "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/1210/2026121000034_c.pdf"
+        },
+        {
+          "label": "经济通 · 晶存科技上市首日成交",
+          "kind": "media",
+          "url": "https://etnet.com.hk/www/sc/stocks/ci_ipo_detail.php?code=06800&type=listing"
+        }
+      ]
+    },
+    {
+      "id": "kioxia-toshiba-philippines-ssd-transfer-dec18",
+      "sourceDate": "2026-12-18",
+      "title": "铠侠签约收购东芝菲律宾 SSD 制造业务，目标 2027 年 11 月交割",
+      "fact": "铠侠 12 月 18 日披露，已签署协议收购一家新设公司的全部股权，该公司将承接东芝菲律宾的 SSD 制造业务。铠侠此前已委托该业务组装数据中心和企业级 SSD。交易预计 2027 年 11 月完成，仍待必要程序。铠侠东京市场 12 月 18 日收 9,623 日元，跌 0.69%。",
+      "direction": "up",
+      "sector": "芯片与算力",
+      "tickers": [
+        {
+          "symbol": "285A",
+          "name": "铠侠控股",
+          "market": "OTHER"
+        }
+      ],
+      "why": "将既有外包组装能力转入集团可增强制造排程和交付控制；并购不等于当期扩产或新增终端订单，后续成本节省还需验证。",
+      "watch": "跟踪前置审批、产线转移、客户认证、组装良率以及企业级 SSD 出货。",
+      "sources": [
+        {
+          "label": "铠侠 · 收购东芝菲律宾 SSD 制造业务公告",
+          "kind": "primary",
+          "url": "https://www.kioxia.com/en-jp/about/news/2026/20261218-1.html"
+        },
+        {
+          "label": "东芝 · 菲律宾 SSD 制造业务转让公告",
+          "kind": "primary",
+          "url": "https://www.global.toshiba/jp/news/corporate/2026/12/news-20261218-01.html"
+        },
+        {
+          "label": "みんかぶ · 东京市场 285A 常规收盘",
+          "kind": "media",
+          "url": "https://minkabu.jp/stock/285A/daily_bar"
+        }
+      ]
+    },
+    {
+      "id": "sk-hynix-iedm-hbm-stco-simulation-dec17",
+      "sourceDate": "2026-12-17",
+      "title": "SK 海力士披露 HBM 协同仿真：部分负载下每焦耳吞吐为基准的 2.3 倍",
+      "fact": "SK 海力士在 IEDM 公布用于评估下一代 HBM 的协同仿真。在同一 16 层堆叠建模条件下，氧化物半导体 3D FeRAM 方案在特定高并发服务负载取得最高 6.28 tokens/J，约为研究所设 HBM 基准的 2.3 倍。这是特定设定的仿真结果，未披露量产实测。SK 海力士韩国市场 12 月 18 日收 1,225,000 韩元，涨 0.08%。",
+      "direction": "mixed",
+      "sector": "芯片与算力",
+      "tickers": [
+        {
+          "symbol": "000660",
+          "name": "SK 海力士",
+          "market": "OTHER"
+        }
+      ],
+      "why": "该结果提示不同工作负载对容量、带宽和时延的权衡不同。仿真较高的每焦耳吞吐不自动等于可提供同等性能的量产器件；实际价值取决于制程良率、寿命、成本和客户验证。",
+      "watch": "看实物样片、不同批量和延迟约束下的独立实测、耐久性及工艺成熟度披露。",
+      "sources": [
+        {
+          "label": "SK 海力士 · IEDM 存储协同仿真报告",
+          "kind": "primary",
+          "url": "https://news.skhynix.com/en/hbm-stco-in-iedm-2026/"
+        },
+        {
+          "label": "Investing.com 韩国 · SK 海力士常规收盘",
+          "kind": "media",
+          "url": "https://kr.investing.com/equities/sk-hynix-inc-historical-data"
+        }
+      ]
+    },
+    {
+      "id": "dekelly-ai-optical-convertible-plan-dec18",
+      "sourceDate": "2026-12-18",
+      "title": "德科立拟募资不超 12 亿元，其中 10 亿元投高端光连接项目",
+      "fact": "德科立 12 月 18 日晚披露可转债预案，拟募集不超过 12 亿元，其中 10 亿元拟用于 AI 算力及数据中心高端光连接产品产业化能力提升，2 亿元用于补充流动资金。披露的是发行预案，不是资金到账、开始量产或客户采购。",
+      "direction": "mixed",
+      "sector": "芯片与算力",
+      "tickers": [
+        {
+          "symbol": "688205",
+          "name": "德科立",
+          "market": "CN"
+        }
+      ],
+      "why": "若融资和项目顺利推进，可提升制造与交付能力。资金成本、潜在转股稀释与产能利用率关系到每股盈利，实际订单才会带来增量收入。",
+      "watch": "关注股东会和监管进展、实际募资额、产线建设、核心规格客户验证与回款。",
+      "sources": [
+        {
+          "label": "德科立 · 可转债预案（中财网转载）",
+          "kind": "primary",
+          "url": "https://www.cfi.net.cn/p20261218002489.html"
+        },
+        {
+          "label": "每日经济新闻 · 光连接融资金额及披露时间",
+          "kind": "media",
+          "url": "https://finance.eastmoney.com/a/202612183959402287.html"
+        }
+      ]
+    },
+    {
+      "id": "dongyangguang-liquid-cooling-related-contract-plan-dec18",
+      "sourceDate": "2026-12-18",
+      "title": "东阳光子公司拟签液冷关联交易合同，预计总额不超 4.46 亿元",
+      "fact": "东阳光 12 月 18 日晚披露，全资子公司拟分别与三家关联方签署液冷设备供货与安装合同，并提供调试和维护等配套服务，预计合计不超过 4.46 亿元。公告披露的是拟签交易和金额上限；未披露对应已确认收入。",
+      "direction": "mixed",
+      "sector": "数据中心与电力",
+      "tickers": [
+        {
+          "symbol": "600673",
+          "name": "东阳光",
+          "market": "CN"
+        }
+      ],
+      "why": "设备供货可增加项目机会。关联交易定价、施工进度、验收和回款决定实际利润，披露的上限仅是当前估计。",
+      "watch": "核对最终合同、交易审批、定价口径、设备交付和现金回款，关注后续独立客户订单。",
+      "sources": [
+        {
+          "label": "巨潮资讯 · 东阳光拟签液冷关联交易公告",
+          "kind": "primary",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-12-19/1225735372.PDF"
+        },
+        {
+          "label": "证券时报 · 12 月 18 日晚间披露",
+          "kind": "media",
+          "url": "https://www.stcn.com/article/detail/4387903.html"
+        }
+      ]
+    },
+    {
+      "id": "openai-gpt-live-1p2-full-duplex-video-dec18",
+      "sourceDate": "2026-12-18",
+      "title": "OpenAI 发布 GPT‑Live‑1.2，实时交互可同时处理语音和视频",
+      "fact": "OpenAI 12 月 18 日发布 GPT‑Live‑1.2，并披露手机端的实时视频、屏幕共享及 API 可用安排。付费计划与 Free、Go 的默认模型不同，后者使用 Quip 版本。微软是既有合作方，本次公告没有披露微软因此取得新增收入。",
+      "direction": "up",
+      "sector": "AI 应用",
+      "tickers": [
+        {
+          "symbol": "MSFT",
+          "name": "微软",
+          "market": "US"
+        }
+      ],
+      "why": "实时多模态可扩展远程支持、消费助手和部分企业工作流。更广覆盖也会增加实时推理资源消耗，商业价值需要通过付费使用、延迟和服务成本验证。",
+      "watch": "看多任务和网络环境下的响应与成本、付费用量、用户留存及平台各自业务披露。",
+      "sources": [
+        {
+          "label": "OpenAI · GPT‑Live‑1.2 发布说明",
+          "kind": "primary",
+          "url": "https://openai.com/zh-Hans-CN/index/introducing-gpt-live-1-2/"
+        },
+        {
+          "label": "微软 · 与 OpenAI 的合作关系公告",
+          "kind": "primary",
+          "url": "https://blogs.microsoft.com/blog/2026/04/27/the-next-phase-of-the-microsoft-openai-partnership/"
+        }
+      ]
+    },
+    {
+      "id": "digi-power-x-five-year-ai-compute-dec18",
+      "sourceDate": "2026-12-18",
+      "title": "Digi Power X 签五年 AI 算力服务合同，总额约 1.716 亿美元",
+      "fact": "Digi Power X 12 月 18 日宣布签订五年 AI 算力服务合同，公告口径总额约 1.716 亿美元，计划部署约 1.6 兆瓦 IT 负载，目标于 2027 年 6 月启动服务。公司称有客户预付安排，剩余资本投入仍有自身资源或追加融资需要。",
+      "direction": "up",
+      "sector": "数据中心与电力",
+      "tickers": [
+        {
+          "symbol": "DGXX",
+          "name": "Digi Power X",
+          "market": "US"
+        }
+      ],
+      "why": "已签合同提供需求能见度，收入随多年服务分期确认。设备交付、融资和机房上线前的资金占用可能拖累现金流。",
+      "watch": "核对预付款实际到账、剩余资金来源、机房验收和首期运营回款。",
+      "sources": [
+        {
+          "label": "Digi Power X 公司新闻稿（ACCESS Newswire 转刊）",
+          "kind": "primary",
+          "url": "https://webdisclosure.com/press-release/digi-power-x-inc-nasdaq-dgxx-digi-power-x-announces-1716-million-five-year-ai-compute-contract-with-a-leading-ai-compute-platform-6VnyAsz4fnH"
+        },
+        {
+          "label": "Stock Titan · 合同金额与启动目标",
+          "kind": "media",
+          "url": "https://www.stocktitan.net/news/DGXX/digi-power-x-announces-171-6-million-five-year-ai-compute-contract-69gxju0c2sa2.html"
+        }
+      ]
+    }
+  ],
+  "recommendations": [
+    {
+      "horizon": "未来 1–3 个月",
+      "target": "存储与封装：MU、WOLF、06800",
+      "action": "把美光的已实现收入、远期封装投入和晶存的新股溢价分开观察。",
+      "trigger": "核验下一季毛利和现金流、试线进度，以及新股成交深度和库存周转。",
+      "risk": "周期报价、资金支出和上市初期滑点都可能改变预期。"
+    },
+    {
+      "horizon": "未来 1–3 个月",
+      "target": "光连接、液冷与机房：688205、600673、DGXX",
+      "action": "把发行预案、拟签关联交易和已签服务合同按各自阶段估值。",
+      "trigger": "关注正式审批、资金落实、客户验证、安装验收和实际回款。",
+      "risk": "未成交、延期、客户集中或追加融资可能使现金流低于计划。"
+    },
+    {
+      "horizon": "下一交易日",
+      "target": "监管事件：605255、NVDA",
+      "action": "等待后续公告并核对上市公司与涉事主体的角色，再判断是否改变仓位。",
+      "trigger": "只结合正式监管进展和下一次常规收盘验证。",
+      "risk": "处罚程序、出口许可与市场走势可能分离；跳空、涨跌停会影响退出。"
+    }
+  ],
+  "tradePlans": [
+    {
+      "action": "add",
+      "state": "waiting",
+      "ticker": {
+        "symbol": "MU",
+        "name": "美光科技",
+        "market": "US"
+      },
+      "horizon": "未来 1–3 个月",
+      "rationale": "收入创新高，但资本开支和存储价格仍决定现金回报。",
+      "trigger": "仅限已有仓位：跟踪后续正式披露，实际收入不低于当前指引下限 665 亿美元，且毛利与自由现金流没有因调价或扩产而明显弱化，再考虑分批加仓。",
+      "invalidation": "若收入指引下调、库存显著累积或资本开支挤压现金流，取消条件；已执行部分降回原风险限额。",
+      "risk": "存储价格周期、出口变化、高资本开支和新封装试线损失可能同时出现。",
+      "sources": [
+        {
+          "label": "美光投资者关系 · FY2027 第一财季财报",
+          "kind": "primary",
+          "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/default.aspx"
+        },
+        {
+          "label": "美光 · Marcy HBM 先进封装公告",
+          "kind": "primary",
+          "url": "https://investors.micron.com/news/press-release/2026/Micron-to-Invest-25-Billion-in-Marcy-New-York-for-its-First-U-S--Advanced-Packaging-Site-for-High-Bandwidth-Memory/default.aspx"
+        }
+      ]
+    },
+    {
+      "action": "reduce",
+      "state": "waiting",
+      "ticker": {
+        "symbol": "605255",
+        "name": "天普股份",
+        "market": "CN"
+      },
+      "horizon": "下一交易日",
+      "rationale": "事先告知书及责令改正增加控制权交易兑现的不确定性。",
+      "trigger": "仅限已持仓：若下一个交易日进一步正式披露整改或表决权受限，且常规收盘跌破 12 月 18 日交易区间下沿，再评估分批减持。",
+      "invalidation": "若无新增正式事实或整改获公开确认并收复事件前区间，撤销本次减持触发，重新检查投资逻辑。",
+      "risk": "行政程序仍在进行；涨跌停或流动性收缩可能造成无法按计划成交。",
+      "sources": [
+        {
+          "label": "证监会 · 中昊芯英与天普股份案件通报",
+          "kind": "primary",
+          "url": "https://www.csrc.gov.cn/csrc/c100028/c7678394/content.shtml"
+        },
+        {
+          "label": "巨潮资讯 · 天普股份收到行政处罚事先告知书",
+          "kind": "primary",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-12-19/1225735277.PDF"
+        }
+      ]
+    },
+    {
+      "action": "short",
+      "state": "waiting",
+      "ticker": {
+        "symbol": "NVDA",
+        "name": "英伟达",
+        "market": "US"
+      },
+      "horizon": "未来 1–3 个月",
+      "rationale": "新名单扩大部分供货的合规风险，但没有公开的英伟达订单损失数据。",
+      "trigger": "只有正式许可变化且公司量化相关订单或收入下修，同时常规收盘放量跌破该披露日区间下沿且可借券、费率合适，才观察做空。",
+      "invalidation": "许可范围缩小、订单恢复、重新收于披露日区间上沿以上或借券被召回，撤销或退出。",
+      "risk": "有逼空、借券费上涨和召回风险；股价跳空可放大空头损失，未确认退出和借券条件时不触发。",
+      "sources": [
+        {
+          "label": "美国联邦公报 · BIS 实体清单更新正式规则",
+          "kind": "primary",
+          "url": "https://public-inspection.federalregister.gov/2026-26009.pdf"
+        },
+        {
+          "label": "Axios · 12 月 18 日规则与行业背景",
+          "kind": "media",
+          "url": "https://www.axios.com/2026/12/18/commerce-department-entity-list-nvidia-howard-lutnick"
+        }
+      ]
+    },
+    {
+      "action": "long",
+      "state": "waiting",
+      "ticker": {
+        "symbol": "06800",
+        "name": "晶存科技",
+        "market": "HK"
+      },
+      "horizon": "未来 1–3 个月",
+      "rationale": "首挂溢价显示新股需求旺，但经营质量仍待数据。",
+      "trigger": "等待至少五个完整常规交易日，价差回落；再核对正式披露的存储产品收入与库存周转，并在可比估值范围内观察。",
+      "invalidation": "流动性恶化、毛利或库存明显逆转，或放量收盘跌破上市首周区间下沿，取消或退出。",
+      "risk": "新股筹码集中、滑点高，首日涨幅不代表利润增速。",
+      "sources": [
+        {
+          "label": "披露易 · 晶存科技全球发售定价及配发结果",
+          "kind": "primary",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1217/2026121701554_c.pdf"
+        },
+        {
+          "label": "披露易 · 晶存科技招股章程",
+          "kind": "primary",
+          "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/1210/2026121000034_c.pdf"
+        },
+        {
+          "label": "经济通 · 晶存科技上市首日成交",
+          "kind": "media",
+          "url": "https://etnet.com.hk/www/sc/stocks/ci_ipo_detail.php?code=06800&type=listing"
+        }
+      ]
+    },
+    {
+      "action": "long",
+      "state": "waiting",
+      "ticker": {
+        "symbol": "688205",
+        "name": "德科立",
+        "market": "CN"
+      },
+      "horizon": "未来 1–3 个月",
+      "rationale": "高端光连接项目有明确资金用途，关键在实际发行与验证。",
+      "trigger": "跟踪发行及募资落实、客户认证或订单两类证据至少同时出现，经营现金流无明显恶化后，再观察常规收盘是否有效突破公告后区间。",
+      "invalidation": "发行停滞、客户认证延期或股价重新收于观察区间下沿以下，取消或退出。",
+      "risk": "转股稀释、产能利用率、客户集中度和存货占用可能拖累回报。",
+      "sources": [
+        {
+          "label": "德科立 · 可转债预案（中财网转载）",
+          "kind": "primary",
+          "url": "https://www.cfi.net.cn/p20261218002489.html"
+        },
+        {
+          "label": "每日经济新闻 · 光连接融资金额及披露时间",
+          "kind": "media",
+          "url": "https://finance.eastmoney.com/a/202612183959402287.html"
+        }
+      ]
+    },
+    {
+      "action": "long",
+      "state": "waiting",
+      "ticker": {
+        "symbol": "DGXX",
+        "name": "Digi Power X",
+        "market": "US"
+      },
+      "horizon": "未来 1–3 个月",
+      "rationale": "五年服务合同给出名义收入能见度，尚未开始提供服务。",
+      "trigger": "等待公司证明客户预付款已到账，且剩余设备及机房资金落实；再观察常规收盘能否放量突破公告后的整理区间。",
+      "invalidation": "客户延付、融资成本显著恶化、进度延期或收盘跌回整理区间下沿以下，取消或退出。",
+      "risk": "客户集中、建设顺延和潜在股权融资会放大风险，盈利还取决于成本和实际履约。",
+      "sources": [
+        {
+          "label": "Digi Power X 公司新闻稿（ACCESS Newswire 转刊）",
+          "kind": "primary",
+          "url": "https://webdisclosure.com/press-release/digi-power-x-inc-nasdaq-dgxx-digi-power-x-announces-1716-million-five-year-ai-compute-contract-with-a-leading-ai-compute-platform-6VnyAsz4fnH"
+        }
+      ]
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-12-21",
+      "title": "纳斯达克 100 年度调样生效，Anthropic 纳入",
+      "focus": "纳斯达克公告为美东开盘前生效；关注调仓成交与既有基本面，分开评估。",
+      "source": {
+        "label": "纳斯达克 · Anthropic 纳入公告",
+        "kind": "primary",
+        "url": "https://ir.nasdaq.com/node/111401/pdf"
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "title": "美国第三季度 GDP 第三次估计（北京时间 21:30）",
+      "focus": "核对消费及投资修订是否改变利率市场预期。",
+      "source": {
+        "label": "美国经济分析局 · GDP 发布安排",
+        "kind": "primary",
+        "url": "https://www.bea.gov/news/2026/gdp-second-estimate-and-corporate-profits-3rd-quarter-2026"
+      }
+    },
+    {
+      "date": "2026-12-24",
+      "title": "香港现货市场半日交易",
+      "focus": "关注交易与交收安排；日内成交缩短，避免与正常全日成交额直接比较。",
+      "source": {
+        "label": "港交所 · 2026 年 12 月交易与交收日历",
+        "kind": "primary",
+        "url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/HKSCC/2026/ce_HKSCC_CLR_047_2026.pdf"
+      }
+    },
+    {
+      "date": "2026-12-25",
+      "title": "美股圣诞休市；平安夜美东提前收盘",
+      "focus": "12 月 24 日美东常规交易在 13:00 提前结束，即北京时间 12 月 25 日 02:00；数据按实际交易日标注。",
+      "source": {
+        "label": "纽交所 · 节假日及交易时间",
+        "kind": "primary",
+        "url": "https://www.nyse.com/trade/hours-calendars"
+      }
+    }
+  ],
+  "marketSnapshot": {
+    "asOf": "2026-12-19T08:00:00.000Z",
+    "indices": [
+      {
+        "symbol": "SPX",
+        "market": "US",
+        "tradeDate": "2026-12-18",
+        "close": 7301.33,
+        "changePct": 1.46,
+        "source": {
+          "label": "Yahoo Finance · 常规收盘",
+          "url": "https://finance.yahoo.com/quote/%5EGSPC/history/"
+        },
+        "name": "标普 500"
+      },
+      {
+        "symbol": "IXIC",
+        "market": "US",
+        "tradeDate": "2026-12-18",
+        "close": 24888.18,
+        "changePct": 1.92,
+        "source": {
+          "label": "Yahoo Finance · 常规收盘",
+          "url": "https://finance.yahoo.com/quote/%5EIXIC/history/"
+        },
+        "name": "纳斯达克综合"
+      },
+      {
+        "symbol": "DJI",
+        "market": "US",
+        "tradeDate": "2026-12-18",
+        "close": 49574.63,
+        "changePct": 1.23,
+        "source": {
+          "label": "Yahoo Finance · 常规收盘",
+          "url": "https://finance.yahoo.com/quote/%5EDJI/history/"
+        },
+        "name": "道琼斯工业"
+      },
+      {
+        "symbol": "SOX",
+        "market": "US",
+        "tradeDate": "2026-12-18",
+        "close": 10194.41,
+        "changePct": 0.14,
+        "source": {
+          "label": "Yahoo Finance · 常规收盘",
+          "url": "https://finance.yahoo.com/quote/%5ESOX/history/"
+        },
+        "name": "费城半导体"
+      },
+      {
+        "symbol": "000001",
+        "market": "CN",
+        "tradeDate": "2026-12-18",
+        "close": 3619.74,
+        "changePct": 0.1,
+        "source": {
+          "label": "东方财富 · 指数收盘行情",
+          "url": "https://quote.eastmoney.com/zssh000001.html"
+        },
+        "name": "上证指数"
+      },
+      {
+        "symbol": "399001",
+        "market": "CN",
+        "tradeDate": "2026-12-18",
+        "close": 10722.55,
+        "changePct": -0.84,
+        "source": {
+          "label": "东方财富 · 指数收盘行情",
+          "url": "https://quote.eastmoney.com/zssz399001.html"
+        },
+        "name": "深证成指"
+      },
+      {
+        "symbol": "399006",
+        "market": "CN",
+        "tradeDate": "2026-12-18",
+        "close": 2338.39,
+        "changePct": -1.19,
+        "source": {
+          "label": "东方财富 · 指数收盘行情",
+          "url": "https://quote.eastmoney.com/zssz399006.html"
+        },
+        "name": "创业板指"
+      },
+      {
+        "symbol": "HSI",
+        "market": "HK",
+        "tradeDate": "2026-12-18",
+        "close": 22006.64,
+        "changePct": 0.61,
+        "source": {
+          "label": "恒生指数公司 · 交易日收盘",
+          "url": "https://www.hsi.com.hk/zh-cn/indexes/all-indexes/index-details/?seriesCode=hsi"
+        },
+        "name": "恒生指数"
+      },
+      {
+        "symbol": "HSTECH",
+        "market": "HK",
+        "tradeDate": "2026-12-18",
+        "close": 3552.74,
+        "changePct": -0.03,
+        "source": {
+          "label": "恒生指数公司 · 交易日收盘",
+          "url": "https://www.hsi.com.hk/zh-cn/indexes/all-indexes/index-details/?seriesCode=hstech"
+        },
+        "name": "恒生科技"
+      }
+    ],
+    "stocks": [
+      {
+        "symbol": "MU",
+        "market": "US",
+        "tradeDate": "2026-12-18",
+        "close": 806.37,
+        "changePct": -6.22,
+        "source": {
+          "label": "Yahoo Finance · 常规收盘",
+          "url": "https://finance.yahoo.com/quote/MU/history/"
+        },
+        "currency": "USD"
+      },
+      {
+        "symbol": "WOLF",
+        "market": "US",
+        "tradeDate": "2026-12-18",
+        "close": 30.4,
+        "changePct": 2.77,
+        "source": {
+          "label": "Yahoo Finance · 常规收盘",
+          "url": "https://finance.yahoo.com/quote/WOLF/history/"
+        },
+        "currency": "USD"
+      },
+      {
+        "symbol": "605255",
+        "market": "CN",
+        "tradeDate": "2026-12-18",
+        "close": 46.35,
+        "changePct": -4.02,
+        "source": {
+          "label": "东方财富 · 个股收盘行情",
+          "url": "https://quote.eastmoney.com/sh605255.html"
+        },
+        "currency": "CNY"
+      },
+      {
+        "symbol": "NVDA",
+        "market": "US",
+        "tradeDate": "2026-12-18",
+        "close": 141.22,
+        "changePct": 2.5,
+        "source": {
+          "label": "Yahoo Finance · 常规收盘",
+          "url": "https://finance.yahoo.com/quote/NVDA/history/"
+        },
+        "currency": "USD"
+      },
+      {
+        "symbol": "06800",
+        "market": "HK",
+        "tradeDate": "2026-12-18",
+        "close": 313,
+        "changePct": 43.58,
+        "source": {
+          "label": "经济通 · 首日收盘，相对发售价",
+          "url": "https://etnet.com.hk/www/sc/stocks/ci_ipo_detail.php?code=06800&type=listing"
+        },
+        "currency": "HKD"
+      },
+      {
+        "symbol": "688205",
+        "market": "CN",
+        "tradeDate": "2026-12-18",
+        "close": 85.39,
+        "changePct": -4.7,
+        "source": {
+          "label": "东方财富 · 个股收盘行情",
+          "url": "https://quote.eastmoney.com/sh688205.html"
+        },
+        "currency": "CNY"
+      },
+      {
+        "symbol": "600673",
+        "market": "CN",
+        "tradeDate": "2026-12-18",
+        "close": 21.46,
+        "changePct": -1.47,
+        "source": {
+          "label": "东方财富 · 个股收盘行情",
+          "url": "https://quote.eastmoney.com/sh600673.html"
+        },
+        "currency": "CNY"
+      },
+      {
+        "symbol": "MSFT",
+        "market": "US",
+        "tradeDate": "2026-12-18",
+        "close": 452.15,
+        "changePct": 2.95,
+        "source": {
+          "label": "Yahoo Finance · 常规收盘",
+          "url": "https://finance.yahoo.com/quote/MSFT/history/"
+        },
+        "currency": "USD"
+      },
+      {
+        "symbol": "DGXX",
+        "market": "US",
+        "tradeDate": "2026-12-18",
+        "close": 2.3,
+        "changePct": 12.75,
+        "source": {
+          "label": "Yahoo Finance · 常规收盘",
+          "url": "https://finance.yahoo.com/quote/DGXX/history/"
+        },
+        "currency": "USD"
+      }
+    ]
+  }
+}
