@@ -1,0 +1,751 @@
+{
+  "date": "2026-12-20",
+  "asOf": "2026-12-19T23:00:00.000Z",
+  "headline": "Claude 下个 Opus 将限制预训练研究，谷歌测试降低编程开销",
+  "summary": "Anthropic 更新 Claude 的使用规则，Alphabet 旗下谷歌云则测试了更省 token 的代码检索工具。硬件侧有三条不同阶段的进展：OpenAI 与 Etched 做的是单项推理实验，大族数控说客户已能稳定量产高多层板，铠侠签的是预计 2027 年交割的 SSD 组装业务。不要把三类消息都算成已到账的订单。周一先看 ANT 纳入纳指 100 后的常规交易，再看这些技术有多少能变成付费或交付。",
+  "note": "北京时间 12 月 20 日 07:00 截稿。周日美股、A 股、港股休市，行情取 12 月 18 日常规收盘；收盘后披露不用于解释周五涨跌。新闻优先近 24 小时，必要时回看 72 小时。方向标签描述可能的业务影响，不预测下一交易日涨跌。",
+  "news": [
+    {
+      "id": "anthropic-next-opus-pretraining-policy-dec18",
+      "sourceDate": "2026-12-18",
+      "title": "Anthropic：从下一款 Opus 起，Claude 限制预训练研究用途",
+      "fact": "Claude 开发商 Anthropic 公告，将从尚未发布的下一款 Opus 开始，限制使用该模型开展大语言模型的预训练研究。公告没有宣告新模型上线，也没有宣布停训 Anthropic 自己的新模型，未披露付费客户或收入影响。",
+      "direction": "mixed",
+      "sector": "云与模型",
+      "tickers": [
+        {
+          "symbol": "ANT",
+          "name": "Anthropic",
+          "market": "US"
+        }
+      ],
+      "why": "影响先落在一部分研究用户的使用范围；治理边界更清楚也可能降低部分企业采购顾虑。没有数据表明普通企业订阅会因此增减。周一纳指 100 调整是另一件事，两者不要混为股价归因。",
+      "watch": "看下一款 Opus 的正式规则，普通编程与企业 API 的适用范围，以及公司是否披露客户留存或续费变化。",
+      "sources": [
+        {
+          "label": "Anthropic｜Claude 研究用途更新",
+          "kind": "primary",
+          "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+        },
+        {
+          "label": "纳斯达克｜Anthropic 纳入纳指 100",
+          "kind": "primary",
+          "url": "https://ir.nasdaq.com/news-releases/news-release-details/anthropic-pbc-join-nasdaq-100-indexr-inclusion-coincide-annual"
+        }
+      ]
+    },
+    {
+      "id": "alphabet-spannercg-code-agent-dec19",
+      "sourceDate": "2026-12-19",
+      "title": "谷歌云开源 SpannerCG，让编程助手少翻代码",
+      "fact": "谷歌云发布开源 SpannerCG，把代码文件之间的关系做成可查询的图。谷歌针对大型多文件代码仓库做内部对照测试，最优案例少用约 50% 的 token、少调用约 65% 的工具；这是上限，不是所有任务的平均值。",
+      "direction": "up",
+      "sector": "云与模型",
+      "tickers": [
+        {
+          "symbol": "GOOGL",
+          "name": "Alphabet（谷歌）",
+          "market": "US"
+        }
+      ],
+      "why": "少读无关文件可降低单次任务的用量成本。工具用到谷歌云 Spanner，若企业把试用做成常态，有机会带来数据库用量；单任务 token 下降仍可能压低按量收入，净影响要看新增任务量。",
+      "watch": "看独立复测的中位节省、复杂仓库任务的完成率与延迟，以及谷歌云披露的真实客户采用。",
+      "sources": [
+        {
+          "label": "Google Cloud｜SpannerCG 与内部测试口径",
+          "kind": "primary",
+          "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner"
+        }
+      ]
+    },
+    {
+      "id": "openai-etched-kernel-roofline-dec18",
+      "sourceDate": "2026-12-18",
+      "title": "OpenAI 与 Etched 测试专用推理芯片，单项接近性能上限",
+      "fact": "OpenAI 披露与 Etched 合作的实验：模型在 28 小时内将 Kimi-K3 的一项计算内核优化至该任务估计性能上限的 97%。这是特定硬件、任务和测量口径，不代表整机吞吐提升 97%，也没有公布量产订单。",
+      "direction": "mixed",
+      "sector": "芯片与算力",
+      "tickers": [
+        {
+          "symbol": "MSFT",
+          "name": "微软",
+          "market": "US"
+        },
+        {
+          "symbol": "NVDA",
+          "name": "英伟达",
+          "market": "US"
+        }
+      ],
+      "why": "若移植和调优成本降低，算力买家更容易试用不同架构。微软是 OpenAI 的合作方和股东；对英伟达，关键在替代架构能否以更低总成本承接真实任务。本次实验没有证明两家公司改了采购。",
+      "watch": "看满负载下的吞吐、首字延迟、整机功耗和每百万 token 成本；再看第三方能否复现以及是否出现付费部署。",
+      "sources": [
+        {
+          "label": "OpenAI｜与 Etched 的推理实验",
+          "kind": "primary",
+          "url": "https://openai.com/index/faster-inference-with-etched/"
+        },
+        {
+          "label": "微软｜OpenAI 合作与持股关系",
+          "kind": "primary",
+          "url": "https://blogs.microsoft.com/blog/2026/04/27/the-next-phase-of-the-microsoft-openai-partnership/"
+        }
+      ]
+    },
+    {
+      "id": "hans-cnc-ai-pcb-high-layer-pressing-dec18",
+      "sourceDate": "2026-12-18",
+      "title": "大族数控：压合设备支持客户稳定量产高多层 PCB",
+      "fact": "大族数控在投资者答复中称，针对高速材料和不同材料混压调整了压合系统参数，客户端已实现高多层板稳定量产。公司未披露对应客户、设备订单额和良率；这属于客户端量产反馈，并非新的财报数字。",
+      "direction": "up",
+      "sector": "芯片与算力",
+      "tickers": [
+        {
+          "symbol": "301200",
+          "name": "大族数控",
+          "market": "CN"
+        },
+        {
+          "symbol": "03200",
+          "name": "大族数控",
+          "market": "HK"
+        }
+      ],
+      "why": "AI 服务器与交换板的层数增加后，压合与电测要求会提高。只有板厂扩产、重复采购且设备通过验收，才会转成大族数控的订单和收入。",
+      "watch": "看新增设备订单、客户重复采购、交付验收及产品毛利。不要把客户端量产规模当成设备商已确认营收。",
+      "sources": [
+        {
+          "label": "同花顺｜大族数控 12 月 18 日答复",
+          "kind": "media",
+          "url": "https://m.10jqka.com.cn/20261218/c683056763.shtml"
+        },
+        {
+          "label": "港交所｜大族数控 H 股代码",
+          "kind": "primary",
+          "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/0330/2026033004338.pdf#page=5"
+        }
+      ]
+    },
+    {
+      "id": "kioxia-toshiba-philippines-ssd-assembly-dec18",
+      "sourceDate": "2026-12-18",
+      "title": "铠侠拟收购东芝菲律宾 SSD 组装业务，目标 2027 年交割",
+      "fact": "铠侠签约收购将承接东芝菲律宾 SSD 制造业务的新公司，目前已有数据中心和企业 SSD 在那里委托组装。完成必要程序后，预计 2027 年 11 月交割。母公司铠侠控股东京 12 月 18 日收 9,623 日元，跌 0.69%。",
+      "direction": "up",
+      "sector": "芯片与算力",
+      "tickers": [
+        {
+          "symbol": "285A",
+          "name": "铠侠控股",
+          "market": "OTHER"
+        }
+      ],
+      "why": "把现有委外工序纳入集团，可能让企业级 SSD 的排产和交期更可控。交易对应后段组装，不等于新增 NAND 晶圆产能，财务贡献还取决于产能利用和整合费用。",
+      "watch": "看交割和审批、企业 SSD 出货与交期，以及接管后利用率和成本。",
+      "sources": [
+        {
+          "label": "铠侠｜企业 SSD 组装业务收购",
+          "kind": "primary",
+          "url": "https://www.kioxia.com/en-jp/about/news/2026/20261218-1.html"
+        },
+        {
+          "label": "东芝｜SSD 业务转让公告",
+          "kind": "primary",
+          "url": "https://www.global.toshiba/jp/news/corporate/2026/12/news-20261218-01.html"
+        },
+        {
+          "label": "みんかぶ｜铠侠东京常规收盘",
+          "kind": "media",
+          "url": "https://minkabu.jp/stock/285A/daily_bar"
+        }
+      ]
+    },
+    {
+      "id": "micron-singapore-sembcorp-ppa-dec18",
+      "sourceDate": "2026-12-18",
+      "title": "美光在新加坡锁定长期供电，协议上限 700 兆瓦",
+      "fact": "Sembcorp 宣布与美光签署新加坡长期购电协议，计划 2028 年开始、持续至 2042 年，供应上限 700 兆瓦，用于支持当地扩张。公告没有说这部分负荷已投运，也未公布相应新增产量。",
+      "direction": "up",
+      "sector": "数据中心与电力",
+      "tickers": [
+        {
+          "symbol": "MU",
+          "name": "美光科技",
+          "market": "US"
+        }
+      ],
+      "why": "存储制造扩张需要长期供电，协议有助于降低未来扩产的电力不确定性。投产节奏、存储价格和折旧仍决定收益；新加坡协议与纽约 HBM 项目分开看。",
+      "watch": "看实际供电里程碑、新加坡项目设备进场和产线投产，以及公司对后续资本开支的披露。",
+      "sources": [
+        {
+          "label": "Sembcorp｜新加坡长期购电协议",
+          "kind": "primary",
+          "url": "https://www.sembcorp.com/sg/news-and-insights/news/2026/sembcorp-strengthens-singapore-portfolio-with-new-power-investments-and-long-term-power-purchase-agreements/"
+        }
+      ]
+    },
+    {
+      "id": "minimax-m4-us-hosting-dec18",
+      "sourceDate": "2026-12-18",
+      "title": "MiniMax 为 M4 新增美国伙伴托管，标准版按量费高约五成",
+      "fact": "MiniMax API 文档新增由美国伙伴提供的 M4 和 M4-Highspeed 托管。标准 M4 每百万输入、输出 token 分别收 1.20、4.65 美元；同一模型常规按量费分别为 0.80、3.10 美元。12 月 18 日已有公开报道。",
+      "direction": "up",
+      "sector": "云与模型",
+      "tickers": [
+        {
+          "symbol": "00100",
+          "name": "MiniMax",
+          "market": "HK"
+        }
+      ],
+      "why": "美国托管选项可覆盖有地区部署要求的企业，也能按不同服务定价。渠道分成和推理成本没有公布，五成价格差不能直接算成利润率提高。",
+      "watch": "看美国伙伴新增付费客户、持续调用规模和公司披露的推理毛利。",
+      "sources": [
+        {
+          "label": "MiniMax｜美国托管 API 文档",
+          "kind": "primary",
+          "url": "https://platform.minimax.io/docs/api-reference/api-overview"
+        },
+        {
+          "label": "MiniMax｜美国托管计费表",
+          "kind": "primary",
+          "url": "https://platform.minimax.io/docs/pricing/overview"
+        },
+        {
+          "label": "Emergent.FM｜12 月 18 日报道",
+          "kind": "media",
+          "url": "https://emergent.fm/news/418"
+        }
+      ]
+    },
+    {
+      "id": "meta-muse-glimmer-15-open-weights-dec18",
+      "sourceDate": "2026-12-18",
+      "title": "Meta 开放 Muse Glimmer 1.5 权重，单卡可跑需看配置",
+      "fact": "Meta 发布面向本地运行的 300 亿参数模型 Muse Glimmer 1.5，提供原精度和两个量化版本。公司称在满足硬件条件时可在单消费级 GPU 的设备上运行；模型能运行不代表所有任务都达到云端体验。",
+      "direction": "mixed",
+      "sector": "云与模型",
+      "tickers": [
+        {
+          "symbol": "META",
+          "name": "Meta",
+          "market": "US"
+        }
+      ],
+      "why": "端侧推理能覆盖离线或数据不出设备的场景，也给 Meta 的工具带来使用机会，但开放下载与广告或订阅收入之间仍缺一层商业转化。",
+      "watch": "看第三方测试的显存、速度和任务正确率，以及 Meta 是否在有实际使用量的产品中落地。",
+      "sources": [
+        {
+          "label": "Meta｜Muse Glimmer 1.5 发布说明",
+          "kind": "primary",
+          "url": "https://research.meta.ai/blog/muse-glimmer-1-5"
+        }
+      ]
+    },
+    {
+      "id": "pjm-capacity-reform-data-center-power-dec17",
+      "sourceDate": "2026-12-17",
+      "title": "美国 PJM 更新容量改革路线图，北弗州机房要盯供电",
+      "fact": "PJM 12 月 17 日发布容量市场改革路线图声明，回应电力供需失衡；运营方此前警告，受限地区最早可能在 2027 年夏面临应急限电风险。北弗吉尼亚是关注区域之一，Digital Realty 在当地有机房。尚无该公司园区被要求限电的披露。",
+      "direction": "down",
+      "sector": "数据中心与电力",
+      "tickers": [
+        {
+          "symbol": "DLR",
+          "name": "Digital Realty",
+          "market": "US"
+        }
+      ],
+      "why": "若新增负荷并网推迟或须增加备用电源，数据中心的设备成本和交付速度可能承压。影响取决于园区所在供区、电力合同和实际监管决定。",
+      "watch": "看 PJM 规则落地、当地公用事业的并网计划，以及 Digital Realty 是否调整当地项目投运日期或开支。",
+      "sources": [
+        {
+          "label": "PJM｜12 月 17 日容量市场改革声明",
+          "kind": "primary",
+          "url": "https://www.pjm.com/-/media/DotCom/about-pjm/newsroom/2026-releases/20261217-statement-from-adam-keech-pjm-sr-vice-president-market-services.pdf"
+        },
+        {
+          "label": "PJM｜供电可靠性与约束地区说明",
+          "kind": "primary",
+          "url": "https://insidelines.pjm.com/we-are-at-a-reliability-crossroads/"
+        },
+        {
+          "label": "Digital Realty｜北弗吉尼亚园区",
+          "kind": "primary",
+          "url": "https://www.digitalrealty.com/data-centers/americas/northern-virginia"
+        }
+      ]
+    },
+    {
+      "id": "nvidia-booker-board-followup-dec18",
+      "sourceDate": "2026-12-18",
+      "title": "美国参议员追问英伟达董事会，要求解释 CEO 复任沟通",
+      "fact": "美国参议员 Cory Booker 12 月 18 日公开新一轮问询。英伟达回复披露董事会曾与政府官员沟通，Booker 要求公司在 2027 年 1 月 3 日前答复 17 项问题。公开问询尚未改变公司的销售许可或已披露交付计划。",
+      "direction": "down",
+      "sector": "政策与市场",
+      "tickers": [
+        {
+          "symbol": "NVDA",
+          "name": "英伟达",
+          "market": "US"
+        }
+      ],
+      "why": "董事会治理和监管不确定性会影响市场愿意给的估值，但问询本身不能换算成订单或营收损失。",
+      "watch": "看英伟达后续正式回复、是否有监管文件将问询升级，以及公司是否调整订单或交付指引。",
+      "sources": [
+        {
+          "label": "美国参议员 Booker 办公室｜给英伟达的更新函",
+          "kind": "primary",
+          "url": "https://www.booker.senate.gov/news/press/booker-presses-nvidia-on-board-talks-with-bessent-and-clayton-after-huangs-resignation"
+        },
+        {
+          "label": "美联社｜英伟达董事会回复与追问",
+          "kind": "media",
+          "url": "https://apnews.com/article/0f88bce779e2b8445cf70298d52ed21a"
+        }
+      ]
+    }
+  ],
+  "recommendations": [
+    {
+      "horizon": "下一交易日",
+      "target": "ANT（Anthropic）",
+      "action": "纳指 100 调整与 Claude 政策分开看；先观察常规交易，不在开盘第一波追涨。",
+      "trigger": "等 12 月 21 日调整生效，至少看一场完整交易的收盘和成交量。",
+      "risk": "跟踪资金可能已提前交易；高波动下开盘涨幅不代表收盘能守住。"
+    },
+    {
+      "horizon": "未来 1–3 个月",
+      "target": "GOOGL / 大族数控（301200、03200）",
+      "action": "一个看工具转成云用量，一个看板厂量产转成设备订单。先等证据。",
+      "trigger": "谷歌云披露付费部署或 Spanner 用量；大族数控披露重复订单、交付或新增客户。",
+      "risk": "内部测试、客户反馈和财报口径不同；阶段推进不自动等于提高毛利。"
+    },
+    {
+      "horizon": "未来 1–3 个月",
+      "target": "MU / DLR｜电力约束",
+      "action": "给长期供电和已落地并网不同权重，不用同一个电力叙事交易两只股票。",
+      "trigger": "核对美光新加坡产线里程碑和 Digital Realty 北弗州园区是否按期通电、投入服务。",
+      "risk": "两家公司业务不同；地区供电消息不能单独解释整个板块。"
+    }
+  ],
+  "tradePlans": [
+    {
+      "action": "reduce",
+      "state": "waiting",
+      "ticker": {
+        "symbol": "ANT",
+        "name": "Anthropic",
+        "market": "US"
+      },
+      "horizon": "下一交易日",
+      "rationale": "只适用于已有仓位：纳指 100 调整可能带来一次性成交，和 Claude 续费表现两回事。",
+      "trigger": "12 月 21 日生效后，若常规收盘跌破 12 月 18 日收盘价，且成交量高于最近五个完整交易日中位数，再评估减持；未出现则继续观察。",
+      "invalidation": "若随后两个常规收盘都重新站上 12 月 18 日收盘价，或公司披露新经营信息足以改写依据，撤销该计划。",
+      "risk": "指数再平衡会扭曲成交量；短期急跌与反弹都可能快速发生。",
+      "sources": [
+        {
+          "label": "Anthropic｜Claude 研究用途更新",
+          "kind": "primary",
+          "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+        },
+        {
+          "label": "纳斯达克｜Anthropic 纳入纳指 100",
+          "kind": "primary",
+          "url": "https://ir.nasdaq.com/news-releases/news-release-details/anthropic-pbc-join-nasdaq-100-indexr-inclusion-coincide-annual"
+        }
+      ]
+    },
+    {
+      "action": "long",
+      "state": "waiting",
+      "ticker": {
+        "symbol": "GOOGL",
+        "name": "Alphabet（谷歌）",
+        "market": "US"
+      },
+      "horizon": "未来 1–3 个月",
+      "rationale": "SpannerCG 给数据库带来潜在的新用法，投资依据是新增付费使用而非内部最高节省。",
+      "trigger": "若至少两个独立客户公开验证任务成本降低且完成率未下降，并有谷歌云信息确认转为持续付费用量，再评估做多。",
+      "invalidation": "若独立复测中总体成本没有改善，或客户付费部署未延续且公司下调相关业务预期，撤销或退出观察。",
+      "risk": "企业采用需要时间，云数据库收入也可能被更低的推理用量抵消；估值还受广告业务影响。",
+      "sources": [
+        {
+          "label": "Google Cloud｜SpannerCG 与内部测试口径",
+          "kind": "primary",
+          "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner"
+        }
+      ]
+    },
+    {
+      "action": "add",
+      "state": "waiting",
+      "ticker": {
+        "symbol": "301200",
+        "name": "大族数控",
+        "market": "CN"
+      },
+      "horizon": "未来 1–3 个月",
+      "rationale": "只适用于已有仓位：客户端量产反馈领先于设备订单，等订单和交付都确认。",
+      "trigger": "公司下次披露点名高多层 AI 板相关压合或测试设备的重复订单、已验收交付，且综合毛利率未低于上一报告期，再评估加仓。",
+      "invalidation": "如果订单推迟、客户需求转弱或毛利率下滑且公司归因于价格竞争，不加仓；若条件已触发则重新评估退出。",
+      "risk": "板厂资本开支周期、客户集中度和设备验收时点，都会放大业绩波动。",
+      "sources": [
+        {
+          "label": "同花顺｜大族数控 12 月 18 日答复",
+          "kind": "media",
+          "url": "https://m.10jqka.com.cn/20261218/c683056763.shtml"
+        }
+      ]
+    },
+    {
+      "action": "long",
+      "state": "waiting",
+      "ticker": {
+        "symbol": "00100",
+        "name": "MiniMax",
+        "market": "HK"
+      },
+      "horizon": "未来 1–3 个月",
+      "rationale": "美国伙伴托管扩大可服务客户范围，但公开价格不能说明实际毛利。",
+      "trigger": "若公司或合作伙伴公开确认美国托管的付费企业部署，且后续更新显示使用继续增长、没有依赖大幅降价，再评估做多。",
+      "invalidation": "若新部署没有续用，或公司披露渠道和算力成本侵蚀新增毛利，撤销或退出。",
+      "risk": "模型价格竞争、高速版资源成本、地区政策和港股流动性。",
+      "sources": [
+        {
+          "label": "MiniMax｜美国托管 API 文档",
+          "kind": "primary",
+          "url": "https://platform.minimax.io/docs/api-reference/api-overview"
+        },
+        {
+          "label": "MiniMax｜美国托管计费表",
+          "kind": "primary",
+          "url": "https://platform.minimax.io/docs/pricing/overview"
+        },
+        {
+          "label": "Emergent.FM｜12 月 18 日报道",
+          "kind": "media",
+          "url": "https://emergent.fm/news/418"
+        }
+      ]
+    },
+    {
+      "action": "short",
+      "state": "waiting",
+      "ticker": {
+        "symbol": "DLR",
+        "name": "Digital Realty",
+        "market": "US"
+      },
+      "horizon": "未来 1–3 个月",
+      "rationale": "新规则若实质推迟北弗州容量上线，才可能影响交付和租金兑现。",
+      "trigger": "只有当当地公用事业明确延后已排期的供电，且 Digital Realty 随后披露项目投运延期或下调对应指引，才复核做空条件。",
+      "invalidation": "若公司用替代电力恢复按期交付、项目指引恢复或整体上调，撤销或退出。",
+      "risk": "存在借券成本、召回和逼空风险；长期订单和其他地区增长可能抵消本地延期。",
+      "sources": [
+        {
+          "label": "PJM｜12 月 17 日容量市场改革声明",
+          "kind": "primary",
+          "url": "https://www.pjm.com/-/media/DotCom/about-pjm/newsroom/2026-releases/20261217-statement-from-adam-keech-pjm-sr-vice-president-market-services.pdf"
+        },
+        {
+          "label": "PJM｜供电可靠性与约束地区说明",
+          "kind": "primary",
+          "url": "https://insidelines.pjm.com/we-are-at-a-reliability-crossroads/"
+        },
+        {
+          "label": "Digital Realty｜北弗吉尼亚园区",
+          "kind": "primary",
+          "url": "https://www.digitalrealty.com/data-centers/americas/northern-virginia"
+        }
+      ]
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-12-21",
+      "title": "Anthropic（ANT）将纳入纳斯达克 100",
+      "focus": "美东常规开盘前生效；北京时间周一 22:30 起看首个常规交易时段。指数调整与订阅经营数据分开看。",
+      "source": {
+        "label": "纳斯达克｜Anthropic 纳入纳指 100",
+        "kind": "primary",
+        "url": "https://ir.nasdaq.com/news-releases/news-release-details/anthropic-pbc-join-nasdaq-100-indexr-inclusion-coincide-annual"
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "title": "美国三季度 GDP 第三次估计与 11 月 PCE",
+      "focus": "北京时间 21:30 公布，观察利率预期对高估值 AI 股的影响。",
+      "source": {
+        "label": "美国经济分析局｜发布日程",
+        "kind": "primary",
+        "url": "https://www.bea.gov/news/schedule"
+      }
+    },
+    {
+      "date": "2026-12-24",
+      "title": "港股圣诞前夕半日市",
+      "focus": "港股仅上午交易，12 月 25 日休市；节前留意成交量变化。",
+      "source": {
+        "label": "港交所｜2026 年 12 月节假日安排",
+        "kind": "primary",
+        "url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/SEHK/2026/MO_DT_247_26_c.pdf"
+      }
+    },
+    {
+      "date": "2026-12-25",
+      "title": "美股圣诞休市；前一常规时段缩短",
+      "focus": "12 月 24 日美东 13:00 提前收盘，对应北京时间 12 月 25 日 02:00；12 月 25 日美东常规休市。",
+      "source": {
+        "label": "纽交所｜假日与开收市时间",
+        "kind": "primary",
+        "url": "https://www.nyse.com/markets/hours-calendars"
+      }
+    },
+    {
+      "date": "2027-01-03",
+      "title": "美国参议员要求英伟达答复的日期",
+      "focus": "这是信函中要求的日期，不保证届时就有可公开查阅的回应；等正式披露。",
+      "source": {
+        "label": "美国参议员 Booker 办公室｜给英伟达的更新函",
+        "kind": "primary",
+        "url": "https://www.booker.senate.gov/news/press/booker-presses-nvidia-on-board-talks-with-bessent-and-clayton-after-huangs-resignation"
+      }
+    }
+  ],
+  "marketSnapshot": {
+    "asOf": "2026-12-19T23:00:00.000Z",
+    "indices": [
+      {
+        "symbol": "SPX",
+        "market": "US",
+        "tradeDate": "2026-12-18",
+        "close": 7301.33,
+        "changePct": 1.46,
+        "source": {
+          "label": "Yahoo Finance · 常规收盘",
+          "url": "https://finance.yahoo.com/quote/%5EGSPC/history/"
+        },
+        "name": "标普 500"
+      },
+      {
+        "symbol": "IXIC",
+        "market": "US",
+        "tradeDate": "2026-12-18",
+        "close": 24888.18,
+        "changePct": 1.92,
+        "source": {
+          "label": "Yahoo Finance · 常规收盘",
+          "url": "https://finance.yahoo.com/quote/%5EIXIC/history/"
+        },
+        "name": "纳斯达克综合"
+      },
+      {
+        "symbol": "DJI",
+        "market": "US",
+        "tradeDate": "2026-12-18",
+        "close": 49574.63,
+        "changePct": 1.23,
+        "source": {
+          "label": "Yahoo Finance · 常规收盘",
+          "url": "https://finance.yahoo.com/quote/%5EDJI/history/"
+        },
+        "name": "道琼斯工业"
+      },
+      {
+        "symbol": "SOX",
+        "market": "US",
+        "tradeDate": "2026-12-18",
+        "close": 10194.41,
+        "changePct": 0.14,
+        "source": {
+          "label": "Yahoo Finance · 常规收盘",
+          "url": "https://finance.yahoo.com/quote/%5ESOX/history/"
+        },
+        "name": "费城半导体"
+      },
+      {
+        "symbol": "000001",
+        "market": "CN",
+        "tradeDate": "2026-12-18",
+        "close": 3619.74,
+        "changePct": 0.1,
+        "source": {
+          "label": "东方财富 · 指数收盘行情",
+          "url": "https://quote.eastmoney.com/zssh000001.html"
+        },
+        "name": "上证指数"
+      },
+      {
+        "symbol": "399001",
+        "market": "CN",
+        "tradeDate": "2026-12-18",
+        "close": 10722.55,
+        "changePct": -0.84,
+        "source": {
+          "label": "东方财富 · 指数收盘行情",
+          "url": "https://quote.eastmoney.com/zssz399001.html"
+        },
+        "name": "深证成指"
+      },
+      {
+        "symbol": "399006",
+        "market": "CN",
+        "tradeDate": "2026-12-18",
+        "close": 2338.39,
+        "changePct": -1.19,
+        "source": {
+          "label": "东方财富 · 指数收盘行情",
+          "url": "https://quote.eastmoney.com/zssz399006.html"
+        },
+        "name": "创业板指"
+      },
+      {
+        "symbol": "HSI",
+        "market": "HK",
+        "tradeDate": "2026-12-18",
+        "close": 22006.64,
+        "changePct": 0.61,
+        "source": {
+          "label": "恒生指数公司 · 交易日收盘",
+          "url": "https://www.hsi.com.hk/zh-cn/indexes/all-indexes/index-details/?seriesCode=hsi"
+        },
+        "name": "恒生指数"
+      },
+      {
+        "symbol": "HSTECH",
+        "market": "HK",
+        "tradeDate": "2026-12-18",
+        "close": 3552.74,
+        "changePct": -0.03,
+        "source": {
+          "label": "恒生指数公司 · 交易日收盘",
+          "url": "https://www.hsi.com.hk/zh-cn/indexes/all-indexes/index-details/?seriesCode=hstech"
+        },
+        "name": "恒生科技"
+      }
+    ],
+    "stocks": [
+      {
+        "symbol": "ANT",
+        "market": "US",
+        "tradeDate": "2026-12-18",
+        "close": 155.07,
+        "changePct": 12.78,
+        "source": {
+          "label": "Yahoo Finance · 常规收盘",
+          "url": "https://finance.yahoo.com/quote/ANT/history/"
+        },
+        "currency": "USD"
+      },
+      {
+        "symbol": "GOOGL",
+        "market": "US",
+        "tradeDate": "2026-12-18",
+        "close": 282.49,
+        "changePct": 0.92,
+        "source": {
+          "label": "Yahoo Finance · 常规收盘",
+          "url": "https://finance.yahoo.com/quote/GOOGL/history/"
+        },
+        "currency": "USD"
+      },
+      {
+        "symbol": "MSFT",
+        "market": "US",
+        "tradeDate": "2026-12-18",
+        "close": 452.15,
+        "changePct": 2.95,
+        "source": {
+          "label": "Yahoo Finance · 常规收盘",
+          "url": "https://finance.yahoo.com/quote/MSFT/history/"
+        },
+        "currency": "USD"
+      },
+      {
+        "symbol": "NVDA",
+        "market": "US",
+        "tradeDate": "2026-12-18",
+        "close": 141.22,
+        "changePct": 2.5,
+        "source": {
+          "label": "Yahoo Finance · 常规收盘",
+          "url": "https://finance.yahoo.com/quote/NVDA/history/"
+        },
+        "currency": "USD"
+      },
+      {
+        "symbol": "301200",
+        "market": "CN",
+        "tradeDate": "2026-12-18",
+        "close": 135.21,
+        "changePct": -2.73,
+        "source": {
+          "label": "东方财富 · 个股收盘行情",
+          "url": "https://quote.eastmoney.com/sz301200.html"
+        },
+        "currency": "CNY"
+      },
+      {
+        "symbol": "03200",
+        "market": "HK",
+        "tradeDate": "2026-12-18",
+        "close": 43.38,
+        "changePct": -2.34,
+        "source": {
+          "label": "东方财富 · 个股收盘行情",
+          "url": "https://quote.eastmoney.com/hk03200.html"
+        },
+        "currency": "HKD"
+      },
+      {
+        "symbol": "MU",
+        "market": "US",
+        "tradeDate": "2026-12-18",
+        "close": 806.37,
+        "changePct": -6.22,
+        "source": {
+          "label": "Yahoo Finance · 常规收盘",
+          "url": "https://finance.yahoo.com/quote/MU/history/"
+        },
+        "currency": "USD"
+      },
+      {
+        "symbol": "00100",
+        "market": "HK",
+        "tradeDate": "2026-12-18",
+        "close": 218.8,
+        "changePct": 1.67,
+        "source": {
+          "label": "东方财富 · 个股收盘行情",
+          "url": "https://quote.eastmoney.com/hk00100.html"
+        },
+        "currency": "HKD"
+      },
+      {
+        "symbol": "META",
+        "market": "US",
+        "tradeDate": "2026-12-18",
+        "close": 712.46,
+        "changePct": 1.23,
+        "source": {
+          "label": "Yahoo Finance · 常规收盘",
+          "url": "https://finance.yahoo.com/quote/META/history/"
+        },
+        "currency": "USD"
+      },
+      {
+        "symbol": "DLR",
+        "market": "US",
+        "tradeDate": "2026-12-18",
+        "close": 172.85,
+        "changePct": 0.41,
+        "source": {
+          "label": "Yahoo Finance · 常规收盘",
+          "url": "https://finance.yahoo.com/quote/DLR/history/"
+        },
+        "currency": "USD"
+      }
+    ]
+  }
+}
