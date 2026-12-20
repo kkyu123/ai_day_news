@@ -53,7 +53,19 @@ const quotedSession = {
   changePct: z.number().finite().min(-100),
   source: sourceSchema,
 };
-const indexQuoteSchema = z.object({ ...quotedSession, name: line(40) }).strict();
+const closingBar = z.object({
+  tradeDate: dateSchema, close: z.number().finite().positive(),
+}).strict();
+const indexQuoteSchema = z.object({
+  ...quotedSession, name: line(40), history: z.array(closingBar).length(5).optional(),
+}).strict().superRefine((quote, ctx) => {
+  const rows = quote.history;
+  if (!rows) return;
+  if (rows.some((row, i) => i > 0 && rows[i - 1].tradeDate >= row.tradeDate) ||
+      rows.at(-1)?.tradeDate !== quote.tradeDate || rows.at(-1)?.close !== quote.close) {
+    ctx.addIssue({ code: "custom", path: ["history"], message: "五日走势须按不同交易日升序排列，末点与当期收盘一致" });
+  }
+});
 const stockQuoteSchema = z.object({ ...quotedSession, currency: z.enum(currencies) }).strict();
 const marketSnapshotSchema = z.object({
   asOf: z.string().datetime({ offset: true }).transform((value) => new Date(value).toISOString()),
@@ -66,6 +78,8 @@ const newsSchema = z.object({
   sourceDate: dateSchema,
   title: line(105),
   fact: line(420),
+  stage: line(12).optional(),
+  detail: line(260).optional(),
   direction: z.enum(directions),
   sector: z.enum(sectors),
   tickers: z.array(tickerSchema).min(1).max(8),
@@ -82,6 +96,11 @@ const recommendationSchema = z.object({
   risk: line(180),
 }).strict();
 
+const perspectiveSchema = z.object({
+  label: line(8),
+  reason: line(62),
+}).strict();
+
 const tradePlanSchema = z.object({
   action: z.enum(tradeActions),
   state: z.enum(tradeStates),
@@ -91,6 +110,10 @@ const tradePlanSchema = z.object({
   trigger: line(260),
   invalidation: line(240),
   risk: line(220),
+  guide: z.object({
+    newsId: newsSchema.shape.id, entry: perspectiveSchema, holding: perspectiveSchema,
+    entryCheck: line(120).optional(),
+  }).strict().optional(),
   sources: z.array(sourceSchema).min(1).max(4),
 }).strict();
 
@@ -133,8 +156,15 @@ export const editionSchema = z.object({
   if (!edition.news.length && edition.tradePlans.length) {
     ctx.addIssue({ code: z.ZodIssueCode.custom, path: ["tradePlans"], message: "没有可核实要闻时不要生成交易计划" });
   }
-  if (new Set(edition.tradePlans.map(({ ticker }) => ticker.market + ":" + ticker.symbol)).size !== edition.tradePlans.length) {
+  if (new Set(edition.tradePlans.map(({ ticker }) => quoteKey(ticker))).size !== edition.tradePlans.length) {
     ctx.addIssue({ code: z.ZodIssueCode.custom, path: ["tradePlans"], message: "同一标的每期只保留一项交易计划" });
+  }
+  for (const [i, plan] of edition.tradePlans.entries()) {
+    if (!plan.guide) continue;
+    const story = edition.news.find(item => item.id === plan.guide?.newsId);
+    if (!story?.tickers.some(ticker => quoteKey(ticker) === quoteKey(plan.ticker))) {
+      ctx.addIssue({ code: "custom", path: ["tradePlans", i, "guide", "newsId"], message: "建议须关联同一期、同市场和股票代码的新闻" });
+    }
   }
   const snapshot = edition.marketSnapshot;
   if (snapshot) {
@@ -163,6 +193,7 @@ export type NewsItem = Edition["news"][number];
 export type Direction = NewsItem["direction"];
 export type Market = NewsItem["tickers"][number]["market"];
 export type TradePlan = Edition["tradePlans"][number];
+export type Perspective = "entry" | "holding";
 export type TradeAction = TradePlan["action"];
 export type MarketSnapshot = NonNullable<Edition["marketSnapshot"]>;
 export type StockQuote = MarketSnapshot["stocks"][number];

@@ -1,6 +1,7 @@
 import { spawnSync } from "node:child_process";
 import { readFileSync } from "node:fs";
 import { editionSchema, dateSchema } from "../lib/edition.ts";
+import { publishSchema } from "../lib/reader.ts";
 import { captureMarketSnapshot } from "./capture-market.mjs";
 
 const repo = "kkyu123/ai_day_news";
@@ -37,7 +38,7 @@ async function publish() {
   const raw = readFileSync(input[0]);
   if (raw.length > 96 * 1024) throw new Error("晨报 JSON 超过 96 KiB");
   const json = JSON.parse(raw.toString("utf8").replace(/^\uFEFF/,""));
-  let edition = editionSchema.parse(json);
+  let edition = publishSchema.parse(json);
   if (!Object.hasOwn(json, "tradePlans")) throw new Error("新一期必须明确包含 tradePlans 数组");
   const path = folder + edition.date + ".json";
   const publishPath = publishFolder + edition.date + ".json";

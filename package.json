@@ -10,7 +10,7 @@
     "dev": "vite",
     "build": "vite build",
     "build:pages": "npm run verify && node scripts/build-pages.mjs",
-    "verify": "node scripts/verify-editions.mjs && node --test scripts/news-filter.test.mjs scripts/video/video.test.mjs scripts/video/douyin.test.mjs scripts/video/cover.test.mjs scripts/video/web-release.test.mjs && tsc --noEmit",
+    "verify": "node scripts/verify-editions.mjs && node --test scripts/news-filter.test.mjs scripts/reader.test.mjs scripts/video/video.test.mjs scripts/video/douyin.test.mjs scripts/video/cover.test.mjs scripts/video/web-release.test.mjs && tsc --noEmit",
     "test:video": "node --test scripts/video/video.test.mjs scripts/video/douyin.test.mjs scripts/video/cover.test.mjs",
     "test:video:media": "node --test scripts/video/media.integration.test.mjs",
     "qa:video": "node scripts/video/prepare-qa.mjs",

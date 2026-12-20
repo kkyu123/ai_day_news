@@ -124,7 +124,7 @@ export function findStories(
         (!filters.watchedOnly || watched.has(quoteKey(t))));
       if (!tickers.length) continue;
       if (tokens.length) {
-        const text = [item.title, item.fact, item.sector, ...item.sources.map(s => s.label)].map(comparable);
+        const text = [item.title, item.fact, item.stage ?? "", item.detail ?? "", item.why, item.watch, item.sector, ...item.sources.map(s => s.label)].map(comparable);
         if (!tokens.every(token => supportsToken(token, tickers, text))) continue;
       }
       const existing = events.get(item.id);

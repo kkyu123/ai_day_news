@@ -52,7 +52,13 @@ function sourceFor({ market, symbol, feed, name }) {
   };
 }
 
-export function parseUsClose(raw, feed, end, asOf) {
+// Only show a chart for five distinct, observed sessions. Never pad with today or interpolate.
+function indexHistory(rows, includeHistory) {
+  if (!includeHistory || rows.length < 5) return {};
+  return { history: rows.slice(0, 5).reverse().map(([tradeDate, close]) => ({ tradeDate, close })) };
+}
+
+export function parseUsClose(raw, feed, end, asOf, includeHistory = false) {
   const d = raw?.chart?.result?.[0];
   if (!d?.timestamp || d.meta?.symbol !== feed) return null;
   const data = d.indicators?.quote?.[0]?.close ?? [];
@@ -70,12 +76,13 @@ export function parseUsClose(raw, feed, end, asOf) {
       bars.set(stamp.date, round(price));
     }
   }
-  const [[tradeDate, close] = [], [, previous] = []] = [...bars].sort(([a],[b]) => b.localeCompare(a));
+  const sorted = [...bars].sort(([a],[b]) => b.localeCompare(a));
+  const [[tradeDate, close] = [], [, previous] = []] = sorted;
   if (!(close > 0 && previous > 0)) return null;
-  return { tradeDate, close, changePct:round((close/previous-1)*100) };
+  return { tradeDate, close, changePct:round((close/previous-1)*100), ...indexHistory(sorted, includeHistory) };
 }
 
-function parseEastmoneyClose(raw, feed, end) {
+export function parseEastmoneyClose(raw, feed, end, includeHistory = false) {
   if (raw?.data?.code !== feed.split(".")[1]) return null;
   const rows = (raw.data.klines ?? []).flatMap(line => {
     const [tradeDate,,px,pct] = line.split(",");
@@ -83,7 +90,8 @@ function parseEastmoneyClose(raw, feed, end) {
     return /^\d{4}-\d{2}-\d{2}$/.test(tradeDate) && tradeDate <= end && close > 0 && Number.isFinite(changePct)
       ? [{ tradeDate, close, changePct }] : [];
   });
-  return rows.sort((a,b) => b.tradeDate.localeCompare(a.tradeDate))[0] ?? null;
+  const sorted = [...new Map(rows.map(r => [r.tradeDate, r])).values()].sort((a,b) => b.tradeDate.localeCompare(a.tradeDate));
+  return sorted.length ? { ...sorted[0], ...indexHistory(sorted.map(r => [r.tradeDate, r.close]), includeHistory) } : null;
 }
 
 async function fetchAll(jobs) {
@@ -127,7 +135,7 @@ export async function captureMarketSnapshot(edition, warn = console.error) {
   for (const job of jobs) {
     const { market, symbol, name, feed, end, url } = job;
     const raw = results.get(url);
-    const value = market === "US" ? parseUsClose(raw,feed,end,asOf) : parseEastmoneyClose(raw,feed,end);
+    const value = market === "US" ? parseUsClose(raw,feed,end,asOf,!!name) : parseEastmoneyClose(raw,feed,end,!!name);
     if (!value || value.tradeDate < shiftDate(end,-12)) { warn("暂无可核实收盘：" + quoteKey(job)); continue; }
     const quote = { market, symbol, ...value, source:sourceFor(job) };
     if (name) snapshot.indices.push({ ...quote, name });
