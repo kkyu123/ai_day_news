@@ -9,7 +9,7 @@ import { Words } from "./words";
 
 type IndexQuote = MarketSnapshot["indices"][number];
 
-function Sparkline({ history }: Pick<IndexQuote, "history">) {
+export function Sparkline({ history }: Pick<IndexQuote, "history">) {
   const id = useId();
   if (!history) return null;
   const values = history.map(p => p.close);
@@ -29,7 +29,7 @@ function Sparkline({ history }: Pick<IndexQuote, "history">) {
   </svg>;
 }
 
-export function MarketPanel({ snapshot }: { snapshot?: MarketSnapshot }) {
+export function MarketPanel({ snapshot, flows }: { snapshot?: MarketSnapshot; flows?: NonNullable<Edition["desk"]>["flows"] }) {
   const [all, setAll] = useState(false);
   const indices = snapshot?.indices ?? [];
   const top = ["IXIC", "000001", "HSI"].flatMap(symbol => indices.filter(q => q.symbol === symbol));
@@ -52,6 +52,7 @@ export function MarketPanel({ snapshot }: { snapshot?: MarketSnapshot }) {
         </li>)}
       </ul>
       <p className="market-note">{visible.some(q => !!q.history) && "折线：近 5 个交易日收盘 · "}涨跌幅：当日</p>
+      {flows&&<div className="index-flow"><h3>资金动向 · {shortDate(flows.date)}</h3><p>{flows.text}</p><SourceLink source={flows.source}/></div>}
       {hasMore && <button type="button" className="more-rows" aria-expanded={all} onClick={() => setAll(!all)}>
         {all ? "收起其他指数" : "查看全部 " + indices.length + " 个指数"}<Icon name="chevron" size={16}/>
       </button>}
@@ -62,17 +63,20 @@ export function MarketPanel({ snapshot }: { snapshot?: MarketSnapshot }) {
 type PlanDeskProps = {
   edition: Edition;
   archived: boolean;
+  held: Set<string>;
   onRead: (id: string) => void;
   ref: React.Ref<(plan: TradePlan) => void>;
 };
 
-export function PlanDesk({ edition, archived, onRead, ref }: PlanDeskProps) {
+export function PlanDesk({ edition, archived, held, onRead, ref }: PlanDeskProps) {
   const { tradePlans: plans, marketSnapshot } = edition;
-  const [perspective, setPerspective] = useState<Perspective>("entry");
+  const [perspective, setPerspective] = useState<Perspective | "auto">("auto");
   const [filter, setFilter] = useState<TradeAction | "all">("all");
   const [all, setAll] = useState(false);
   const [opened, setOpened] = useState(() => window.location.hash.slice(1));
-  const current = plans.filter(plan => filter === "all" || plan.action === filter);
+  const automatic=perspective==="auto" && held.size>0;
+  const current = plans.filter(plan => filter === "all" || plan.action === filter)
+    .sort((a,b)=>automatic ? Number(held.has(quoteKey(b.ticker)))-Number(held.has(quoteKey(a.ticker))) : 0);
   const hasMore = current.length > 3;
   const expanded = all || current.slice(3).some(p => planId(p) === opened);
   const rows = expanded ? current : current.slice(0,3);
@@ -85,13 +89,14 @@ export function PlanDesk({ edition, archived, onRead, ref }: PlanDeskProps) {
     <header className="panel-title">
       <h2 id="signals-title"><Icon name="compass" size={24}/>{archived ? "当期建议" : "个股建议"}</h2>
       {hasGuide && <div className="desk-switch" role="group" aria-label="选择持仓情况">
-        <button type="button" aria-pressed={perspective === "entry"} onClick={() => setPerspective("entry")}>还没买</button>
+        {held.size>0&&<button type="button" aria-pressed={automatic} onClick={()=>setPerspective("auto")}>按持仓</button>}
+        <button type="button" aria-pressed={perspective === "entry"||(!held.size&&perspective==="auto")} onClick={() => setPerspective("entry")}>还没买</button>
         <button type="button" aria-pressed={perspective === "holding"} onClick={() => setPerspective("holding")}>已持有</button>
       </div>}
     </header>
     {archived && <p className="past-hint">{edition.date} 截稿时的看法，仅供回看。价格和条件未按今天更新。</p>}
     {!!plans.length && <p className="plan-tip">
-      {plans.every(p => p.state === "waiting") ? "买卖条件尚未确认。" : "计划仍需核实。"}点开看条件和风险。
+      {automatic?"已标记的股票显示持有建议，其他显示入场观察。":"点开看条件、风险和来源。"}条件满足不代表已经交易。
     </p>}
     <div className="plan-rows" aria-live="polite">
       {rows.map(plan => {
@@ -99,8 +104,11 @@ export function PlanDesk({ edition, archived, onRead, ref }: PlanDeskProps) {
         const id = planId(plan);
         const isOpen = opened === id;
         const quote = marketSnapshot?.stocks.find(q => quoteKey(q) === quoteKey(ticker));
-        const view = currentView(plan, perspective);
-        const entryCheck = perspective === "entry" && guide?.entryCheck;
+        const angle = perspective==="auto" ? held.has(quoteKey(ticker)) ? "holding" : "entry" : perspective;
+        const view = currentView(plan, angle);
+        const entryCheck = angle === "entry" && guide?.entryCheck;
+        const verified=plan.since && edition.desk?.checks.find(c=>c.since===plan.since&&c.action===plan.action&&
+          quoteKey(c.ticker)===quoteKey(ticker)&&c.status==="met");
         const planRules = <>
           <div><dt>什么情况才行动</dt><dd><Words>{plan.trigger}</Words></dd></div>
           <div><dt>何时取消</dt><dd><Words>{plan.invalidation}</Words></dd></div>
@@ -110,7 +118,7 @@ export function PlanDesk({ edition, archived, onRead, ref }: PlanDeskProps) {
             <button type="button" aria-controls={id+"-body"} aria-expanded={isOpen} className="plan-button" onClick={() => setOpened(isOpen ? "" : id)}>
               <span className="identity">
                 <SymbolMark ticker={ticker}/>
-                <span><b>{ticker.name}</b><small>{ticker.symbol} · {marketLabel[ticker.market]}</small></span>
+                <span><b>{ticker.name}</b><small>{ticker.symbol} · {automatic?(angle==="holding"?"已持有":"还没买"):marketLabel[ticker.market]}</small></span>
               </span>
               <span className="decision">
                 <span className="decision-line"><strong className={"stance " + action}>{view.label}</strong><small>{horizon}</small></span>
@@ -124,9 +132,9 @@ export function PlanDesk({ edition, archived, onRead, ref }: PlanDeskProps) {
           </h3>
           <div id={id+"-body"} hidden={!isOpen} className="plan-evidence">
             <div className="plan-flags">
-              <span>{planState(plan)} · {horizon}</span>
+              <span>{entryCheck?"入场另看":verified?"原条件已满足，复核是否适用":planState(plan)} · {horizon}</span>
               <span>{entryCheck ? "还没买" : action === "short" ? "进阶情景 · 新手不建议做空" :
-                (action === "add" || action === "reduce" ? "仅限已有仓位 · " : "") + "满足条件后才考虑" + tradeLabel[action]}</span>
+                (action === "add" || action === "reduce" ? "仅限已有仓位 · " : "") + (verified?"复核":"满足条件后才考虑") + tradeLabel[action]}</span>
             </div>
             <dl className="conditions">
               {guide && <div><dt>为什么</dt><dd><Words>{plan.rationale}</Words></dd></div>}
@@ -165,6 +173,8 @@ export function PlanDesk({ edition, archived, onRead, ref }: PlanDeskProps) {
 }
 
 export function Observations({ edition }: { edition: Edition }) {
+  const weekEnd=new Date(Date.parse(edition.date)+7*86400000).toISOString().slice(0,10);
+  const firstLater=edition.calendar.findIndex(c=>c.date>weekEnd);
   return <>
     <section id="calendar" className="panel calendar" aria-labelledby="dates-title">
       <div className="panel-title">
@@ -174,7 +184,7 @@ export function Observations({ edition }: { edition: Edition }) {
       {edition.calendar.length ? <ol className="calendar-list">
         {edition.calendar.map((item, index) => <li key={index}>
           <time dateTime={item.date}>{item.date.slice(0,4) !== edition.date.slice(0,4) && <small>{item.date.slice(0,4)} 年</small>}{shortDate(item.date)}</time>
-          <div><h3>{item.title}</h3><p>{item.focus}</p><SourceLink source={item.source}/></div>
+          <div>{firstLater===index&&<strong className="after-week">一周以后</strong>}<h3>{item.title}</h3><p>{item.focus}</p><SourceLink source={item.source}/></div>
         </li>)}
       </ol> : <p className="panel-empty">暂无已确认的后续事件。</p>}
     </section>

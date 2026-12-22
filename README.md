@@ -36,20 +36,35 @@ npm run dev
 4. **给出能查的条件。** `rationale` 写事实和依据，`trigger` ≤115 字说清核查时间、指标、达标后才考虑的动作；`invalidation` ≤90 字给出何时取消、退出或到期；`risk` ≤90 字说出主要风险。数字附来源、单位、比较基期和计算方法。只用有意义的参照值，不猜目标价、上涨概率或仓位比例。标明观察方法与公司指引的区别。不假定读者持有股票，不把条件当下单指令。
 5. **发稿前**对照原始来源复算、对照两种视角查矛盾，检查价格交易日与新闻日期，按 `lib/reader.ts` 的 `publishSchema` 跑下方 dry-run。旧存档仍按原格式读取。新稿示例见 [12 月 20 日](public/editions/2026-12-20.json)。验证时还要看 `lib/edition.ts` 的 `editionSchema` 以及远端最新脚本；不能用旧版发布脚本跳过检查。
 
+### 跟踪与复盘（12 月 22 日起）
+
+打开首页的「管理持仓」，勾选本期股票或已经加入星标自选的股票。只在这个浏览器保存名称、市场和代码，清空后保存即可删除。没有选择时显示公开的重点研究，不把它当成用户持仓。打开「按持仓」时，有标记的看持有建议，其余看入场观察；切换期号不会用新消息补旧期。没有报价或可比数据的地方保留空缺。
+
+新一期使用 [完整 JSON 示例](public/editions/2026-12-22.json)。旧档原样读取。除原有字段外：
+
+* 每条新闻填 `grade`：S 改变关键判断的进展、A 可能影响几个季度业绩、B 行业动态、C 尚待验证的前沿技术。先分级再按编辑优先级排列，前三条优先。不要为了凑等级夸大消息；C 不关联交易建议。没有产业联系的理论研究仍只在对话中单列。
+* `desk.focus` 按 NVDA、ANT 顺序填写公开研究。填 ticker、benchmark（SOX / IXIC）、可选同行 peer、stance、headline、short、outlook、movement、risk、next、axes、sources。短期股价与长期生意分开。outlook 与各条 axes[].shift 的 better/flat/worse/unknown 均为**相对上期的证据变化**；无新证据保留未变或待验证。movement 比较同日大盘和行业，无法确认原因就直说。每家附具体核实日期、指标、风险、原文；不写任何人的持仓信息。可选 desk.flows 仅用有日期和出处的真实资金数据。
+* `valuation` 只填收盘交易日 session 可对应的同日口径。period 是财务期末，forwardPE 是预期市盈率，ps 是滚动市销率，growth 是单季营收同比（百分数），margin 是近四季毛利率（百分数），fcf 是近四季自由现金流（亿美元），high52 是 52 周内盘中高点（上市不足一年用上市以来）。缺少值用 null，缺整个估值则省略 valuation、填 gap 说明，禁止把旧估值标成新日期。forwardHistory 用同源历年财年末远期市盈率，按年升序；样本不足 3 个不算分位。分位=低于本期的样本数/样本数，不作全历史估计。takeaway 说清估值前提，sources 给出处。个股五日走势由行情脚本生成。
+* 先读上一期及 `public/reviews/YYYY-MM-DD.json`，运行 `npm run review:open`。在 `desk.checks` 按首次期号 since、ticker、action 复核。每个新增条件于下一期首次检查；未确认的每 7 天内至少检查一次。给 reason、source 和 status（waiting 未达到、unknown 查无新披露、met 有证据满足、void 撤回、expired 到期）。仅 met 填实际交易日 metOn；不得靠涨跌或模型猜测触发。沿用相同条件的 tradePlan 填 since 指向原期，不能重复计数；若观察依据、条件或周期实质改变则撤回旧项并新建。已触发仍需追踪失效理由，后续变化写进跟踪和新闻，不抹掉原来的触发记录。
+* `scripts/reviews.mjs` 按首次计划保存原条件、更新证据和基准。从条件满足的常规收盘起，以同市场基准的第 5、20、60 个交易日收盘价计算价格涨跌（非实际交易、不含股息、税费和汇率），再减去基准涨跌得到百分点差。美股用纳斯达克综合指数，港股用恒生指数，沪深按市场选上证或深成指。行情有缺口或发生拆股使基准点不一致时，保留已核对值，不补造后续成绩。每次发布生成独立的复盘快照，已完结记录滚动保留 120 天，旧快照仍可查阅。每周检查误判、失效和缺数原因。
+
 ### 发布步骤
 
-由北京时间 07:00 的晨报任务联网核查新闻并生成当期 JSON。使用 `lib/edition.ts` 的结构（以已发稿件为例），包括 0–10 条新闻、具体标的 `tradePlans`、触发／失效条件和可核实原文。没有证据时不凑数，也不把未触发的看法写成成交指令。只有用于公开网页的内容才能提交。
+北京时间 06:10 开始准备，目标 07:00 可读，07:10 再核验。运行环境需要在线；按实际截稿时间写入 asOf，构建和网络有延迟时标注补发。使用 `lib/edition.ts` 的结构（以已发稿件为例），包括 0–10 条新闻、具体标的 `tradePlans`、触发／失效条件和可核实原文。没有证据时不凑数，也不把未触发的看法写成成交指令。只有用于公开网页的内容才能提交。
 
 给同一事件的后续更新沿用原 `news.id`；同一标的的不同事件使用不同 ID。已核对的出处可选填 `sources[].kind`：`primary` 表示发布方原文或官方文件，`media` 表示媒体报道。转载官方文件不自动算一手，多个链接也不等于多方独立核验。
 
 在已登录且能写入目标仓库的 GitHub CLI 环境中：
 
 ```sh
+npm run review:open
+node scripts/capture-market.mjs /absolute/path/to/draft.json /absolute/path/to/edition.json
 npm run publish:edition -- /absolute/path/to/edition.json --dry-run
-npm run publish:edition -- /absolute/path/to/edition.json
+npm run publish:edition -- /absolute/path/to/edition.json --morning
+npm run check:live -- YYYY-MM-DD
 ```
 
-命令在同一提交中更新源数据与 Pages 发布目录的日期存档和索引，按远端 HEAD 原子提交并读回确认。相同内容可重试；不覆盖更新截稿。发布任务依赖运行环境的 GitHub CLI 登录，部署流程本身不生成新闻。
+运行前同步远端 main，dry-run 校验本机上一期与复盘。--morning 仅限北京时间当天，若提前完成则等待至 06:58:45 再提交以预留构建时间（保留进程并等待）；人工即时更新可去掉该参数。正式发布基于同一远端 HEAD 生成复盘，原子提交 public/、docs/ 两份稿件、两份复盘和两份索引。提交前检查版本，不覆盖后发稿和已发条件。读回仓库后轮询 Pages，核对实际公开的首页、索引、日期、全稿和复盘。超时应先查远端和构建状态，再运行 check:live，勿反复提交。行情缺项、GitHub 读取失败会重试一次，提交结果不明确时先核实 HEAD。只要公开核验未通过，就不报已上线。部署流程本身不生成新闻。
 
 ### 挂载同一期视频
 
@@ -69,4 +84,3 @@ npm run publish:video -- --edition /absolute/edition.json --script /absolute/scr
 ```sh
 node scripts/capture-market.mjs /absolute/path/to/edition.json /absolute/path/to/edition-with-quotes.json
 ```
-

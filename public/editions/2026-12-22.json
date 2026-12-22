@@ -44,7 +44,8 @@
           "kind": "primary",
           "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/default.aspx"
         }
-      ]
+      ],
+      "grade": "S"
     },
     {
       "id": "anthropic-ant-rally-nasdaq100-rebalance-dec18",
@@ -80,7 +81,8 @@
           "kind": "media",
           "url": "https://apnews.com/article/b38ea75d49b6660d3d5aabbbf79791b2"
         }
-      ]
+      ],
+      "grade": "A"
     },
     {
       "id": "claude-opus-sonnet-56-release-dec21",
@@ -141,7 +143,8 @@
           "kind": "primary",
           "url": "https://claude.com/changelog/claude-science-moving-into-claude"
         }
-      ]
+      ],
+      "grade": "A"
     },
     {
       "id": "tianyang-gpu-disclosure-notice-dec21",
@@ -182,7 +185,8 @@
           "kind": "media",
           "url": "https://www.stcn.com/article/detail/4390161.html"
         }
-      ]
+      ],
+      "grade": "A"
     },
     {
       "id": "vistra-amazon-beaver-valley-ppa-dec21",
@@ -223,7 +227,8 @@
           "kind": "primary",
           "url": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126048913/ef20088225_ex99-1.htm"
         }
-      ]
+      ],
+      "grade": "A"
     },
     {
       "id": "kimi-k32-flash-domestic-chip-support-dec22",
@@ -269,7 +274,8 @@
           "kind": "primary",
           "url": "https://static.cninfo.com.cn/finalpage/2026-12-21/1225736289.PDF#page=1"
         }
-      ]
+      ],
+      "grade": "B"
     },
     {
       "id": "inferencex-gb300-kimi-voyager-dec21",
@@ -300,7 +306,8 @@
           "kind": "primary",
           "url": "https://openai.com/index/voyager/"
         }
-      ]
+      ],
+      "grade": "C"
     },
     {
       "id": "minimax-zhipu-hk-connect-flows-dec21",
@@ -341,7 +348,8 @@
           "kind": "media",
           "url": "https://finance.eastmoney.com/a/202612213960338217.html"
         }
-      ]
+      ],
+      "grade": "B"
     },
     {
       "id": "counterpoint-hbm-2027-shipment-shares-dec21",
@@ -367,7 +375,8 @@
           "kind": "primary",
           "url": "https://counterpointresearch.com/en/insights/hbm-2027-samsung-shipment-share-lead"
         }
-      ]
+      ],
+      "grade": "B"
     },
     {
       "id": "guoguang-unusual-trading-openai-dec21",
@@ -398,7 +407,8 @@
           "kind": "media",
           "url": "https://www.stcn.com/article/detail/4390161.html"
         }
-      ]
+      ],
+      "grade": "A"
     }
   ],
   "recommendations": [
@@ -519,7 +529,8 @@
           "kind": "primary",
           "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
         }
-      ]
+      ],
+      "since": "2026-12-21"
     },
     {
       "action": "long",
@@ -556,7 +567,8 @@
           "kind": "primary",
           "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/googexhibit991q32026.htm"
         }
-      ]
+      ],
+      "since": "2026-12-21"
     }
   ],
   "calendar": [
@@ -962,7 +974,29 @@
           "label": "Yahoo Finance · 常规收盘",
           "url": "https://finance.yahoo.com/quote/NVDA/history/"
         },
-        "currency": "USD"
+        "currency": "USD",
+        "history": [
+          {
+            "tradeDate": "2026-12-15",
+            "close": 119.22
+          },
+          {
+            "tradeDate": "2026-12-16",
+            "close": 123.28
+          },
+          {
+            "tradeDate": "2026-12-17",
+            "close": 137.77
+          },
+          {
+            "tradeDate": "2026-12-18",
+            "close": 141.22
+          },
+          {
+            "tradeDate": "2026-12-21",
+            "close": 141.44
+          }
+        ]
       },
       {
         "symbol": "AMD",
@@ -974,7 +1008,29 @@
           "label": "Yahoo Finance · 常规收盘",
           "url": "https://finance.yahoo.com/quote/AMD/history/"
         },
-        "currency": "USD"
+        "currency": "USD",
+        "history": [
+          {
+            "tradeDate": "2026-12-15",
+            "close": 415.79
+          },
+          {
+            "tradeDate": "2026-12-16",
+            "close": 454.45
+          },
+          {
+            "tradeDate": "2026-12-17",
+            "close": 507.18
+          },
+          {
+            "tradeDate": "2026-12-18",
+            "close": 512.84
+          },
+          {
+            "tradeDate": "2026-12-21",
+            "close": 504.94
+          }
+        ]
       },
       {
         "symbol": "ANT",
@@ -986,7 +1042,29 @@
           "label": "Yahoo Finance · 常规收盘",
           "url": "https://finance.yahoo.com/quote/ANT/history/"
         },
-        "currency": "USD"
+        "currency": "USD",
+        "history": [
+          {
+            "tradeDate": "2026-12-15",
+            "close": 129.22
+          },
+          {
+            "tradeDate": "2026-12-16",
+            "close": 131.4
+          },
+          {
+            "tradeDate": "2026-12-17",
+            "close": 137.5
+          },
+          {
+            "tradeDate": "2026-12-18",
+            "close": 155.07
+          },
+          {
+            "tradeDate": "2026-12-21",
+            "close": 148.5
+          }
+        ]
       },
       {
         "symbol": "GOOGL",
@@ -998,7 +1076,29 @@
           "label": "Yahoo Finance · 常规收盘",
           "url": "https://finance.yahoo.com/quote/GOOGL/history/"
         },
-        "currency": "USD"
+        "currency": "USD",
+        "history": [
+          {
+            "tradeDate": "2026-12-15",
+            "close": 262.57
+          },
+          {
+            "tradeDate": "2026-12-16",
+            "close": 266
+          },
+          {
+            "tradeDate": "2026-12-17",
+            "close": 279.92
+          },
+          {
+            "tradeDate": "2026-12-18",
+            "close": 282.49
+          },
+          {
+            "tradeDate": "2026-12-21",
+            "close": 290.16
+          }
+        ]
       },
       {
         "symbol": "AMZN",
@@ -1010,7 +1110,29 @@
           "label": "Yahoo Finance · 常规收盘",
           "url": "https://finance.yahoo.com/quote/AMZN/history/"
         },
-        "currency": "USD"
+        "currency": "USD",
+        "history": [
+          {
+            "tradeDate": "2026-12-15",
+            "close": 250.87
+          },
+          {
+            "tradeDate": "2026-12-16",
+            "close": 250.29
+          },
+          {
+            "tradeDate": "2026-12-17",
+            "close": 259.43
+          },
+          {
+            "tradeDate": "2026-12-18",
+            "close": 264.38
+          },
+          {
+            "tradeDate": "2026-12-21",
+            "close": 269.62
+          }
+        ]
       },
       {
         "symbol": "MSFT",
@@ -1022,7 +1144,29 @@
           "label": "Yahoo Finance · 常规收盘",
           "url": "https://finance.yahoo.com/quote/MSFT/history/"
         },
-        "currency": "USD"
+        "currency": "USD",
+        "history": [
+          {
+            "tradeDate": "2026-12-15",
+            "close": 422.28
+          },
+          {
+            "tradeDate": "2026-12-16",
+            "close": 422.29
+          },
+          {
+            "tradeDate": "2026-12-17",
+            "close": 439.2
+          },
+          {
+            "tradeDate": "2026-12-18",
+            "close": 452.15
+          },
+          {
+            "tradeDate": "2026-12-21",
+            "close": 458.76
+          }
+        ]
       },
       {
         "symbol": "300872",
@@ -1034,7 +1178,29 @@
           "label": "东方财富 · 个股收盘行情",
           "url": "https://quote.eastmoney.com/sz300872.html"
         },
-        "currency": "CNY"
+        "currency": "CNY",
+        "history": [
+          {
+            "tradeDate": "2026-12-15",
+            "close": 10.11
+          },
+          {
+            "tradeDate": "2026-12-16",
+            "close": 10.12
+          },
+          {
+            "tradeDate": "2026-12-17",
+            "close": 10.26
+          },
+          {
+            "tradeDate": "2026-12-18",
+            "close": 10.27
+          },
+          {
+            "tradeDate": "2026-12-21",
+            "close": 11.17
+          }
+        ]
       },
       {
         "symbol": "VST",
@@ -1046,7 +1212,29 @@
           "label": "Yahoo Finance · 常规收盘",
           "url": "https://finance.yahoo.com/quote/VST/history/"
         },
-        "currency": "USD"
+        "currency": "USD",
+        "history": [
+          {
+            "tradeDate": "2026-12-15",
+            "close": 129.42
+          },
+          {
+            "tradeDate": "2026-12-16",
+            "close": 130.27
+          },
+          {
+            "tradeDate": "2026-12-17",
+            "close": 135.5
+          },
+          {
+            "tradeDate": "2026-12-18",
+            "close": 139.86
+          },
+          {
+            "tradeDate": "2026-12-21",
+            "close": 148.9
+          }
+        ]
       },
       {
         "symbol": "XE",
@@ -1058,7 +1246,29 @@
           "label": "Yahoo Finance · 常规收盘",
           "url": "https://finance.yahoo.com/quote/XE/history/"
         },
-        "currency": "USD"
+        "currency": "USD",
+        "history": [
+          {
+            "tradeDate": "2026-12-15",
+            "close": 8.64
+          },
+          {
+            "tradeDate": "2026-12-16",
+            "close": 8.3
+          },
+          {
+            "tradeDate": "2026-12-17",
+            "close": 8.78
+          },
+          {
+            "tradeDate": "2026-12-18",
+            "close": 9.51
+          },
+          {
+            "tradeDate": "2026-12-21",
+            "close": 10.39
+          }
+        ]
       },
       {
         "symbol": "09988",
@@ -1070,7 +1280,29 @@
           "label": "东方财富 · 个股收盘行情",
           "url": "https://quote.eastmoney.com/hk09988.html"
         },
-        "currency": "HKD"
+        "currency": "HKD",
+        "history": [
+          {
+            "tradeDate": "2026-12-15",
+            "close": 83.75
+          },
+          {
+            "tradeDate": "2026-12-16",
+            "close": 82.1
+          },
+          {
+            "tradeDate": "2026-12-17",
+            "close": 82
+          },
+          {
+            "tradeDate": "2026-12-18",
+            "close": 81.45
+          },
+          {
+            "tradeDate": "2026-12-21",
+            "close": 84.45
+          }
+        ]
       },
       {
         "symbol": "300146",
@@ -1082,7 +1314,29 @@
           "label": "东方财富 · 个股收盘行情",
           "url": "https://quote.eastmoney.com/sz300146.html"
         },
-        "currency": "CNY"
+        "currency": "CNY",
+        "history": [
+          {
+            "tradeDate": "2026-12-15",
+            "close": 10.72
+          },
+          {
+            "tradeDate": "2026-12-16",
+            "close": 10.56
+          },
+          {
+            "tradeDate": "2026-12-17",
+            "close": 10.46
+          },
+          {
+            "tradeDate": "2026-12-18",
+            "close": 10.46
+          },
+          {
+            "tradeDate": "2026-12-21",
+            "close": 10.69
+          }
+        ]
       },
       {
         "symbol": "00100",
@@ -1094,7 +1348,29 @@
           "label": "东方财富 · 个股收盘行情",
           "url": "https://quote.eastmoney.com/hk00100.html"
         },
-        "currency": "HKD"
+        "currency": "HKD",
+        "history": [
+          {
+            "tradeDate": "2026-12-15",
+            "close": 193
+          },
+          {
+            "tradeDate": "2026-12-16",
+            "close": 204
+          },
+          {
+            "tradeDate": "2026-12-17",
+            "close": 215.2
+          },
+          {
+            "tradeDate": "2026-12-18",
+            "close": 218.8
+          },
+          {
+            "tradeDate": "2026-12-21",
+            "close": 247.6
+          }
+        ]
       },
       {
         "symbol": "02513",
@@ -1106,7 +1382,29 @@
           "label": "东方财富 · 个股收盘行情",
           "url": "https://quote.eastmoney.com/hk02513.html"
         },
-        "currency": "HKD"
+        "currency": "HKD",
+        "history": [
+          {
+            "tradeDate": "2026-12-15",
+            "close": 430
+          },
+          {
+            "tradeDate": "2026-12-16",
+            "close": 441.8
+          },
+          {
+            "tradeDate": "2026-12-17",
+            "close": 475.8
+          },
+          {
+            "tradeDate": "2026-12-18",
+            "close": 510
+          },
+          {
+            "tradeDate": "2026-12-21",
+            "close": 565
+          }
+        ]
       },
       {
         "symbol": "MU",
@@ -1118,7 +1416,29 @@
           "label": "Yahoo Finance · 常规收盘",
           "url": "https://finance.yahoo.com/quote/MU/history/"
         },
-        "currency": "USD"
+        "currency": "USD",
+        "history": [
+          {
+            "tradeDate": "2026-12-15",
+            "close": 743.26
+          },
+          {
+            "tradeDate": "2026-12-16",
+            "close": 801.79
+          },
+          {
+            "tradeDate": "2026-12-17",
+            "close": 859.81
+          },
+          {
+            "tradeDate": "2026-12-18",
+            "close": 806.37
+          },
+          {
+            "tradeDate": "2026-12-21",
+            "close": 800
+          }
+        ]
       },
       {
         "symbol": "002045",
@@ -1130,8 +1450,347 @@
           "label": "东方财富 · 个股收盘行情",
           "url": "https://quote.eastmoney.com/sz002045.html"
         },
-        "currency": "CNY"
+        "currency": "CNY",
+        "history": [
+          {
+            "tradeDate": "2026-12-15",
+            "close": 10.12
+          },
+          {
+            "tradeDate": "2026-12-16",
+            "close": 11.13
+          },
+          {
+            "tradeDate": "2026-12-17",
+            "close": 12.24
+          },
+          {
+            "tradeDate": "2026-12-18",
+            "close": 13.46
+          },
+          {
+            "tradeDate": "2026-12-21",
+            "close": 14.81
+          }
+        ]
       }
     ]
+  },
+  "desk": {
+    "focus": [
+      {
+        "ticker": {
+          "symbol": "NVDA",
+          "name": "英伟达",
+          "market": "US"
+        },
+        "benchmark": "SOX",
+        "peer": {
+          "symbol": "AMD",
+          "name": "AMD",
+          "market": "US"
+        },
+        "stance": "持有观察",
+        "headline": "美国两院通过出口法案，交货影响还没确定。",
+        "short": "出口审查趋严",
+        "outlook": "flat",
+        "movement": "英伟达小涨，同行 AMD 下跌。当天股价比芯片板块更稳，但没有查到足以单独解释涨幅的公告。众议院在美东 16:33 投票，当时已经收盘。",
+        "risk": "审批拖慢交货，或者大客户改用自研芯片，都会影响后续订单。",
+        "next": "23 日早看签署进度。下一份财报核对季度收入 1,300 亿美元和毛利率 71% 两条观察线。",
+        "axes": [
+          {
+            "label": "数据中心订单",
+            "shift": "flat",
+            "note": "上季数据中心收入 1,076 亿美元，尚未核实大客户因这次法案取消订单。"
+          },
+          {
+            "label": "交付与出口",
+            "shift": "worse",
+            "note": "美国两院通过出口法案，部分许可需提前报送；签署、实施范围和实际延误仍待确认。"
+          },
+          {
+            "label": "毛利率",
+            "shift": "flat",
+            "note": "上季为 74.8%，公司预计本季为 71% 至 72%。下一次要看实际值和下降原因。"
+          },
+          {
+            "label": "自研芯片与替代",
+            "shift": "unknown",
+            "note": "Kimi 新版适配昇腾和真武，尚无采购规模，暂不据此判断英伟达丢掉多少份额。"
+          },
+          {
+            "label": "换机需求",
+            "shift": "unknown",
+            "note": "单项软件测试显示旧设备潜力，等同等优化下的对比和云厂商实际采购。"
+          }
+        ],
+        "valuation": {
+          "session": "2026-12-21",
+          "period": "2026-10-25",
+          "forwardPE": 9.81,
+          "ps": 9.41,
+          "forwardHistory": [
+            {
+              "year": 2022,
+              "value": 45.52
+            },
+            {
+              "year": 2023,
+              "value": 52.57
+            },
+            {
+              "year": 2024,
+              "value": 31.19
+            },
+            {
+              "year": 2025,
+              "value": 36.24
+            },
+            {
+              "year": 2026,
+              "value": 26.73
+            }
+          ],
+          "growth": 103.21,
+          "margin": 74.92,
+          "fcf": 1487.2,
+          "high52": 243.37,
+          "takeaway": "按分析师预期盈利计算，估值低于过去五个财年末。但如果交货推迟、盈利预期下调，这个倍数会变高。先核实订单。",
+          "sources": [
+            {
+              "kind": "media",
+              "label": "Stock Analysis｜估值及近四季财务数据",
+              "url": "https://stockanalysis.com/stocks/nvda/statistics/"
+            },
+            {
+              "kind": "media",
+              "label": "Stock Analysis｜季度收入同比",
+              "url": "https://stockanalysis.com/stocks/nvda/revenue/"
+            },
+            {
+              "kind": "media",
+              "label": "Stock Analysis｜52 周价格区间",
+              "url": "https://stockanalysis.com/stocks/nvda/"
+            },
+            {
+              "kind": "media",
+              "label": "Stock Analysis｜历年财年末估值",
+              "url": "https://stockanalysis.com/stocks/nvda/financials/ratios/"
+            }
+          ]
+        },
+        "sources": [
+          {
+            "label": "英伟达｜2027 财年三季度业绩及四季度预期",
+            "kind": "primary",
+            "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/default.aspx"
+          },
+          {
+            "label": "美国政府出版局｜S.6088 许可范围与提前报送条款",
+            "kind": "primary",
+            "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088es/xhtml/BILLS-119s6088es.html"
+          },
+          {
+            "label": "美国众议院｜S.6088 唱名表决和美东时间",
+            "kind": "primary",
+            "url": "https://clerk.house.gov/Votes/2026382"
+          },
+          {
+            "label": "月之暗面｜Kimi K3.2 Flash 适配芯片与开放计划",
+            "kind": "primary",
+            "url": "https://www.kimi.com/en/blog/kimi-k3-2-flash"
+          },
+          {
+            "label": "SemiAnalysis｜InferenceX 测试数据和比较条件",
+            "kind": "primary",
+            "url": "https://inferencex.semianalysis.com/news/2026-12-21-kimi-k31-pro-gb300-gpt-ada"
+          }
+        ]
+      },
+      {
+        "ticker": {
+          "symbol": "ANT",
+          "name": "Anthropic",
+          "market": "US"
+        },
+        "benchmark": "IXIC",
+        "stance": "长线先观察",
+        "headline": "短线减持条件已满足，企业续费还没新数据。",
+        "short": "入指首日回落",
+        "outlook": "flat",
+        "movement": "纳斯达克综合指数上涨，ANT 却下跌。当天纳入纳斯达克 100 指数，成交约 2.31 亿股。指数调整可能影响买卖，但没有证据确认是哪些资金在卖，也没证据表明企业客户大量流失。",
+        "risk": "市销率高，若客户增长放慢或算力成本上升，股价可能继续承压。",
+        "next": "23、24 日 05:00 复核收盘是否均高于 155.07 美元。长期看付费大客户和续费。",
+        "axes": [
+          {
+            "label": "企业客户",
+            "shift": "flat",
+            "note": "截至 9 月底，过去一年贡献至少 10 万美元收入的客户超过 11,900 家。本期未核实新的续费数据。"
+          },
+          {
+            "label": "模型竞争力",
+            "shift": "better",
+            "note": "新版 Opus 医疗答题成绩从 71.4% 提升至 76.7%，这项测试不代表临床疗效。"
+          },
+          {
+            "label": "价格与成本",
+            "shift": "unknown",
+            "note": "文本单价未变，默认设置下 Sonnet 的单次编程任务费用约高一成。客户账单与公司算力成本要分开看。"
+          },
+          {
+            "label": "盈利能力",
+            "shift": "flat",
+            "note": "近四季自由现金流为正，营业利润仍为负。等下一次披露，看收入能否覆盖服务和研发开支。"
+          },
+          {
+            "label": "Claude Science",
+            "shift": "flat",
+            "note": "独立企业应用计划在 1 月 8 日迁入 Claude。跟踪药企续约金额和实际使用。"
+          },
+          {
+            "label": "Mithril 制药",
+            "shift": "flat",
+            "note": "已有小鼠实验，尚未确认人体试验。进展顺利才可能在 2028 年底具备人体试验条件。"
+          }
+        ],
+        "valuation": {
+          "session": "2026-12-21",
+          "period": "2026-09-30",
+          "forwardPE": null,
+          "ps": 57.58,
+          "forwardHistory": [],
+          "growth": 1126.92,
+          "margin": 22.26,
+          "fcf": 50.1,
+          "high52": 155.99,
+          "takeaway": "市值约为过去一年收入的 58 倍，市场对增长要求很高。上年同期收入基数小，别把这次增速直接套到明年。上市时间短，缺少可比的历年估值。",
+          "sources": [
+            {
+              "kind": "media",
+              "label": "Stock Analysis｜估值及近四季财务数据",
+              "url": "https://stockanalysis.com/stocks/ant/statistics/"
+            },
+            {
+              "kind": "media",
+              "label": "Stock Analysis｜季度收入同比",
+              "url": "https://stockanalysis.com/stocks/ant/revenue/"
+            },
+            {
+              "kind": "media",
+              "label": "Stock Analysis｜52 周价格区间",
+              "url": "https://stockanalysis.com/stocks/ant/"
+            }
+          ]
+        },
+        "sources": [
+          {
+            "label": "MarketMinute｜ANT 每日收盘、最低价与成交股数",
+            "kind": "media",
+            "url": "https://wbng.marketminute.com/quote/NQ%3AANT/historical"
+          },
+          {
+            "label": "纳斯达克｜Anthropic 纳入纳斯达克 100 指数的生效日",
+            "kind": "primary",
+            "url": "https://ir.nasdaq.com/news-releases/news-release-details/anthropic-pbc-join-nasdaq-100-indexr-inclusion-coincide-annual"
+          },
+          {
+            "label": "Anthropic 招股书｜截至 9 月底的付费客户数据",
+            "kind": "primary",
+            "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm"
+          },
+          {
+            "label": "Anthropic｜5.6 版价格、医疗测试和单项任务成本",
+            "kind": "primary",
+            "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+          },
+          {
+            "label": "Claude 更新说明｜Claude Science 迁移安排",
+            "kind": "primary",
+            "url": "https://claude.com/changelog/claude-science-moving-into-claude"
+          },
+          {
+            "label": "Anthropic｜Mithril 小鼠实验与临床前研究",
+            "kind": "primary",
+            "url": "https://www.anthropic.com/research/early-progress-drug-development"
+          }
+        ]
+      }
+    ],
+    "checks": [
+      {
+        "since": "2026-12-21",
+        "ticker": {
+          "symbol": "ANT",
+          "name": "Anthropic",
+          "market": "US"
+        },
+        "action": "reduce",
+        "status": "met",
+        "reason": "收盘 148.50 美元，低于 155.07；成交约 2.31 亿股，高于 1.54 亿股。只复核因纳入指数而买的短线部分。",
+        "source": {
+          "label": "MarketMinute｜ANT 每日收盘、最低价与成交股数",
+          "kind": "media",
+          "url": "https://wbng.marketminute.com/quote/NQ%3AANT/historical"
+        },
+        "metOn": "2026-12-21"
+      },
+      {
+        "since": "2026-12-21",
+        "ticker": {
+          "symbol": "GOOGL",
+          "name": "Alphabet（谷歌）",
+          "market": "US"
+        },
+        "action": "long",
+        "status": "waiting",
+        "reason": "新版 Claude 上线，但谷歌云季度收入和营业利润率都还没更新。",
+        "source": {
+          "label": "Alphabet 向美国证监会提交的三季报｜谷歌云收入和营业利润",
+          "kind": "primary",
+          "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/googexhibit991q32026.htm"
+        }
+      },
+      {
+        "since": "2026-12-21",
+        "ticker": {
+          "symbol": "002236",
+          "market": "CN",
+          "name": "大华股份"
+        },
+        "action": "add",
+        "status": "waiting",
+        "reason": "目前核实到中标，签约、首批验收和收款仍待确认。",
+        "source": {
+          "kind": "primary",
+          "label": "大华股份｜中标通知",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-12-22/1225737415.PDF"
+        }
+      },
+      {
+        "since": "2026-12-21",
+        "ticker": {
+          "symbol": "300872",
+          "name": "天阳科技",
+          "market": "CN"
+        },
+        "action": "add",
+        "status": "void",
+        "reason": "补核监管告知书后暂停原计划。采购披露不完整，原订单验收和回款仍在等。",
+        "source": {
+          "label": "天阳科技｜收到西藏证监局行政处罚事先告知书",
+          "kind": "primary",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-12-22/1225737465.PDF#page=1"
+        }
+      }
+    ],
+    "flows": {
+      "date": "2026-12-21",
+      "text": "港股通净买入 MiniMax 约 4.30 亿港元，净卖出智谱约 5.28 亿港元。两只股票都上涨，内地资金只反映部分买卖。",
+      "source": {
+        "label": "港交所｜12 月 21 日沪深港股通十大成交活跃股原始数据",
+        "kind": "primary",
+        "url": "https://www.hkex.com.hk/eng/csm/DailyStat/data_tab_daily_20261221e.js"
+      }
+    }
   }
 }

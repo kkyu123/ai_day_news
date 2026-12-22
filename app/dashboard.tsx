@@ -1,12 +1,15 @@
 import React, { useCallback, useEffect, useRef, useState } from "react";
 import { NewsDesk, SearchGlyph, focusNewsSearch } from "./news-desk";
 import { EditionVideoPanel, type LoadEditionVideo } from "./edition-video";
-import { type StoryMatch, type Ticker } from "../lib/news-filter";
+import { orderedNews, type StoryMatch, type Ticker } from "../lib/news-filter";
 import {
   beijingClock, beijingDate, directionLabel, marketLabel, quoteKey,
   type DashboardData, type Edition, type TradePlan,
 } from "../lib/edition";
 import { planId } from "../lib/reader";
+import { gradeText } from "../lib/focus";
+import { FocusDesk, usePositions } from "./focus";
+import { Reviews } from "./review";
 import { Dictionary, DictionaryButton, Words } from "./words";
 import { MarketPanel, Observations, PlanDesk } from "./brief-panels";
 import { ClosingPrice, Icon, shortDate, SourceLink } from "./shared";
@@ -41,6 +44,7 @@ function Article({ row, currentDate, compact, watched, toggleWatch, canAddWatch,
   return <article className={"article panel" + (compact ? " article-compact" : "")} id={id} aria-labelledby={id + "-title"}>
     <header className="article-meta">
       <span className="article-rank">{String(rank).padStart(2, "0")}</span>
+      {item.grade && <span className={"grade grade-"+item.grade}>{item.grade} · {gradeText[item.grade]}</span>}
       <span className={"impact " + item.direction}><Icon size={14} name={item.direction}/>{directionLabel[item.direction]}</span>
       <span>{item.sector}</span>
       {item.stage && <span className="stage">{item.stage}</span>}
@@ -173,6 +177,8 @@ export default function Dashboard({
   }, []);
 
   const edition = data.edition;
+  const positions=usePositions();
+  const held=new Set(positions.items.map(quoteKey));
 
   const displayDate = edition?.date || selected || localToday;
   const archived = !!edition && (edition.date !== data.dates[0] || edition.date !== localToday);
@@ -180,6 +186,7 @@ export default function Dashboard({
   const openPlan = useRef<(plan: TradePlan) => void>(null);
   const revealNews = (id: string) => { readStory.current?.(); goTo("news-" + id); };
 
+  const revealPlan = (plan: TradePlan) => { openPlan.current?.(plan); goTo(planId(plan)); };
   return <Dictionary>
     <a className="skip-link" href="#news">跳到要闻</a>
     <header className="site-header">
@@ -188,8 +195,10 @@ export default function Dashboard({
           <img width="36" height="36" src="./favicon.svg" alt=""/><strong>AI 股市晨报</strong>
         </a>
         <nav aria-label="栏目">
-          <a href="#signals">个股建议</a><a href="#news">新闻解读</a>
-          <a href="#market">大盘行情</a><a href="#calendar">关注日历</a>
+          {edition?.desk&&<a href="#focus">重点跟踪</a>}
+          <a href="#signals"><span className="nav-extra">个股</span>建议</a><a href="#news">新闻<span className="nav-extra">解读</span></a>
+          {edition?.desk&&<a href="#review"><span className="nav-extra">建议</span>复盘</a>}
+          <a href="#market">大盘<span className="nav-extra">行情</span></a><a href="#calendar"><span className="nav-extra">关注</span>日历</a>
         </nav>
         <div className="tools">
           <button type="button" className="round-tool" onClick={focusNewsSearch} aria-label="搜索新闻" title="搜索新闻 (Ctrl + K)"><SearchGlyph/></button>
@@ -208,8 +217,9 @@ export default function Dashboard({
         </div>
       </div>
     </header>
-    <main className="shell">
+    <main className={"shell"+(edition?.desk?" has-desk":"")}>
       {message && <p className="read-warning" role="status">{message}</p>}
+      {edition && !selected && edition.date<localToday && <p className="read-warning" role="status">今天的晨报还未上线，以下是 {edition.date} 的存档。<button type="button" disabled={loading} onClick={()=>void refresh("","user")}>检查更新 ↻</button></p>}
       <section className="hero" aria-labelledby="brief-title">
         <div className="hero-copy">
           <div className="hero-date">
@@ -218,7 +228,8 @@ export default function Dashboard({
             <span>{edition ? beijingClock(edition.asOf) + " 截稿" : "每天 07:00"} · 北京时间</span>
             {archived && <b>历史回看</b>}
           </div>
-          <h1 id="brief-title">{edition?.headline || (selected ? "这天还没有晨报" : "AI 股市晨报")}</h1>
+          <h1 id="brief-title">{edition?.headline.includes("？")&&edition.headline.indexOf("？")<edition.headline.length-1?
+            <>{edition.headline.slice(0,edition.headline.indexOf("？")+1)}<span className="headline-end">{edition.headline.slice(edition.headline.indexOf("？")+1)}</span></>:edition?.headline || (selected ? "这天还没有晨报" : "AI 股市晨报")}</h1>
           <p>{edition?.summary ? <Words>{edition.summary}</Words> : (unavailable && message ? "刷新后再试，或切换到其他日期。" : "挑出影响美股、A 股和港股的 AI 消息，说明哪些值得跟踪、哪些不必急着做决定。")}</p>
           {edition ? <div className="hero-actions">
             <a className="primary-action" href="#news">阅读 {edition.news.length} 条新闻 <Icon name="next" size={17}/></a>
@@ -226,20 +237,22 @@ export default function Dashboard({
           </div> : <button type="button" className="primary-action" onClick={() => void refresh("", "user")} disabled={loading}>查看最新一期</button>}
         </div>
       </section>
+      {edition&&<FocusDesk issue={edition} positions={positions} archived={archived} onPlan={revealPlan} onRead={revealNews} key={edition.date}/>}
       <EditionVideoPanel edition={edition} loadVideo={loadVideo}/>
       {edition && <div className="content-grid">
         <div className="reading-column">
-          <PlanDesk ref={openPlan} key={edition.date} edition={edition} archived={archived} onRead={revealNews}/>
+          {edition.desk&&<Reviews key={edition.asOf} issue={edition}/>}
+          <PlanDesk held={held} ref={openPlan} key={edition.date+":"+positions.items.map(quoteKey).join()} edition={edition} archived={archived} onRead={revealNews}/>
           <NewsDesk ref={readStory} edition={edition} dates={data.dates} loadArchive={readArchive}
             renderStory={(row, options) => <Article row={row} currentDate={edition.date} {...options}
-              onPlan={plan => { openPlan.current?.(plan); goTo(planId(plan)); }}/>}/>
+              onPlan={revealPlan}/>}/>
         </div>
         <aside className="aside" key={edition.date} aria-label="市场与日历">
-          <MarketPanel snapshot={edition.marketSnapshot}/>
+          <MarketPanel snapshot={edition.marketSnapshot} flows={edition.desk?.flows}/>
           <Observations edition={edition}/>
           {edition.news.length > 0 && <section className="panel issue-links" aria-label="本期新闻目录">
             <div className="panel-title"><h2><Icon name="article" size={21}/>本期目录</h2><a href="#signals">回到建议 ↑</a></div>
-            <ol>{edition.news.map((item,i) => <li key={item.id}>
+            <ol>{orderedNews(edition).map((item,i) => <li key={item.id}>
               <a href={"#news-" + item.id} onClick={e => {e.preventDefault(); revealNews(item.id);}}>
                 <span>{String(i+1).padStart(2,"0")}</span>{item.title}
               </a>
@@ -249,7 +262,7 @@ export default function Dashboard({
       </div>}
       <footer className="footer">
         <a href="#brief-title">回到晨报顶部 ↑</a>
-        <p>每日北京时间 07:00 更新 · 建议基于截稿时的资料，未结合个人仓位、投资期限或风险承受能力。</p>
+        <p>目标更新时间为北京时间 07:00，实际截稿时间见页首。 建议基于截稿时的资料，未结合个人仓位、投资期限或风险承受能力。</p>
       </footer>
     </main>
   </Dictionary>;

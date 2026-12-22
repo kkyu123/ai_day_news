@@ -9,6 +9,7 @@ import "../app/glass.css";
 import "../app/market.css";
 import "../app/news-desk.css";
 import "../app/edition-video.css";
+import "../app/investor.css";
 
 const base = new URL("./editions/", location.href);
 const manifestSchema = z.object({ dates: z.array(dateSchema).max(366) }).strict();

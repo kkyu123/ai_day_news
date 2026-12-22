@@ -8,6 +8,18 @@ export const publishSchema = editionSchema.superRefine((issue, ctx) => {
   const short = (text: string, limit: number, ...path: (string | number)[]) => {
     if (text.length > limit) check(path, "简读内容限 " + limit + " 字，补充信息请放进详情");
   };
+  if (issue.date >= "2026-12-23" || issue.desk) {
+    if (!issue.desk) check(["desk"],"请按新版跟踪本期两只重点股票和以往建议");
+    issue.news.forEach((n,i) => { if (!n.grade) check(["news",i,"grade"],"请标明新闻重要程度 S / A / B / C"); });
+    for (const item of issue.desk?.focus ?? []) {
+      const stock=issue.marketSnapshot?.stocks.find(q=>q.market===item.ticker.market && q.symbol===item.ticker.symbol);
+      const index=issue.marketSnapshot?.indices.find(i=>i.market===item.ticker.market && i.symbol===item.benchmark);
+      if (!stock || !index || stock.tradeDate!==index.tradeDate) check(["marketSnapshot"],"重点股票和对照指数需有同一交易日的常规收盘");
+    }
+    for (const p of issue.tradePlans) {
+      if (issue.news.find(n=>n.id===p.guide?.newsId)?.grade==="C") check(["tradePlans"],"前沿研究不得直接生成交易计划");
+    }
+  }
   short(issue.headline, 36, "headline");
   short(issue.summary, 125, "summary");
   issue.news.forEach((story, i) => {

@@ -94,7 +94,7 @@ export function parseEastmoneyClose(raw, feed, end, includeHistory = false) {
   return sorted.length ? { ...sorted[0], ...indexHistory(sorted.map(r => [r.tradeDate, r.close]), includeHistory) } : null;
 }
 
-async function fetchAll(jobs) {
+export async function fetchAll(jobs) {
   if (process.platform === "win32") {
     const ps = fileURLToPath(new URL("./market-http.ps1",import.meta.url));
     const r = spawnSync("pwsh",["-NoProfile","-NonInteractive","-File",ps],{
@@ -116,10 +116,21 @@ async function fetchAll(jobs) {
   return result;
 }
 
+export async function fetchWithRetry(jobs) {
+  const result=await fetchAll(jobs);
+  const missing=jobs.filter(j=>!result.get(j.url));
+  if(missing.length){
+    const retry=await fetchAll(missing);
+    for(const [url,data] of retry) if(data) result.set(url,data);
+  }
+  return result;
+}
+
 export async function captureMarketSnapshot(edition, warn = console.error) {
   const asOf = new Date(edition.asOf);
   const stocks = new Map();
-  for (const {market,symbol} of [...edition.news.flatMap(n=>n.tickers), ...edition.tradePlans.map(p=>p.ticker)]) {
+  for (const {market,symbol} of [...edition.news.flatMap(n=>n.tickers), ...edition.tradePlans.map(p=>p.ticker),
+    ...(edition.desk?.focus ?? []).flatMap(f=>f.peer ? [f.ticker,f.peer]:[f.ticker])]) {
     if (!Object.hasOwn(currency,market)) continue;
     const key = quoteKey({market,symbol}), canonical = key.slice(3);
     if (market !== "US" && !/^\d{5,6}$/.test(canonical)) continue;
@@ -130,12 +141,13 @@ export async function captureMarketSnapshot(edition, warn = console.error) {
     const end = lastEligibleDate(asOf,q.market);
     return { ...q, end, url:urlFor({...q,end}) };
   });
-  const results = await fetchAll(jobs);
+  const results = await fetchWithRetry(jobs);
   const snapshot = { asOf:edition.asOf, indices:[], stocks:[] };
   for (const job of jobs) {
     const { market, symbol, name, feed, end, url } = job;
     const raw = results.get(url);
-    const value = market === "US" ? parseUsClose(raw,feed,end,asOf,!!name) : parseEastmoneyClose(raw,feed,end,!!name);
+    const history = !!name || !!edition.desk;
+    const value = market === "US" ? parseUsClose(raw,feed,end,asOf,history) : parseEastmoneyClose(raw,feed,end,history);
     if (!value || value.tradeDate < shiftDate(end,-12)) { warn("暂无可核实收盘：" + quoteKey(job)); continue; }
     const quote = { market, symbol, ...value, source:sourceFor(job) };
     if (name) snapshot.indices.push({ ...quote, name });

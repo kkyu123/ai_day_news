@@ -56,7 +56,9 @@ export function SymbolMark({ ticker }: { ticker: Ticker }) {
   const id = market + ":" + symbol;
   const letter = name.trim().slice(0, 1).toUpperCase();
   return <span aria-hidden="true" className="symbol-mark" data-symbol={id}>
-    {id === "US:ANT" ? <svg viewBox="0 0 36 30" width="28" fill="currentColor"><path fillRule="evenodd" d="M1 26 11 3h6l10 23h-6l-2-5H9l-2 5Zm10-10h6l-3-7.5ZM21 3h5l10 23h-5.5Z"/></svg>
+    {id === "US:NVDA" ? <svg viewBox="0 0 32 32" width="29" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round">
+        <rect x="6" y="6" width="20" height="20" rx="4"/><path d="M11 3v3m5-3v3m5-3v3m-10 20v3m5-3v3m5-3v3M3 11h3m-3 5h3m-3 5h3m20-10h3m-3 5h3m-3 5h3M11.5 21V11l9 10V11"/>
+      </svg> : id === "US:ANT" ? <svg viewBox="0 0 36 30" width="28" fill="currentColor"><path fillRule="evenodd" d="M1 26 11 3h6l10 23h-6l-2-5H9l-2 5Zm10-10h6l-3-7.5ZM21 3h5l10 23h-5.5Z"/></svg>
       : id === "US:GOOGL" ? <svg viewBox="0 0 24 24" width="26" fill="none" strokeWidth="4.3">
         <path d="M4 8A9 9 0 0 1 18 5.3" stroke="#E84C3D"/><path d="M4.05 16.2A9 9 0 0 1 4 8" stroke="#FCBC05"/>
         <path d="M4 16A9 9 0 0 0 18 18.7" stroke="#34A853"/><path d="M16.8 19.6Q21.5 16.8 21 12H12" stroke="#4285F4"/>

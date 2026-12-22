@@ -1,7 +1,8 @@
 import React, { useEffect, useImperativeHandle, useMemo, useRef, useState } from "react";
 import { Icon } from "./shared";
 import { Words } from "./words";
-import { directionLabel, directions, marketLabel, markets, quoteKey, sectors, type Edition } from "../lib/edition";
+import {gradeText} from "../lib/focus";
+import { grades, directionLabel, directions, marketLabel, markets, quoteKey, sectors, type Edition } from "../lib/edition";
 import {
   defaultNewsFilters, findStories, hasNewsFilters, readNewsQuery, recentIssueDates, readWatchlist,
   watchlistLimit, watchStorageKey, writeNewsQuery,
@@ -122,6 +123,7 @@ export function NewsDesk({ ref, edition, dates, loadArchive, renderStory }: Desk
   const failed = range === "recent" && archiveStatus.key === archiveKey ? archiveStatus.failed : [];
   const results = findStories(issues, filters, watched);
   const distribution = filters.direction === "all" ? results : findStories(issues, { ...filters, direction: "all" }, watched);
+  const tierList= filters.grade==="all"?results:findStories(issues,{...filters,grade:"all"},watched);
   const total = new Set(issues.flatMap(issue => issue.news.map(item => item.id))).size;
   const duplicateCount = results.reduce((count, item) => count + item.previousDates.length, 0);
   const active = hasNewsFilters(filters);
@@ -198,6 +200,11 @@ export function NewsDesk({ ref, edition, dates, loadArchive, renderStory }: Desk
         </details>}
       </div>
 
+      {(issues.some(i=>i.desk)||filters.grade!=="all")&&<div className="grade-bar" role="group" aria-label="按新闻重要性筛选">
+        <button type="button" aria-pressed={filters.grade==="all"} onClick={()=>setFacet("grade","all")}>全部等级</button>
+        {grades.map(g=><button type="button" key={g} aria-pressed={filters.grade===g}
+          onClick={()=>setFacet("grade",filters.grade===g?"all":g)}><b>{g}</b> {gradeText[g]} <small>{tierList.filter(r=>r.item.grade===g).length}</small></button>)}
+      </div>}
       <div className="impact-overview">
         <div role="group" aria-label="消息影响分布与筛选">
           <button type="button" aria-pressed={filters.direction === "all"} onClick={() => setFacet("direction", "all")}>全部 {distribution.length}</button>
@@ -220,7 +227,12 @@ export function NewsDesk({ ref, edition, dates, loadArchive, renderStory }: Desk
 
       {edition?.note && range === "issue" && !active && <p id="editor-note" className="edition-note" hidden={!noteOpen}>{edition.note}</p>}
       {results.length ? <div className={"article-stack" + (view === "list" ? " article-stack-list" : "")}>
-        {results.map(row => <React.Fragment key={row.edition.date + ":" + row.item.id}>{renderStory(row, presentation)}</React.Fragment>)}
+        {results.map((row,i) => <React.Fragment key={row.edition.date + ":" + row.item.id}>
+          {edition?.desk&&!active&&range==="issue"&&
+            (row.item.grade==="C"?(results[i-1]?.item.grade!=="C"&&<h3 className="story-group">前沿技术 · 尚待验证</h3>):
+            i===0?<h3 className="story-group">本期重点</h3>:i===3?<h3 className="story-group">更多要闻</h3>:null)}
+          {renderStory(row, presentation)}
+        </React.Fragment>)}
       </div> : <div className="empty desk-empty">
         <h3>{pending ? "正在检索往期" : filters.watchedOnly && !watchlist.length
           ? "还没有自选标的" : total > 0 ? "没有匹配的要闻" : edition ? "本期暂无可核实要闻" : "这里会显示本期要闻"}</h3>

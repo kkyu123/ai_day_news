@@ -66,14 +66,55 @@ const indexQuoteSchema = z.object({
     ctx.addIssue({ code: "custom", path: ["history"], message: "五日走势须按不同交易日升序排列，末点与当期收盘一致" });
   }
 });
-const stockQuoteSchema = z.object({ ...quotedSession, currency: z.enum(currencies) }).strict();
+const stockQuoteSchema = z.object({ ...quotedSession, currency: z.enum(currencies), history: z.array(closingBar).length(5).optional() }).strict().superRefine((q, ctx) => {
+  if (q.history && (q.history.at(-1)?.tradeDate !== q.tradeDate || q.history.at(-1)?.close !== q.close ||
+      q.history.some((r,i,a) => i && r.tradeDate <= a[i-1].tradeDate))) {
+    ctx.addIssue({ code:"custom", message:"个股走势日期或收盘价错误" });
+  }
+});
 const marketSnapshotSchema = z.object({
   asOf: z.string().datetime({ offset: true }).transform((value) => new Date(value).toISOString()),
   indices: z.array(indexQuoteSchema).min(1).max(24),
   stocks: z.array(stockQuoteSchema).max(80),
 }).strict();
 
+// The desk contains public research only. Holdings live exclusively in the browser.
+export const grades = ["S", "A", "B", "C"] as const;
+const evidence = z.array(sourceSchema).min(1).max(6);
+const multiple = z.number().finite().positive();
+const ratio = z.number().finite();
+const valuationSchema = z.object({
+  session: dateSchema, period: dateSchema,
+  forwardPE: multiple.nullable(), ps: multiple.nullable(),
+  forwardHistory: z.array(z.object({ year: z.number().int(), value: multiple }).strict()).max(10),
+  growth: ratio.nullable(), margin: ratio.nullable(), fcf: ratio.nullable(),
+  high52: multiple.nullable(), takeaway: line(130), sources: evidence,
+}).strict();
+export const shifts = ["better", "flat", "worse", "unknown"] as const;
+const shiftSchema = z.enum(shifts);
+const focusSchema = z.object({
+  ticker: tickerSchema, benchmark: line(24), peer: tickerSchema.optional(),
+  stance: line(12), headline: line(68), short: line(28), outlook: shiftSchema,
+  movement: line(160), risk: line(80), next: line(96),
+  axes: z.array(z.object({ label: line(14), shift: shiftSchema, note: line(115) }).strict()).min(1).max(8),
+  valuation: valuationSchema.optional(), gap: line(100).optional(), sources: evidence,
+}).strict();
+export const states = ["waiting","met","void","expired","unknown"] as const;
+export const checkSchema = z.object({
+  since: dateSchema, ticker: tickerSchema, action: z.enum(tradeActions),
+  status: z.enum(states), reason: line(140), source: sourceSchema, metOn: dateSchema.optional(),
+}).strict();
+const deskSchema = z.object({
+  focus: z.array(focusSchema).min(2).max(6),
+  checks: z.array(checkSchema).max(60),
+  flows: z.object({ date:dateSchema, text:line(104), source:sourceSchema }).strict().optional(),
+}).strict();
+export type Focus = z.output<typeof focusSchema>;
+export type Check = z.output<typeof checkSchema>;
+export type Grade = typeof grades[number];
+
 const newsSchema = z.object({
+  grade: z.enum(grades).optional(),
   id: z.string().regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/).max(64),
   sourceDate: dateSchema,
   title: line(105),
@@ -102,6 +143,7 @@ const perspectiveSchema = z.object({
 }).strict();
 
 const tradePlanSchema = z.object({
+  since: dateSchema.optional(),
   action: z.enum(tradeActions),
   state: z.enum(tradeStates),
   ticker: tickerSchema,
@@ -135,6 +177,7 @@ export const editionSchema = z.object({
   tradePlans: z.array(tradePlanSchema).max(8).default([]),
   calendar: z.array(calendarSchema).max(8),
   marketSnapshot: marketSnapshotSchema.optional(),
+  desk: deskSchema.optional(),
 }).strict().superRefine((edition, ctx) => {
   if (beijingDate(edition.asOf) !== edition.date) {
     ctx.addIssue({ code: z.ZodIssueCode.custom, path: ["asOf"], message: "截稿时间必须属于当期的北京时间日期" });
@@ -167,6 +210,27 @@ export const editionSchema = z.object({
     }
   }
   const snapshot = edition.marketSnapshot;
+  if (edition.desk) {
+    const rows = edition.desk.focus;
+    const reject = (message: string) => ctx.addIssue({ code:"custom", path:["desk"], message });
+    if (new Set(rows.map(f=>quoteKey(f.ticker))).size !== rows.length ||
+        rows.slice(0,2).map(f=>quoteKey(f.ticker)).join() !== "US:NVDA,US:ANT") reject("重点跟踪首两项应为 NVDA、ANT，标的不重复");
+    if(edition.desk.flows && edition.desk.flows.date>edition.date)reject("资金数据日期晚于本期");
+    for (const f of rows) {
+      if (f.ticker.market !== "US") reject("本版重点估值以美元计价，仅限美股");
+      if (!f.valuation && !f.gap) reject("估值缺失时说明原因");
+      const v=f.valuation;
+      const q=snapshot?.stocks.find(q=>quoteKey(q)===quoteKey(f.ticker));
+      if (v && (v.period>v.session || v.session>edition.date || (q && (v.session!==q.tradeDate || (v.high52!==null && v.high52<q.close))) ||
+          v.forwardHistory.some((r,i,a)=>r.year>Number(v.session.slice(0,4)) || (i>0 && r.year<=a[i-1].year)))) reject("估值日期、历史样本或高点与收盘不符");
+      if (f.peer && (f.peer.market!==f.ticker.market || quoteKey(f.peer)===quoteKey(f.ticker))) reject("同行应为同市场另一只股票");
+    }
+    for (const c of edition.desk.checks) {
+      if(c.since>=edition.date || (c.status==="met")!==!!c.metOn || (c.metOn && (c.metOn<c.since || c.metOn>edition.date))) reject("复核必须追溯到更早期号，只有已满足才写交易日");
+    }
+  }
+  if(edition.tradePlans.some(p=>p.since && p.since >= edition.date))
+    ctx.addIssue({code:"custom",message:"延续计划须填更早的首次期号"});
   if (snapshot) {
     if (snapshot.asOf !== edition.asOf) {
       ctx.addIssue({ code: z.ZodIssueCode.custom, path: ["marketSnapshot", "asOf"], message: "行情快照须与本期截稿时间一致" });

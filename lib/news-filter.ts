@@ -1,5 +1,5 @@
 import {
-  directions, markets, quoteKey, sectors,
+  directions, grades, markets, quoteKey, sectors, type Grade,
   type Direction, type Edition, type Market, type NewsItem,
 } from "./edition.ts";
 
@@ -9,6 +9,7 @@ export type NewsRange = "issue" | "recent";
 export type NewsView = "cards" | "list";
 export type SourceRole = "primary" | "media" | "other";
 export type NewsFilters = {
+  grade: Grade | "all";
   query: string;
   market: Market | "all";
   sector: NewsItem["sector"] | "all";
@@ -23,7 +24,7 @@ export type StoryMatch = {
   previousDates: string[];
 };
 export const defaultNewsFilters: NewsFilters = {
-  query: "", market: "all", sector: "all", direction: "all", source: "all", watchedOnly: false,
+  grade:"all", query: "", market: "all", sector: "all", direction: "all", source: "all", watchedOnly: false,
 };
 export const watchStorageKey = "ai-stock-brief.watchlist.v1";
 export const watchlistLimit = 48;
@@ -61,7 +62,7 @@ export function recentIssueDates(dates: readonly string[], anchor: string): stri
 }
 
 export function hasNewsFilters(filters: NewsFilters): boolean {
-  return Boolean(filters.query.trim() || filters.market !== "all" || filters.sector !== "all" ||
+  return Boolean(filters.grade !== "all" || filters.query.trim() || filters.market !== "all" || filters.sector !== "all" ||
     filters.direction !== "all" || filters.source !== "all" || filters.watchedOnly);
 }
 
@@ -73,7 +74,7 @@ export function readNewsQuery(params: URLSearchParams): { filters: NewsFilters; 
   return {
     filters: {
       query: (params.get("q") ?? "").trim().slice(0, 96),
-      market: facet("market", markets), sector: facet("sector", sectors),
+      grade: facet("grade", grades), market: facet("market", markets), sector: facet("sector", sectors),
       direction: facet("impact", directions), source: facet("source", sourceFilters), watchedOnly: false,
     },
     range: params.get("range") === "recent" ? "recent" : "issue",
@@ -83,10 +84,10 @@ export function readNewsQuery(params: URLSearchParams): { filters: NewsFilters; 
 
 export function writeNewsQuery(params: URLSearchParams, filters: NewsFilters, range: NewsRange, view: NewsView): void {
   const fields = {
-    q: filters.query.trim().slice(0, 96), market: filters.market, sector: filters.sector,
+    grade: filters.grade, q: filters.query.trim().slice(0, 96), market: filters.market, sector: filters.sector,
     impact: filters.direction, source: filters.source, range, view,
   };
-  const defaults = { q: "", market: "all", sector: "all", impact: "all", source: "all", range: "issue", view: "cards" };
+  const defaults = { grade:"all", q: "", market: "all", sector: "all", impact: "all", source: "all", range: "issue", view: "cards" };
   for (const [key, value] of Object.entries(fields)) {
     if (value === defaults[key as keyof typeof defaults]) params.delete(key);
     else params.set(key, value);
@@ -107,13 +108,18 @@ function supportsToken(raw: string, tickers: readonly Ticker[], text: readonly s
   return tickers.some(t => comparable(t.symbol).includes(term) || comparable(t.name).includes(term));
 }
 
+export function orderedNews(issue:Edition) {
+  return issue.desk ? [...issue.news].sort((a,b)=>(a.grade?grades.indexOf(a.grade):4)-(b.grade?grades.indexOf(b.grade):4)) : issue.news;
+}
+
 export function findStories(
   editions: readonly Edition[], filters: NewsFilters, watched: ReadonlySet<string> = new Set(),
 ): StoryMatch[] {
   const tokens = normalize(filters.query).trim().split(/\s+/u).filter(token => comparable(token)).slice(0, 12);
   const events = new Map<string, StoryMatch>();
   for (const edition of [...editions].sort((a, b) => b.date.localeCompare(a.date))) {
-    for (const [i, item] of edition.news.entries()) {
+    for (const [i, item] of orderedNews(edition).entries()) {
+      if (filters.grade !== "all" && filters.grade !== item.grade) continue;
       if (filters.direction !== "all" && filters.direction !== item.direction) continue;
       if (filters.sector !== "all" && filters.sector !== item.sector) continue;
       if (filters.source === "multiple" && new Set(item.sources.map(s => s.url)).size < 2) continue;
