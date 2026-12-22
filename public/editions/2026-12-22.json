@@ -1,0 +1,1137 @@
+{
+  "date": "2026-12-22",
+  "asOf": "2026-12-22T04:50:00.000Z",
+  "headline": "ANT 跌 4.24% 该减持吗？英伟达先看交货",
+  "summary": "如果买 ANT 只为等它加入指数后上涨，可以考虑减一部分；看重企业客户续费的，先持有观察。美国两院通过芯片出口法案，还没证据显示英伟达交货延期。北京时间 23 日早上再看收盘和法案进度。",
+  "note": "本期午间补发，北京时间 12 月 22 日 12:50 截稿。美股、A 股、港股均列 12 月 21 日常规收盘，涨跌幅与上一交易日比较。22 日 A 股和港股尚未收市。盘后公告不解释此前涨跌。观察条件由本报设定，利多和利空指消息可能的影响，并非买卖指令。",
+  "news": [
+    {
+      "id": "senate-export-controls-modernization-dec20",
+      "sourceDate": "2026-12-21",
+      "title": "美国两院通过芯片出口法案，部分许可须提前报国会",
+      "fact": "美东 21 日收盘后，美国众议院以 331 票赞成、0 票反对通过 S.6088。按法案文本，美国商务部批准部分先进芯片的出口许可前，须至少提前 15 天向国会提交材料。",
+      "stage": "两院通过",
+      "detail": "上期等的众院表决已有结果，时间是美东 16:33，晚于当日收盘。15 天是提前报送期限，并非所有订单都要多等 15 天。截稿时未核实法案已签署，也未见英伟达因此下调预期。公司此前预计四季度收入时，没有计入向中国销售数据中心计算产品的收入。",
+      "direction": "down",
+      "sector": "政策与市场",
+      "tickers": [
+        {
+          "symbol": "NVDA",
+          "name": "英伟达",
+          "market": "US"
+        },
+        {
+          "symbol": "AMD",
+          "name": "AMD",
+          "market": "US"
+        }
+      ],
+      "why": "若客户和芯片都在适用范围内，审批可能花更长时间，英伟达和 AMD 也可能晚些确认收入。",
+      "watch": "先看总统是否签署，再查公司有没有披露受影响的客户、交货时间和金额。",
+      "sources": [
+        {
+          "label": "美国众议院｜S.6088 唱名表决和美东时间",
+          "kind": "primary",
+          "url": "https://clerk.house.gov/Votes/2026382"
+        },
+        {
+          "label": "美国政府出版局｜S.6088 许可范围与提前报送条款",
+          "kind": "primary",
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088es/xhtml/BILLS-119s6088es.html"
+        },
+        {
+          "label": "英伟达｜2027 财年三季度业绩及四季度预期",
+          "kind": "primary",
+          "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/default.aspx"
+        }
+      ]
+    },
+    {
+      "id": "anthropic-ant-rally-nasdaq100-rebalance-dec18",
+      "sourceDate": "2026-12-21",
+      "title": "Anthropic 纳入纳斯达克 100 首日跌 4.24%，成交约 2.31 亿股",
+      "fact": "12 月 21 日开盘前，Anthropic（ANT）正式纳入纳斯达克 100 指数。股价盘中最低 136.66 美元，收盘回到 148.50 美元，仍低于上周五的 155.07 美元。",
+      "stage": "首日收盘",
+      "detail": "上期设了两个条件：收盘低于上周五，成交量超过上周典型水平。12 月 14 至 18 日的日成交量从小到大排列，中间值为 153,819,188 股，约 1.54 亿股。21 日约 2.31 亿股，两项都满足。虽然高于上周中间值，仍低于上周五的 5.66 亿股。这个信号只用来复核短线判断。",
+      "direction": "down",
+      "sector": "政策与市场",
+      "tickers": [
+        {
+          "symbol": "ANT",
+          "name": "Anthropic",
+          "market": "US"
+        }
+      ],
+      "why": "加入指数的第一天，股价没能延续上周涨势。一天的成交看不出谁在卖，更看不出企业客户是否流失。",
+      "watch": "北京时间 23、24 日早上，查 ANT 能否连续两天收在 155.07 美元以上。",
+      "sources": [
+        {
+          "label": "纳斯达克｜Anthropic 纳入纳斯达克 100 指数的生效日",
+          "kind": "primary",
+          "url": "https://ir.nasdaq.com/news-releases/news-release-details/anthropic-pbc-join-nasdaq-100-indexr-inclusion-coincide-annual"
+        },
+        {
+          "label": "MarketMinute｜ANT 每日收盘、最低价与成交股数",
+          "kind": "media",
+          "url": "https://wbng.marketminute.com/quote/NQ%3AANT/historical"
+        },
+        {
+          "label": "美联社｜12 月 21 日美股收盘与 Anthropic 表现",
+          "kind": "media",
+          "url": "https://apnews.com/article/b38ea75d49b6660d3d5aabbbf79791b2"
+        }
+      ]
+    },
+    {
+      "id": "claude-opus-sonnet-56-release-dec21",
+      "sourceDate": "2026-12-21",
+      "title": "Claude 5.6 单价没涨，为什么写代码反而可能更贵？",
+      "fact": "Anthropic 21 日发布 Claude Opus 5.6 和 Sonnet 5.6，文本单价沿用 5.5 版。按公司测试，Sonnet 新版在 Claude Code 默认设置下做一次编程任务，费用约高一成。",
+      "stage": "正式上线",
+      "detail": "谷歌云、亚马逊云和微软平台均已上线两款模型。Anthropic 公布的 HealthBench Professional 医疗问答测试中，Opus 5.5 得分 71.4%，5.6 得分 76.7%。这是答题成绩，和临床疗效是两回事。最高 1 亿美元的科研资助是公司出钱。旗下 Mithril 已披露小鼠实验，进展顺利才可能在 2028 年底具备人体试验条件。本期未核实新增药企付费收入。",
+      "direction": "mixed",
+      "sector": "云与模型",
+      "tickers": [
+        {
+          "symbol": "ANT",
+          "name": "Anthropic",
+          "market": "US"
+        },
+        {
+          "symbol": "GOOGL",
+          "name": "Alphabet（谷歌）",
+          "market": "US"
+        },
+        {
+          "symbol": "AMZN",
+          "name": "亚马逊",
+          "market": "US"
+        },
+        {
+          "symbol": "MSFT",
+          "name": "微软",
+          "market": "US"
+        }
+      ],
+      "why": "新版调用了更多工具。企业会比较完成一次工作要花多少钱。企业愿意续费、增加用量，Anthropic 和谷歌云等渠道才有机会多赚。",
+      "watch": "下次财报看付费大客户和服务成本。医药业务另等药企付费合同或人体试验登记。",
+      "sources": [
+        {
+          "label": "Anthropic｜5.6 版价格、医疗测试和单项任务成本",
+          "kind": "primary",
+          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+        },
+        {
+          "label": "Claude 开发文档｜12 月 21 日开放渠道与计费标准",
+          "kind": "primary",
+          "url": "https://platform.claude.com/docs/en/release-notes/overview"
+        },
+        {
+          "label": "Anthropic｜Mithril 小鼠实验与临床前研究",
+          "kind": "primary",
+          "url": "https://www.anthropic.com/research/early-progress-drug-development"
+        },
+        {
+          "label": "Anthropic｜Claude Conjectures 科研资助安排",
+          "kind": "primary",
+          "url": "https://www.anthropic.com/conjectures"
+        },
+        {
+          "label": "Claude 更新说明｜Claude Science 迁移安排",
+          "kind": "primary",
+          "url": "https://claude.com/changelog/claude-science-moving-into-claude"
+        }
+      ]
+    },
+    {
+      "id": "tianyang-gpu-disclosure-notice-dec21",
+      "sourceDate": "2026-12-21",
+      "title": "天阳科技披露采购两万张英伟达芯片，监管部门拟罚 200 万元",
+      "fact": "天阳科技 21 日晚公告，西藏证监局在事先告知书中指出其 10 月公众号披露的采购合同属实，但风险、用途等没说清楚，拟对公司警告并罚款 200 万元。处罚尚未最终确定。",
+      "stage": "处罚事先告知",
+      "detail": "补充上期遗漏的同日晚间公告。拟处罚针对 10 月的采购信息披露，监管部门还拟对两名高管各罚 100 万元。12 月披露的 6.94 亿元算力云服务协议是另一件事，目前没有证据显示协议已取消。原订单的设备到机房，也不代表已通过验收。",
+      "direction": "down",
+      "sector": "政策与市场",
+      "tickers": [
+        {
+          "symbol": "300872",
+          "name": "天阳科技",
+          "market": "CN"
+        }
+      ],
+      "why": "只看采购量容易高估收入。算力服务要等客户验收后才能计费。结合这份公告，暂停上期的加仓观察。",
+      "watch": "等正式处罚决定、原订单首批 64 台验收和首笔回款，再查新协议有没有实际订单。",
+      "sources": [
+        {
+          "label": "天阳科技｜收到西藏证监局行政处罚事先告知书",
+          "kind": "primary",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-12-22/1225737465.PDF#page=1"
+        },
+        {
+          "label": "天阳科技｜前期算力合同履行进度",
+          "kind": "primary",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-12-21/1225736335.PDF"
+        },
+        {
+          "label": "天阳科技｜另签算力服务协议",
+          "kind": "primary",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-12-21/1225736334.PDF"
+        },
+        {
+          "label": "证券时报｜12 月 21 日晚间公告",
+          "kind": "media",
+          "url": "https://www.stcn.com/article/detail/4390161.html"
+        }
+      ]
+    },
+    {
+      "id": "vistra-amazon-beaver-valley-ppa-dec21",
+      "sourceDate": "2026-12-21",
+      "title": "亚马逊签了 20 年核电合同，新机组还在论证",
+      "fact": "Vistra 21 日披露，亚马逊将从现有的比弗谷核电站买电。合同从 2027 年 1 月 1 日开始，到 2029 年 1 月 1 日供电规模逐步增至 1,872 兆瓦。",
+      "stage": "购电已签约",
+      "detail": "亚马逊、Vistra 与 X-energy 同时宣布研究建设小型核反应堆的可行性，拟新增 960 兆瓦。兆瓦表示供电功率。这部分尚未计入现有电站的供电合同，也没有证据显示 X-energy 已拿到全部建设订单。",
+      "direction": "mixed",
+      "sector": "数据中心与电力",
+      "tickers": [
+        {
+          "symbol": "VST",
+          "name": "Vistra",
+          "market": "US"
+        },
+        {
+          "symbol": "AMZN",
+          "name": "亚马逊",
+          "market": "US"
+        },
+        {
+          "symbol": "XE",
+          "name": "X-energy",
+          "market": "US"
+        }
+      ],
+      "why": "Vistra 有了长期买家，亚马逊能提前安排数据中心用电。每度电赚多少，还要看合同电价和运营成本。",
+      "watch": "明年 1 月先查现有电站是否按约供电，再看新机组有没有正式投资决定。",
+      "sources": [
+        {
+          "label": "Vistra 向美国证监会提交的公告｜电量安排和生效日",
+          "kind": "primary",
+          "url": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126048913/ef20088225_8k.htm"
+        },
+        {
+          "label": "Vistra、亚马逊和 X-energy｜购电合同与新建项目研究",
+          "kind": "primary",
+          "url": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126048913/ef20088225_ex99-1.htm"
+        }
+      ]
+    },
+    {
+      "id": "kimi-k32-flash-domestic-chip-support-dec22",
+      "sourceDate": "2026-12-22",
+      "title": "Kimi 新模型适配昇腾和阿里真武，采购量仍未知",
+      "fact": "月之暗面 22 日开始向网页和应用用户推送 Kimi K3.2 Flash。公司称已适配华为昇腾 950DT 和阿里平头哥真武 M890，计划未来几周开放开发接口和模型权重。",
+      "stage": "开始推送",
+      "detail": "适配说明软件能在这些芯片上运行，尚缺采购数量和实际使用成本。模型权重是可供开发者自行部署的模型参数。另据汤臣倍健公告，公司签约出资 7,000 万元，投资完成后与子公司合计持有月之暗面 0.13% 股权。Kimi 的销售额不会按这个比例变成汤臣倍健的营业收入。",
+      "direction": "mixed",
+      "sector": "云与模型",
+      "tickers": [
+        {
+          "symbol": "09988",
+          "name": "阿里巴巴",
+          "market": "HK"
+        },
+        {
+          "symbol": "300146",
+          "name": "汤臣倍健",
+          "market": "CN"
+        }
+      ],
+      "why": "真武多了一个能运行的模型。阿里能拿到多少算力收入，要看客户实际用了多少、愿付多少钱。",
+      "watch": "等开发接口开放后，对比同一任务的速度和费用，再查阿里有没有披露新增算力订单。",
+      "sources": [
+        {
+          "label": "月之暗面｜Kimi K3.2 Flash 适配芯片与开放计划",
+          "kind": "primary",
+          "url": "https://www.kimi.com/en/blog/kimi-k3-2-flash"
+        },
+        {
+          "label": "彭博社｜月之暗面发布新款模型",
+          "kind": "media",
+          "url": "https://finance.yahoo.com/technology/ai/articles/moonshot-unveils-ai-model-focus-022130728.html"
+        },
+        {
+          "label": "阿里巴巴｜财报电话会介绍自研芯片真武 M890",
+          "kind": "primary",
+          "url": "https://data.alibabagroup.com/ecms-files/1508695866/87d58f6a-5e0e-4114-a706-92716642156a/EN%20Sep%202026%20Q%20-%20Alibaba%20Earnings%20Call.pdf#page=4"
+        },
+        {
+          "label": "汤臣倍健｜参与月之暗面 F 轮投资的金额与持股比例",
+          "kind": "primary",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-12-21/1225736289.PDF#page=1"
+        }
+      ]
+    },
+    {
+      "id": "inferencex-gb300-kimi-voyager-dec21",
+      "sourceDate": "2026-12-21",
+      "title": "英伟达旧款服务器换了软件，一项测试的性价比超过新款",
+      "fact": "21 日公布的测试中，运行同一款 Kimi 模型、保持每位用户的输出速度相同，优化后的英伟达 GB300 每花一美元能处理的文本量，是新版 Vera Rubin 公开方案的 2.10 倍。",
+      "stage": "特定任务测试",
+      "detail": "OpenAI 用 GPT-Ada 改写了部分底层计算程序。SemiAnalysis 测试的是 Kimi K3.1 Pro，每位用户每秒输出 500 个词元（模型处理的文字片段）。按设备和运行总成本比较，参照组是 Vera Rubin NVL72 当时最好的公开方案。两边软件不同，结果不代表旧芯片普遍比新芯片快。",
+      "direction": "mixed",
+      "sector": "芯片与算力",
+      "tickers": [
+        {
+          "symbol": "NVDA",
+          "name": "英伟达",
+          "market": "US"
+        }
+      ],
+      "why": "旧设备若能用得更久，云厂商可推迟换机。若服务变便宜后客户用得更多，也可能多买芯片。还没看到订单减少的证据。",
+      "watch": "等两代机器都用上类似优化，再比同一速度下的总成本和客户实际采购量。",
+      "sources": [
+        {
+          "label": "SemiAnalysis｜InferenceX 测试数据和比较条件",
+          "kind": "primary",
+          "url": "https://inferencex.semianalysis.com/news/2026-12-21-kimi-k31-pro-gb300-gpt-ada"
+        },
+        {
+          "label": "OpenAI｜Voyager 项目的测试方法",
+          "kind": "primary",
+          "url": "https://openai.com/index/voyager/"
+        }
+      ]
+    },
+    {
+      "id": "minimax-zhipu-hk-connect-flows-dec21",
+      "sourceDate": "2026-12-21",
+      "title": "MiniMax 和智谱都涨超一成，内地资金却买一家、卖一家",
+      "fact": "21 日，MiniMax 涨 13.16%，智谱涨 10.78%，恒生科技指数涨 2.53%。内地投资者通过港股通净买入 MiniMax 4.30 亿港元，净卖出智谱 5.28 亿港元。",
+      "stage": "成交数据公布",
+      "detail": "按港交所十大成交活跃股表，把沪、深两条港股通渠道的买入额相加，再减去两边的卖出额。MiniMax 净买入 430,161,453 港元，智谱净卖出 528,104,049 港元。这里只统计当日成交，不用结算后的持仓倒推。",
+      "direction": "mixed",
+      "sector": "政策与市场",
+      "tickers": [
+        {
+          "symbol": "00100",
+          "name": "MiniMax",
+          "market": "HK"
+        },
+        {
+          "symbol": "02513",
+          "name": "智谱",
+          "market": "HK"
+        }
+      ],
+      "why": "内地资金净卖出智谱，股价照样上涨，说明这部分交易解释不了全部涨幅。两家公司能否多赚钱，还得看客户是否续费。",
+      "watch": "再看几个交易日的港股通买卖额。等两家公司披露付费收入和服务成本后再评估股价。",
+      "sources": [
+        {
+          "label": "港交所｜12 月 21 日沪深港股通十大成交活跃股原始数据",
+          "kind": "primary",
+          "url": "https://www.hkex.com.hk/eng/csm/DailyStat/data_tab_daily_20261221e.js"
+        },
+        {
+          "label": "财联社｜12 月 21 日南向资金净买卖",
+          "kind": "media",
+          "url": "https://cj.sina.com.cn/articles/view/2868676035/aafc85c3020020ouc"
+        },
+        {
+          "label": "第一财经｜智谱与 MiniMax 12 月 21 日收盘表现",
+          "kind": "media",
+          "url": "https://finance.eastmoney.com/a/202612213960338217.html"
+        }
+      ]
+    },
+    {
+      "id": "counterpoint-hbm-2027-shipment-shares-dec21",
+      "sourceDate": "2026-12-21",
+      "title": "高带宽内存出货份额预测：三星或反超海力士，美光只多一个百分点",
+      "fact": "Counterpoint 21 日预计，2026 到 2027 年，全球高带宽内存出货份额中，三星从 31% 升到 40%，SK 海力士从 46% 降到 37%，美光从 22% 升到 23%。",
+      "stage": "机构预测",
+      "detail": "这类内存通常简称 HBM。两年的数值都是机构对出货量占比的预测，不是收入占比，也不是已经签下的订单。美光增加 1 个百分点的前提，是产品获客户认可且产线能稳定交货。",
+      "direction": "mixed",
+      "sector": "芯片与算力",
+      "tickers": [
+        {
+          "symbol": "MU",
+          "name": "美光科技",
+          "market": "US"
+        }
+      ],
+      "why": "高带宽内存让 AI 芯片能更快读取数据。如果三家都能按时供货，买家更容易比价，美光出货增加也未必能提高利润率。",
+      "watch": "看美光下一季披露的客户认证、交货进度和毛利率，再判断竞争是否压低售价。",
+      "sources": [
+        {
+          "label": "Counterpoint Research｜2026 和 2027 年高带宽内存出货预测",
+          "kind": "primary",
+          "url": "https://counterpointresearch.com/en/insights/hbm-2027-samsung-shipment-share-lead"
+        }
+      ]
+    },
+    {
+      "id": "guoguang-unusual-trading-openai-dec21",
+      "sourceDate": "2026-12-21",
+      "title": "国光电器涨停后澄清：尚未从 OpenAI 取得收入",
+      "fact": "国光电器 21 日晚公告，截至披露日，公司尚未从 OpenAI 取得营业收入。智能耳机和眼镜业务仍在起步，前三季度搭载大模型的产品收入占比较小。",
+      "stage": "公司澄清",
+      "detail": "前三季度公司营业收入 54.29 亿元，同比下降 13.56%，归属于上市公司股东的净亏损为 1.63 亿元。公告在收盘后披露。这份公告只说明收入情况，双方是否有新订单还要看后续披露。",
+      "direction": "down",
+      "sector": "AI 应用",
+      "tickers": [
+        {
+          "symbol": "002045",
+          "name": "国光电器",
+          "market": "CN"
+        }
+      ],
+      "why": "把 OpenAI 当成现成的利润来源，会高估国光的盈利。新品研发要先花钱，何时收回成本还不清楚。",
+      "watch": "看下一份财报有没有披露批量出货、客户付款和相关产品毛利。",
+      "sources": [
+        {
+          "label": "国光电器｜股票交易异常波动公告",
+          "kind": "primary",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-12-22/1225737539.PDF#page=2"
+        },
+        {
+          "label": "证券时报｜12 月 21 日晚间公告",
+          "kind": "media",
+          "url": "https://www.stcn.com/article/detail/4390161.html"
+        }
+      ]
+    }
+  ],
+  "recommendations": [
+    {
+      "horizon": "未来 1–3 个月",
+      "target": "重点跟踪｜英伟达 NVDA",
+      "action": "12 月 21 日收 141.44 美元，涨 0.16%。先持有观察。美国众院在收盘后通过出口法案，还没见到英伟达因此取消订单或下调预期。",
+      "trigger": "北京时间 23 日早上先复核签署进度和交货公告。等下一份财报，四季度总收入达到 1,300 亿美元、毛利率至少 71%，也没有重大延误，才考虑加仓。",
+      "risk": "若海外客户延期收货，或大客户减少采购、转用自研芯片，先撤销加仓计划。"
+    },
+    {
+      "horizon": "下一交易日",
+      "target": "重点跟踪｜Anthropic ANT",
+      "action": "12 月 21 日收 148.50 美元，跌 4.24%。只为等加入指数后上涨而买的短线仓位可考虑减一部分。看好企业续费的先持有，不因单日下跌补仓。新版 Claude 的医疗测试有进步，药企新增付费还没确认。",
+      "trigger": "北京时间 23、24 日 05:00 看收盘，若连续两天都高于 155.07 美元，就不再按这条理由考虑减持。长期另看付费大客户是否增加、续费和毛利率有没有改善。",
+      "risk": "指数调整前后成交量容易放大。若客户续费转弱，或服务成本涨得比收入快，长期持有的理由也要重看。"
+    },
+    {
+      "horizon": "未来 1–3 个月",
+      "target": "上期复核｜天阳科技 300872、大华股份 002236",
+      "action": "补看天阳科技同日晚间披露的监管公告后，暂停上期加仓观察。大华子公司中标 36.94 亿元，尚未核实合同签署、首批验收和回款，继续等。",
+      "trigger": "天阳先等正式处罚决定，再查原订单首批 64 台验收、首笔回款和新协议下的订单。大华若到 2027 年 3 月 21 日仍未证实签约、首批验收和收款，原计划到期。",
+      "risk": "项目金额大，采购设备可能要先垫钱。若客户推迟验收，收入和现金到账都会推迟。"
+    }
+  ],
+  "tradePlans": [
+    {
+      "action": "add",
+      "state": "waiting",
+      "ticker": {
+        "symbol": "NVDA",
+        "name": "英伟达",
+        "market": "US"
+      },
+      "horizon": "未来 1–3 个月",
+      "rationale": "英伟达 11 月 17 日预计，2027 财年四季度收入 1,300 亿美元，上下浮动 3%，即 1,261 至 1,339 亿美元；按美国会计准则计算的毛利率为 71% 至 72%。本报用收入区间中点和毛利率下限作参照，检查能否一边交货一边保住利润。",
+      "trigger": "等下一份财报。四季度总收入至少 1,300 亿美元、按美国会计准则计算的毛利率至少 71%，且公司未披露重大交货延误，才考虑分批加仓。",
+      "invalidation": "公司下调预期、披露重大延期，或两项数字有一项没达到，就取消。到 2027 年 3 月 22 日还没确认也到期。",
+      "risk": "出口审批可能拖慢交货。即使这季达标，大客户转用自研芯片，也可能压低后续订单。",
+      "guide": {
+        "newsId": "senate-export-controls-modernization-dec20",
+        "entry": {
+          "label": "等交货消息",
+          "reason": "法案适用范围还有待确认。先查哪些客户受影响，再看下一季新增订单。"
+        },
+        "holding": {
+          "label": "先持有观察",
+          "reason": "表决在收盘后，目前未核实订单被取消。等收入和毛利率一起达标再考虑多买。"
+        },
+        "entryCheck": "下次财报或公司先发交货公告时再看。若交期稳定、数据中心收入高于上季的 1,076 亿美元，再比较股价与盈利；若延期金额不清楚，继续等。"
+      },
+      "sources": [
+        {
+          "label": "英伟达｜2027 财年三季度业绩及四季度预期",
+          "kind": "primary",
+          "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/default.aspx"
+        },
+        {
+          "label": "美国众议院｜S.6088 唱名表决和美东时间",
+          "kind": "primary",
+          "url": "https://clerk.house.gov/Votes/2026382"
+        },
+        {
+          "label": "美国政府出版局｜S.6088 许可范围与提前报送条款",
+          "kind": "primary",
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088es/xhtml/BILLS-119s6088es.html"
+        },
+        {
+          "label": "摩根大通｜NVDA 历史行情",
+          "kind": "media",
+          "url": "https://idc.chase.com/stockspublic/historicalquotes?symbol=NVDA"
+        }
+      ]
+    },
+    {
+      "action": "reduce",
+      "state": "review",
+      "ticker": {
+        "symbol": "ANT",
+        "name": "Anthropic",
+        "market": "US"
+      },
+      "horizon": "下一交易日",
+      "rationale": "12 月 21 日收盘 148.50 美元，低于 18 日的 155.07 美元；成交约 2.31 亿股，超过上周五个交易日的中间值 1.54 亿股。上期两项条件都已满足。新款 Claude 已上线，尚未见新一批续费数据。",
+      "trigger": "美东 22 日开盘前复核买入理由。若只为加入指数后的短线涨幅而买，按上期条件可考虑减持一部分。长期看企业付费的，先观察。",
+      "invalidation": "此后连续两个美股交易日收盘都高于 155.07 美元，就停止按这个理由减持。最早北京时间 24 日 05:00 可确认。",
+      "risk": "指数调整会放大成交量，股价也可能很快反弹。若只看跌幅，容易把短期波动误当成公司经营变坏。",
+      "guide": {
+        "newsId": "anthropic-ant-rally-nasdaq100-rebalance-dec18",
+        "entry": {
+          "label": "等三次收盘",
+          "reason": "这次股价波动大，模型升级也没给出新增收入。等纳入指数后的前三个交易日结束再看。"
+        },
+        "holding": {
+          "label": "看买入理由",
+          "reason": "上期两个条件都满足了。若看重长期续费，先持有观察，别只因跌了一天就补仓。"
+        },
+        "entryCheck": "北京时间 24 日 05:00 后查企业付费和续费。若公司没披露大客户增加或续费改善，继续等。截至 9 月底，过去一年贡献至少 10 万美元收入的客户超过 11,900 家。"
+      },
+      "sources": [
+        {
+          "label": "MarketMinute｜ANT 每日收盘、最低价与成交股数",
+          "kind": "media",
+          "url": "https://wbng.marketminute.com/quote/NQ%3AANT/historical"
+        },
+        {
+          "label": "纳斯达克｜Anthropic 纳入纳斯达克 100 指数的生效日",
+          "kind": "primary",
+          "url": "https://ir.nasdaq.com/news-releases/news-release-details/anthropic-pbc-join-nasdaq-100-indexr-inclusion-coincide-annual"
+        },
+        {
+          "label": "Anthropic 招股书｜截至 9 月底的付费客户数据",
+          "kind": "primary",
+          "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm"
+        },
+        {
+          "label": "Anthropic｜5.6 版价格、医疗测试和单项任务成本",
+          "kind": "primary",
+          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+        }
+      ]
+    },
+    {
+      "action": "long",
+      "state": "waiting",
+      "ticker": {
+        "symbol": "GOOGL",
+        "name": "Alphabet（谷歌）",
+        "market": "US"
+      },
+      "horizon": "未来 1–3 个月",
+      "rationale": "谷歌云已提供新版 Claude。上期跟踪的谷歌云季度业绩还没更新。三季度收入 307.09 亿美元、营业利润 111.21 亿美元，营业利润除以收入，营业利润率约 36.2%。",
+      "trigger": "下一份财报若显示谷歌云收入超过 307.09 亿美元，营业利润率至少 36.2%，再比较股价与盈利，估值合适才考虑分批买入。",
+      "invalidation": "任意一项未达标就取消。买入后若云收入和营业利润率同时环比下滑，重新评估是否退出。",
+      "risk": "同一款模型也在亚马逊和微软平台销售。谷歌云可能要降价争客户，机房和硬件成本却还在上升。",
+      "guide": {
+        "newsId": "claude-opus-sonnet-56-release-dec21",
+        "entry": {
+          "label": "等谷歌云财报",
+          "reason": "客户也能从别家买到新版 Claude。等谷歌云收入增长且利润率守住上季水平再评估。"
+        },
+        "holding": {
+          "label": "先看利润",
+          "reason": "谷歌云没有单独披露这次上新的收入。下次比较营业利润和收入，留意成本是否涨得更快。"
+        }
+      },
+      "sources": [
+        {
+          "label": "Claude 开发文档｜12 月 21 日开放渠道与计费标准",
+          "kind": "primary",
+          "url": "https://platform.claude.com/docs/en/release-notes/overview"
+        },
+        {
+          "label": "Alphabet 向美国证监会提交的三季报｜谷歌云收入和营业利润",
+          "kind": "primary",
+          "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/googexhibit991q32026.htm"
+        }
+      ]
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-12-23",
+      "title": "北京时间 05:00｜ANT 纳入指数后的第二次收盘",
+      "focus": "记录美东 22 日收盘是否高于 155.07 美元。英伟达另查出口法案的签署进度和公司的交付说明。",
+      "source": {
+        "label": "纳斯达克｜美股常规交易时间和假日安排",
+        "kind": "primary",
+        "url": "https://www.nasdaq.com/market-activity/stock-market-holiday-schedule"
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "title": "北京时间 21:30｜美国 11 月消费和三季度经济数据",
+      "focus": "先看个人消费支出价格指数，再看三季度经济增长终值。若物价涨得快，市场可能推迟对降息的预期，科技股估值容易受影响。",
+      "source": {
+        "label": "美国经济分析局｜数据发布日程",
+        "kind": "primary",
+        "url": "https://www.bea.gov/news/schedule"
+      }
+    },
+    {
+      "date": "2026-12-24",
+      "title": "北京时间 05:00｜ANT 入指后的三个交易日结束",
+      "focus": "核对最近两次收盘是否都高于 155.07 美元。若公司仍没公布新的企业付费和续费数据，先别把反弹当成生意好转。",
+      "source": {
+        "label": "纳斯达克｜美股常规交易时间和假日安排",
+        "kind": "primary",
+        "url": "https://www.nasdaq.com/market-activity/stock-market-holiday-schedule"
+      }
+    },
+    {
+      "date": "2026-12-24",
+      "title": "港股平安夜只交易半天",
+      "focus": "没有午市。用往日同一时段的成交额比较港股通买卖变化。",
+      "source": {
+        "label": "港交所｜平安夜没有午市",
+        "kind": "primary",
+        "url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/SEHK/2026/cc_SEHK_CT_191_2026.pdf#page=1"
+      }
+    },
+    {
+      "date": "2026-12-25",
+      "title": "北京时间 02:00｜美股提前收盘",
+      "focus": "美东 24 日 13:00 收盘，美东 25 日全天休市。别把半天的成交量直接和全天比。",
+      "source": {
+        "label": "纳斯达克｜美股常规交易时间和假日安排",
+        "kind": "primary",
+        "url": "https://www.nasdaq.com/market-activity/stock-market-holiday-schedule"
+      }
+    },
+    {
+      "date": "2027-01-01",
+      "title": "Vistra 与亚马逊的长期购电合同生效",
+      "focus": "从现有核电站开始供电，分阶段增加。按合同到 2029 年初才达到全部约定规模。",
+      "source": {
+        "label": "Vistra 向美国证监会提交的公告｜电量安排和生效日",
+        "kind": "primary",
+        "url": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126048913/ef20088225_8k.htm"
+      }
+    },
+    {
+      "date": "2027-01-03",
+      "title": "美国参议员要求英伟达答复董事会相关问询",
+      "focus": "参议员 Booker 要求公司答复有关董事会与政府沟通的 17 个问题。这是要求回复的期限，不代表公司当天会公开答复。",
+      "source": {
+        "label": "美国参议员 Booker 办公室｜致英伟达董事会的问询",
+        "kind": "primary",
+        "url": "https://www.booker.senate.gov/news/press/booker-presses-nvidia-on-board-talks-with-bessent-and-clayton-after-huangs-resignation"
+      }
+    },
+    {
+      "date": "2027-01-08",
+      "title": "Claude Science 企业版独立应用迁移节点",
+      "focus": "企业用户的旧独立应用使用期到这一天。研究功能转入 Claude，留意企业能否顺利接续使用，以及有没有新付费合作。",
+      "source": {
+        "label": "Claude 更新说明｜Claude Science 迁移安排",
+        "kind": "primary",
+        "url": "https://claude.com/changelog/claude-science-moving-into-claude"
+      }
+    }
+  ],
+  "marketSnapshot": {
+    "asOf": "2026-12-22T04:50:00.000Z",
+    "indices": [
+      {
+        "symbol": "SPX",
+        "market": "US",
+        "tradeDate": "2026-12-21",
+        "close": 7349.16,
+        "changePct": 0.66,
+        "source": {
+          "label": "Yahoo Finance · 常规收盘",
+          "url": "https://finance.yahoo.com/quote/%5EGSPC/history/"
+        },
+        "name": "标普 500",
+        "history": [
+          {
+            "tradeDate": "2026-12-15",
+            "close": 6893.46
+          },
+          {
+            "tradeDate": "2026-12-16",
+            "close": 6974.08
+          },
+          {
+            "tradeDate": "2026-12-17",
+            "close": 7196.6
+          },
+          {
+            "tradeDate": "2026-12-18",
+            "close": 7301.33
+          },
+          {
+            "tradeDate": "2026-12-21",
+            "close": 7349.16
+          }
+        ]
+      },
+      {
+        "symbol": "IXIC",
+        "market": "US",
+        "tradeDate": "2026-12-21",
+        "close": 25017.28,
+        "changePct": 0.52,
+        "source": {
+          "label": "Yahoo Finance · 常规收盘",
+          "url": "https://finance.yahoo.com/quote/%5EIXIC/history/"
+        },
+        "name": "纳斯达克综合",
+        "history": [
+          {
+            "tradeDate": "2026-12-15",
+            "close": 23106.43
+          },
+          {
+            "tradeDate": "2026-12-16",
+            "close": 23448.5
+          },
+          {
+            "tradeDate": "2026-12-17",
+            "close": 24420.18
+          },
+          {
+            "tradeDate": "2026-12-18",
+            "close": 24888.18
+          },
+          {
+            "tradeDate": "2026-12-21",
+            "close": 25017.28
+          }
+        ]
+      },
+      {
+        "symbol": "DJI",
+        "market": "US",
+        "tradeDate": "2026-12-21",
+        "close": 49799.83,
+        "changePct": 0.45,
+        "source": {
+          "label": "Yahoo Finance · 常规收盘",
+          "url": "https://finance.yahoo.com/quote/%5EDJI/history/"
+        },
+        "name": "道琼斯工业",
+        "history": [
+          {
+            "tradeDate": "2026-12-15",
+            "close": 47713.51
+          },
+          {
+            "tradeDate": "2026-12-16",
+            "close": 47916.42
+          },
+          {
+            "tradeDate": "2026-12-17",
+            "close": 48973.79
+          },
+          {
+            "tradeDate": "2026-12-18",
+            "close": 49574.63
+          },
+          {
+            "tradeDate": "2026-12-21",
+            "close": 49799.83
+          }
+        ]
+      },
+      {
+        "symbol": "SOX",
+        "market": "US",
+        "tradeDate": "2026-12-21",
+        "close": 10125.62,
+        "changePct": -0.67,
+        "source": {
+          "label": "Yahoo Finance · 常规收盘",
+          "url": "https://finance.yahoo.com/quote/%5ESOX/history/"
+        },
+        "name": "费城半导体",
+        "history": [
+          {
+            "tradeDate": "2026-12-15",
+            "close": 8840.19
+          },
+          {
+            "tradeDate": "2026-12-16",
+            "close": 9369.93
+          },
+          {
+            "tradeDate": "2026-12-17",
+            "close": 10180.03
+          },
+          {
+            "tradeDate": "2026-12-18",
+            "close": 10194.41
+          },
+          {
+            "tradeDate": "2026-12-21",
+            "close": 10125.62
+          }
+        ]
+      },
+      {
+        "symbol": "000001",
+        "market": "CN",
+        "tradeDate": "2026-12-21",
+        "close": 3624.26,
+        "changePct": 0.12,
+        "source": {
+          "label": "东方财富 · 指数收盘行情",
+          "url": "https://quote.eastmoney.com/zssh000001.html"
+        },
+        "name": "上证指数",
+        "history": [
+          {
+            "tradeDate": "2026-12-15",
+            "close": 3627.56
+          },
+          {
+            "tradeDate": "2026-12-16",
+            "close": 3622.14
+          },
+          {
+            "tradeDate": "2026-12-17",
+            "close": 3616.04
+          },
+          {
+            "tradeDate": "2026-12-18",
+            "close": 3619.74
+          },
+          {
+            "tradeDate": "2026-12-21",
+            "close": 3624.26
+          }
+        ]
+      },
+      {
+        "symbol": "399001",
+        "market": "CN",
+        "tradeDate": "2026-12-21",
+        "close": 10833.03,
+        "changePct": 1.03,
+        "source": {
+          "label": "东方财富 · 指数收盘行情",
+          "url": "https://quote.eastmoney.com/zssz399001.html"
+        },
+        "name": "深证成指",
+        "history": [
+          {
+            "tradeDate": "2026-12-15",
+            "close": 10771.87
+          },
+          {
+            "tradeDate": "2026-12-16",
+            "close": 10806.19
+          },
+          {
+            "tradeDate": "2026-12-17",
+            "close": 10813.23
+          },
+          {
+            "tradeDate": "2026-12-18",
+            "close": 10722.55
+          },
+          {
+            "tradeDate": "2026-12-21",
+            "close": 10833.03
+          }
+        ]
+      },
+      {
+        "symbol": "399006",
+        "market": "CN",
+        "tradeDate": "2026-12-21",
+        "close": 2365.32,
+        "changePct": 1.15,
+        "source": {
+          "label": "东方财富 · 指数收盘行情",
+          "url": "https://quote.eastmoney.com/zssz399006.html"
+        },
+        "name": "创业板指",
+        "history": [
+          {
+            "tradeDate": "2026-12-15",
+            "close": 2329.16
+          },
+          {
+            "tradeDate": "2026-12-16",
+            "close": 2359.21
+          },
+          {
+            "tradeDate": "2026-12-17",
+            "close": 2366.47
+          },
+          {
+            "tradeDate": "2026-12-18",
+            "close": 2338.39
+          },
+          {
+            "tradeDate": "2026-12-21",
+            "close": 2365.32
+          }
+        ]
+      },
+      {
+        "symbol": "HSI",
+        "market": "HK",
+        "tradeDate": "2026-12-21",
+        "close": 22214.8,
+        "changePct": 0.95,
+        "source": {
+          "label": "恒生指数公司 · 交易日收盘",
+          "url": "https://www.hsi.com.hk/zh-cn/indexes/all-indexes/index-details/?seriesCode=hsi"
+        },
+        "name": "恒生指数",
+        "history": [
+          {
+            "tradeDate": "2026-12-15",
+            "close": 22126.36
+          },
+          {
+            "tradeDate": "2026-12-16",
+            "close": 21956.81
+          },
+          {
+            "tradeDate": "2026-12-17",
+            "close": 21872.67
+          },
+          {
+            "tradeDate": "2026-12-18",
+            "close": 22006.64
+          },
+          {
+            "tradeDate": "2026-12-21",
+            "close": 22214.8
+          }
+        ]
+      },
+      {
+        "symbol": "HSTECH",
+        "market": "HK",
+        "tradeDate": "2026-12-21",
+        "close": 3642.78,
+        "changePct": 2.53,
+        "source": {
+          "label": "恒生指数公司 · 交易日收盘",
+          "url": "https://www.hsi.com.hk/zh-cn/indexes/all-indexes/index-details/?seriesCode=hstech"
+        },
+        "name": "恒生科技",
+        "history": [
+          {
+            "tradeDate": "2026-12-15",
+            "close": 3596.52
+          },
+          {
+            "tradeDate": "2026-12-16",
+            "close": 3556.93
+          },
+          {
+            "tradeDate": "2026-12-17",
+            "close": 3553.97
+          },
+          {
+            "tradeDate": "2026-12-18",
+            "close": 3552.74
+          },
+          {
+            "tradeDate": "2026-12-21",
+            "close": 3642.78
+          }
+        ]
+      }
+    ],
+    "stocks": [
+      {
+        "symbol": "NVDA",
+        "market": "US",
+        "tradeDate": "2026-12-21",
+        "close": 141.44,
+        "changePct": 0.16,
+        "source": {
+          "label": "Yahoo Finance · 常规收盘",
+          "url": "https://finance.yahoo.com/quote/NVDA/history/"
+        },
+        "currency": "USD"
+      },
+      {
+        "symbol": "AMD",
+        "market": "US",
+        "tradeDate": "2026-12-21",
+        "close": 504.94,
+        "changePct": -1.54,
+        "source": {
+          "label": "Yahoo Finance · 常规收盘",
+          "url": "https://finance.yahoo.com/quote/AMD/history/"
+        },
+        "currency": "USD"
+      },
+      {
+        "symbol": "ANT",
+        "market": "US",
+        "tradeDate": "2026-12-21",
+        "close": 148.5,
+        "changePct": -4.24,
+        "source": {
+          "label": "Yahoo Finance · 常规收盘",
+          "url": "https://finance.yahoo.com/quote/ANT/history/"
+        },
+        "currency": "USD"
+      },
+      {
+        "symbol": "GOOGL",
+        "market": "US",
+        "tradeDate": "2026-12-21",
+        "close": 290.16,
+        "changePct": 2.72,
+        "source": {
+          "label": "Yahoo Finance · 常规收盘",
+          "url": "https://finance.yahoo.com/quote/GOOGL/history/"
+        },
+        "currency": "USD"
+      },
+      {
+        "symbol": "AMZN",
+        "market": "US",
+        "tradeDate": "2026-12-21",
+        "close": 269.62,
+        "changePct": 1.98,
+        "source": {
+          "label": "Yahoo Finance · 常规收盘",
+          "url": "https://finance.yahoo.com/quote/AMZN/history/"
+        },
+        "currency": "USD"
+      },
+      {
+        "symbol": "MSFT",
+        "market": "US",
+        "tradeDate": "2026-12-21",
+        "close": 458.76,
+        "changePct": 1.46,
+        "source": {
+          "label": "Yahoo Finance · 常规收盘",
+          "url": "https://finance.yahoo.com/quote/MSFT/history/"
+        },
+        "currency": "USD"
+      },
+      {
+        "symbol": "300872",
+        "market": "CN",
+        "tradeDate": "2026-12-21",
+        "close": 11.17,
+        "changePct": 8.76,
+        "source": {
+          "label": "东方财富 · 个股收盘行情",
+          "url": "https://quote.eastmoney.com/sz300872.html"
+        },
+        "currency": "CNY"
+      },
+      {
+        "symbol": "VST",
+        "market": "US",
+        "tradeDate": "2026-12-21",
+        "close": 148.9,
+        "changePct": 6.46,
+        "source": {
+          "label": "Yahoo Finance · 常规收盘",
+          "url": "https://finance.yahoo.com/quote/VST/history/"
+        },
+        "currency": "USD"
+      },
+      {
+        "symbol": "XE",
+        "market": "US",
+        "tradeDate": "2026-12-21",
+        "close": 10.39,
+        "changePct": 9.25,
+        "source": {
+          "label": "Yahoo Finance · 常规收盘",
+          "url": "https://finance.yahoo.com/quote/XE/history/"
+        },
+        "currency": "USD"
+      },
+      {
+        "symbol": "09988",
+        "market": "HK",
+        "tradeDate": "2026-12-21",
+        "close": 84.45,
+        "changePct": 3.68,
+        "source": {
+          "label": "东方财富 · 个股收盘行情",
+          "url": "https://quote.eastmoney.com/hk09988.html"
+        },
+        "currency": "HKD"
+      },
+      {
+        "symbol": "300146",
+        "market": "CN",
+        "tradeDate": "2026-12-21",
+        "close": 10.69,
+        "changePct": 2.2,
+        "source": {
+          "label": "东方财富 · 个股收盘行情",
+          "url": "https://quote.eastmoney.com/sz300146.html"
+        },
+        "currency": "CNY"
+      },
+      {
+        "symbol": "00100",
+        "market": "HK",
+        "tradeDate": "2026-12-21",
+        "close": 247.6,
+        "changePct": 13.16,
+        "source": {
+          "label": "东方财富 · 个股收盘行情",
+          "url": "https://quote.eastmoney.com/hk00100.html"
+        },
+        "currency": "HKD"
+      },
+      {
+        "symbol": "02513",
+        "market": "HK",
+        "tradeDate": "2026-12-21",
+        "close": 565,
+        "changePct": 10.78,
+        "source": {
+          "label": "东方财富 · 个股收盘行情",
+          "url": "https://quote.eastmoney.com/hk02513.html"
+        },
+        "currency": "HKD"
+      },
+      {
+        "symbol": "MU",
+        "market": "US",
+        "tradeDate": "2026-12-21",
+        "close": 800,
+        "changePct": -0.79,
+        "source": {
+          "label": "Yahoo Finance · 常规收盘",
+          "url": "https://finance.yahoo.com/quote/MU/history/"
+        },
+        "currency": "USD"
+      },
+      {
+        "symbol": "002045",
+        "market": "CN",
+        "tradeDate": "2026-12-21",
+        "close": 14.81,
+        "changePct": 10.03,
+        "source": {
+          "label": "东方财富 · 个股收盘行情",
+          "url": "https://quote.eastmoney.com/sz002045.html"
+        },
+        "currency": "CNY"
+      }
+    ]
+  }
+}
