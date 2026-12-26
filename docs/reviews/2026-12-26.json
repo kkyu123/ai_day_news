@@ -1,0 +1,135 @@
+{
+  "date": "2026-12-26",
+  "asOf": "2026-12-26T01:49:42.000Z",
+  "rows": [
+    {
+      "since": "2026-12-21",
+      "ticker": {
+        "symbol": "ANT",
+        "name": "Anthropic",
+        "market": "US"
+      },
+      "action": "reduce",
+      "status": "met",
+      "metOn": "2026-12-21",
+      "reason": "收盘 148.50 美元，低于 155.07；成交约 2.31 亿股，高于 1.54 亿股。只复核因纳入指数而买的短线部分。",
+      "source": {
+        "label": "MarketMinute｜ANT 每日收盘、最低价与成交股数",
+        "kind": "media",
+        "url": "https://wbng.marketminute.com/quote/NQ%3AANT/historical"
+      },
+      "trigger": "北京时间 22 日 5 点后，查美股 21 日常规收盘。若收盘低于 155.07 美元，且全天成交超过 1.54 亿股，持有者才考虑减持一部分。",
+      "invalidation": "两项少一项，计划就到期。若都满足，此后连续两个交易日收盘高于 155.07 美元，就停止按这个理由减持。",
+      "updated": "2026-12-22",
+      "benchmark": "IXIC",
+      "points": [
+        {
+          "step": 0,
+          "date": "2026-12-21",
+          "stock": 148.5,
+          "index": 25017.28
+        }
+      ]
+    },
+    {
+      "since": "2026-12-21",
+      "ticker": {
+        "symbol": "GOOGL",
+        "name": "Alphabet（谷歌）",
+        "market": "US"
+      },
+      "action": "long",
+      "status": "waiting",
+      "reason": "集邦更新了内存需求预测。谷歌云下季收入和营业利润率尚未公布，继续等财报。",
+      "source": {
+        "label": "Alphabet 向美国证监会提交的三季报｜谷歌云收入和营业利润",
+        "kind": "primary",
+        "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/googexhibit991q32026.htm"
+      },
+      "trigger": "下一份财报里，谷歌云单季收入超过 307.09 亿美元，且营业利润率不低于 36.2%，再看股价是否已经反映增长，才考虑分批买入。",
+      "invalidation": "只要有一项没有达到，就取消这次买入计划。若买入后云收入和利润率同时下滑，重新评估是否退出。",
+      "updated": "2026-12-26",
+      "benchmark": "IXIC",
+      "points": []
+    },
+    {
+      "since": "2026-12-21",
+      "ticker": {
+        "symbol": "002236",
+        "name": "大华股份",
+        "market": "CN"
+      },
+      "action": "add",
+      "status": "waiting",
+      "reason": "大华子公司中标约 36.94 亿元，25 日新公告说的是担保。签约、首批验收和收款仍未核实。",
+      "source": {
+        "label": "大华股份｜中标通知",
+        "kind": "primary",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-12-22/1225737415.PDF"
+      },
+      "trigger": "未来三个月，等大华公告确认签约、首批设备通过验收，且收到对应货款后，已持有大华的读者才考虑分批加仓。",
+      "invalidation": "合同取消、验收推迟或发生逾期付款就取消计划。到 2027 年 3 月 21 日仍缺证据，计划到期。",
+      "updated": "2026-12-26",
+      "benchmark": "399001",
+      "points": []
+    },
+    {
+      "since": "2026-12-21",
+      "ticker": {
+        "symbol": "300872",
+        "name": "天阳科技",
+        "market": "CN"
+      },
+      "action": "add",
+      "status": "void",
+      "reason": "补核监管告知书后暂停原计划。采购披露不完整，原订单验收和回款仍在等。",
+      "source": {
+        "label": "天阳科技｜收到西藏证监局行政处罚事先告知书",
+        "kind": "primary",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-12-22/1225737465.PDF#page=1"
+      },
+      "trigger": "三个月内查公司公告。原订单前 64 台全部验收合格，首笔服务费到账，且新协议已有正式订单，持有者才考虑加仓。",
+      "invalidation": "若客户退回设备、追索违约金，或到 2027 年 3 月 21 日仍无验收和回款证据，就取消计划。",
+      "updated": "2026-12-22",
+      "benchmark": "399001",
+      "points": []
+    },
+    {
+      "since": "2026-12-22",
+      "ticker": {
+        "symbol": "NVDA",
+        "name": "英伟达",
+        "market": "US"
+      },
+      "action": "add",
+      "status": "waiting",
+      "reason": "美国总统表示将签署出口法案。未核实英伟达下调业绩预期或出现重大交货延误，第四季度收入和毛利率仍待公布。",
+      "source": {
+        "label": "英伟达｜2027 财年三季度业绩及四季度预期",
+        "kind": "primary",
+        "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/default.aspx"
+      },
+      "trigger": "等下一份财报。四季度总收入至少 1,300 亿美元、按美国会计准则计算的毛利率至少 71%，且公司未披露重大交货延误，才考虑分批加仓。",
+      "invalidation": "公司下调预期、披露重大延期，或两项数字有一项没达到，就取消。到 2027 年 3 月 22 日还没确认也到期。",
+      "updated": "2026-12-26",
+      "benchmark": "IXIC",
+      "points": []
+    },
+    {
+      "since": "2026-12-26",
+      "ticker": {
+        "symbol": "300209",
+        "name": "行云科技",
+        "market": "CN"
+      },
+      "action": "add",
+      "status": "waiting",
+      "reason": "等待首次复核。",
+      "trigger": "截至 2027 年 3 月 26 日，若公司确认首批按期交付、验收完成，且该批 24 个月预付款按约到账，已有仓位者才考虑分批加仓。",
+      "invalidation": "首批延期、验收有争议或预付款逾期就取消。到期仍未查到交货和收款记录也取消。",
+      "updated": "2026-12-26",
+      "benchmark": "399001",
+      "points": []
+    }
+  ]
+}
