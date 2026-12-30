@@ -1,0 +1,161 @@
+{
+  "date": "2026-12-30",
+  "asOf": "2026-12-30T02:27:46.000Z",
+  "rows": [
+    {
+      "since": "2026-12-21",
+      "ticker": {
+        "symbol": "ANT",
+        "name": "Anthropic",
+        "market": "US"
+      },
+      "action": "reduce",
+      "status": "met",
+      "metOn": "2026-12-21",
+      "reason": "收盘 148.50 美元，低于 155.07；成交约 2.31 亿股，高于 1.54 亿股。只复核因纳入指数而买的短线部分。",
+      "source": {
+        "label": "MarketMinute｜ANT 每日收盘、最低价与成交股数",
+        "kind": "media",
+        "url": "https://wbng.marketminute.com/quote/NQ%3AANT/historical"
+      },
+      "trigger": "北京时间 22 日 5 点后，查美股 21 日常规收盘。若收盘低于 155.07 美元，且全天成交超过 1.54 亿股，持有者才考虑减持一部分。",
+      "invalidation": "两项少一项，计划就到期。若都满足，此后连续两个交易日收盘高于 155.07 美元，就停止按这个理由减持。",
+      "updated": "2026-12-22",
+      "benchmark": "IXIC",
+      "points": [
+        {
+          "step": 0,
+          "date": "2026-12-21",
+          "stock": 148.5,
+          "index": 25017.28
+        }
+      ]
+    },
+    {
+      "since": "2026-12-21",
+      "ticker": {
+        "symbol": "GOOGL",
+        "name": "Alphabet（谷歌）",
+        "market": "US"
+      },
+      "action": "long",
+      "status": "waiting",
+      "reason": "谷歌 29 日披露了两款模型的代码被复制，称业务正常。没有公布新一季谷歌云收入与营业利润。继续等季报，两项都要核实。",
+      "source": {
+        "label": "Alphabet｜12 月 29 日向美国证监会提交的 8-K 报告",
+        "kind": "primary",
+        "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm"
+      },
+      "trigger": "下一份财报里，谷歌云单季收入超过 307.09 亿美元，且营业利润率不低于 36.2%，再看股价是否已经反映增长，才考虑分批买入。",
+      "invalidation": "只要有一项没有达到，就取消这次买入计划。若买入后云收入和利润率同时下滑，重新评估是否退出。",
+      "updated": "2026-12-30",
+      "benchmark": "IXIC",
+      "points": []
+    },
+    {
+      "since": "2026-12-21",
+      "ticker": {
+        "symbol": "002236",
+        "name": "大华股份",
+        "market": "CN"
+      },
+      "action": "add",
+      "status": "waiting",
+      "reason": "截至 30 日上午，未查到中标项目同时确认签约、首批验收和款项到账的公告。",
+      "source": {
+        "label": "大华股份｜中标通知",
+        "kind": "primary",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-12-22/1225737415.PDF"
+      },
+      "trigger": "未来三个月，等大华公告确认签约、首批设备通过验收，且收到对应货款后，已持有大华的读者才考虑分批加仓。",
+      "invalidation": "合同取消、验收推迟或发生逾期付款就取消计划。到 2027 年 3 月 21 日仍缺证据，计划到期。",
+      "updated": "2026-12-30",
+      "benchmark": "399001",
+      "points": []
+    },
+    {
+      "since": "2026-12-21",
+      "ticker": {
+        "symbol": "300872",
+        "name": "天阳科技",
+        "market": "CN"
+      },
+      "action": "add",
+      "status": "void",
+      "reason": "补核监管告知书后暂停原计划。采购披露不完整，原订单验收和回款仍在等。",
+      "source": {
+        "label": "天阳科技｜收到西藏证监局行政处罚事先告知书",
+        "kind": "primary",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-12-22/1225737465.PDF#page=1"
+      },
+      "trigger": "三个月内查公司公告。原订单前 64 台全部验收合格，首笔服务费到账，且新协议已有正式订单，持有者才考虑加仓。",
+      "invalidation": "若客户退回设备、追索违约金，或到 2027 年 3 月 21 日仍无验收和回款证据，就取消计划。",
+      "updated": "2026-12-22",
+      "benchmark": "399001",
+      "points": []
+    },
+    {
+      "since": "2026-12-22",
+      "ticker": {
+        "symbol": "NVDA",
+        "name": "英伟达",
+        "market": "US"
+      },
+      "action": "add",
+      "status": "waiting",
+      "reason": "SpaceX 没公布采购量和交货日期。尚未核实英伟达下调预期或披露重大交货延误。第四季度实际收入和毛利率未公布。",
+      "source": {
+        "label": "英伟达｜2027 财年三季度业绩及四季度预期",
+        "kind": "primary",
+        "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/default.aspx"
+      },
+      "trigger": "等下一份财报。四季度总收入至少 1,300 亿美元、按美国会计准则计算的毛利率至少 71%，且公司未披露重大交货延误，才考虑分批加仓。",
+      "invalidation": "公司下调预期、披露重大延期，或两项数字有一项没达到，就取消。到 2027 年 3 月 22 日还没确认也到期。",
+      "updated": "2026-12-30",
+      "benchmark": "IXIC",
+      "points": []
+    },
+    {
+      "since": "2026-12-26",
+      "ticker": {
+        "symbol": "300209",
+        "name": "行云科技",
+        "market": "CN"
+      },
+      "action": "add",
+      "status": "waiting",
+      "reason": "截至 30 日上午未核实 VK 客户首批验收及 24 个月预付款到账。31 日前再查交货。VD 是另一份合同，保函是否如期开出也未确认。",
+      "source": {
+        "label": "行云科技｜算力服务合同、验收办法和预付款",
+        "kind": "primary",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-12-25/1225747192.PDF#page=1"
+      },
+      "trigger": "截至 2027 年 3 月 26 日，若公司确认首批按期交付、验收完成，且该批 24 个月预付款按约到账，已有仓位者才考虑分批加仓。",
+      "invalidation": "首批延期、验收有争议或预付款逾期就取消。到期仍未查到交货和收款记录也取消。",
+      "updated": "2026-12-30",
+      "benchmark": "399001",
+      "points": []
+    },
+    {
+      "since": "2026-12-28",
+      "ticker": {
+        "symbol": "09660",
+        "name": "地平线机器人",
+        "market": "HK"
+      },
+      "action": "long",
+      "status": "waiting",
+      "reason": "仍未查到完成比亚迪认购和另签有明确数量或金额的采购合同的公告。认购价与股价的差距不影响判断。",
+      "source": {
+        "label": "地平线｜特别授权、拟发股份、认股权证及禁售条款",
+        "kind": "primary",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN202612271833197750_1.pdf"
+      },
+      "trigger": "截至 2027 年 3 月 28 日，若地平线在港交所公告确认比亚迪完成约 3.9 亿港元认购，双方另签有明确数量或金额的采购合同，再看股价是否合理，考虑分批买入。",
+      "invalidation": "认购终止、采购合同取消或到期仍缺其中一项证据，取消计划。买入后若订单撤销，重新评估是否退出。",
+      "updated": "2026-12-30",
+      "benchmark": "HSI",
+      "points": []
+    }
+  ]
+}
